@@ -1,7 +1,8 @@
 /* Native disclosure opens in the result card, without changing tab or hash. */
 function resultImage(n){
  if(n.sprite)return `<span class="passive-sprite" role="img" aria-label="패시브 아이콘" style="background-image:url('${esc(config.treeReview.sprite_url)}');background-position:-${n.sprite.x}px -${n.sprite.y}px;width:${n.sprite.w}px;height:${n.sprite.h}px"></span>`;
- return n.image?`<img class="search-icon" src="${esc(n.image)}" alt="${esc(n.title)} 대표 이미지" loading="lazy" width="54" height="64">`:'<span class="search-image-placeholder">이미지<br>준비중</span>';
+ if(n.image){const img=`<img class="search-icon" src="${esc(n.image)}" alt="${esc(n.title)} · ${esc(n.imageLabel||'대표 이미지')}" loading="lazy" width="54" height="64">`;return n.imageLabel?`<span class="search-icon-family">${img}<small>0.5 계열 공통</small></span>`:img;}
+ return `<span class="search-image-placeholder" aria-label="${esc(n.imageStatus||'이미지 미확인')}">${esc(n.imageStatus||'이미지 미확인')}</span>`;
 }
 function renderResult({item:n,direct,matched}){
  const detail=n.treeNode?`<p>${esc([n.treeNode.kind,n.treeNode.class,n.treeNode.ascendancy].filter(Boolean).join(' · '))}</p><p>노드 #${esc(n.treeNode.hash)} · ${esc(n.treeNode.id)}</p>${n.treeNode.stats.map(s=>`<p>${esc(s)}</p>`).join('')}<p>연결 노드: ${n.treeNode.connections.map(id=>`<button type="button" data-tree-node="${esc(id)}">#${esc(id)}</button>`).join(' ')||'없음'}</p><small>공식 0.5.5 기준 · 좌표 (${n.treeNode.x}, ${n.treeNode.y})</small>`:n.detailFields?.length?n.detailFields.map(f=>`<div class="result-detail-field"><b>${esc(f.label)}</b><p>${esc(f.text)}</p></div>`).join(''):`<p>${esc(n.summary)}</p><p>전체 효과·적용 조건은 아래 PoE2DB 원문에서 확인하세요.</p>`;
