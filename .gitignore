@@ -1,0 +1,15 @@
+node_modules/
+research/poe2-1.0/site/
+research/poe2-1.0/report.html
+research/poe2-1.0/glossary.html
+research/poe2-1.0/uniques.html
+research/poe2-1.0/*validation.json
+research/poe2-1.0/validation.json
+research/poe2-1.0/poe2-source-audit.json
+research/poe2-1.0/site-manifest.json
+research/poe2-1.0/captures/
+research/poe2-1.0/snapshots/
+artifacts/
+*.log
+.env
+.env.*

@@ -1,0 +1,20 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=__dirname,updatePath=process.argv[2];
+if(!updatePath)throw Error('Usage: node apply-update.cjs updates/YYYY-MM-DD.json');
+const d=JSON.parse(fs.readFileSync(path.join(root,'data.json'),'utf8'));
+const u=JSON.parse(fs.readFileSync(path.resolve(root,updatePath),'utf8'));
+const oldDate=d.checked_at;
+const archive=path.join(root,'snapshots','data-'+oldDate.slice(0,10)+'.json');
+if(oldDate!==u.date&&!fs.existsSync(archive)){fs.mkdirSync(path.dirname(archive),{recursive:true});fs.copyFileSync(path.join(root,'data.json'),archive);}
+function upsert(key,rows){d[key]??=[];for(const row of rows||[]){const i=d[key].findIndex(x=>x.id===row.id);if(i<0)d[key].push(row);else d[key][i]={...d[key][i],...row};}}
+for(const a of d.audits)a.checked_at??=oldDate;
+for(const t of d.glossary)t.checked_at??=oldDate;
+upsert('sources',u.sources);upsert('sources',u.source_updates);upsert('claims',u.claims);upsert('claims',u.claim_updates);upsert('glossary',u.glossary);upsert('glossary',u.glossary_updates);upsert('catalog',u.catalog);
+for(const audit of u.audits||[]){const i=d.audits.findIndex(a=>a.topic===audit.topic);if(i<0)d.audits.push(audit);else d.audits[i]=audit;}
+d.created_at??='2026-12-02 KST';d.checked_at=u.date;d.scope='정식 출시 전 공개 정보 · 스킬·보조·메커니즘 추가 조사본';d.combos=u.combos;
+d.limitations[0]='보고서 갱신일은 '+u.date+'이다. 기존 항목의 실제 확인일은 보존했으며 모든 과거 출처를 오늘 다시 검증한 것은 아니다. 자동 실시간 갱신본은 아니다.';
+for(const text of u.limitations||[])if(!d.limitations.includes(text))d.limitations.push(text);
+const change={date:u.date,summary:u.summary};const ci=d.changelog.findIndex(c=>c.date===u.date);if(ci<0)d.changelog.push(change);else d.changelog[ci]=change;
+for(const s of d.sources)s.title=s.title.replace('Lumd ouN','LumdouN');
+fs.writeFileSync(path.join(root,'data.json'),JSON.stringify(d,null,2)+'\n','utf8');
+console.log(JSON.stringify({checked:d.checked_at,claims:d.claims.length,catalog:d.catalog.length,sources:d.sources.length,terms:d.glossary.length}));

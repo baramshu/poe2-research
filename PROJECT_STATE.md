@@ -1,0 +1,37 @@
+# 프로젝트 상태
+
+기준: 2026-12-07 KST. 세션별 결과는 `WORKSTATE.md`, 작업 순서는 `ROADMAP.md`.
+
+## 구조와 실행
+
+Node.js 24 권장(22 이상), Git. 외부 패키지 의존성이나 설치 단계는 없다. 저장소 루트에서 `node scripts/run.cjs check` → `node scripts/run.cjs preview`로 재개한다. npm이 있으면 `npm run check`, `npm run preview`도 동일하다. Codex 내장 환경에는 Node만 있고 npm이 PATH에 없을 수 있다.
+
+| 경로 | 역할 / 필요한 때만 조회 |
+| --- | --- |
+| `research/poe2-1.0/data.json` | 공개 정보·출처·용어·트리 단일 원장. JSON 파싱으로 필드만 조회 |
+| `render.cjs`, `presentation.cjs`, `builder-view.cjs`, `builder-tables.cjs` | 위 연구 폴더의 생성·화면 구성 |
+| `discovery.cjs`, `discovery-engine.js`, `discovery-ui.js`, `search-details.cjs`, `search-result.js` | 통합 검색·조건·카드 상세 |
+| `ascendancy-tree.{cjs,js}`, `ascendancy-view.cjs` | 전직 이미지·그래프·고정 상세 |
+| `builder-theme.css`, `builder-ui.js`, `ui.js`, `paging.js` | 테마·탭·필터·양쪽 페이지 이동 |
+| `fixtures/` | 테스트에 필요한 공개 목록 행·아이콘 대조 자료. 원시 도구 응답 제외 |
+| `scripts/` | 전체 검사, 공개 HTML만 제공하는 로컬 서버, 배포 파일 반영 |
+| 루트 `index.html`, `uniques.html`, `glossary.html` | 기존 GitHub Pages 배포 파일; staging 명령으로만 교체 |
+| `skills/poe2-research/`, `research/mechanics-study/`, `reflection.md` | 조사·기제·빌드 검증 규칙 |
+
+표에서 파일명만 쓴 소스·fixtures는 `research/poe2-1.0/` 아래에 있다. 생성 중간 HTML·site·검사 JSON은 gitignore 대상이다. `npm run build`는 원장 기본 필드를 정규화하므로 빌드 후 원장 diff도 확인한다.
+
+## 기능 보존 기준
+
+- 한영 통합 탐색, 정확한 젬 태그 AND/OR, DB/1.0 프리뷰/공식 0.5.5 트리 구분.
+- 검색 카드 내 전체 효과, 별도 기제 분석 8개, 보스/사냥 문맥 구분.
+- 주제별 탭, 10/20/50개 페이지, 상하 번호 이동, 필터·날짜·초기화·앵커.
+- 전직 공식 노드 431개와 프리뷰 21개, 클릭 상세·확대·드래그·키보드. 1.0 확정 배분 플래너가 아니다.
+- 고유·재배 변형·DB 목록, 한영 용어집, 원문 날짜와 출처 접근 수준.
+
+## 원격과 로컬의 출발점
+
+GitHub `baramshu/poe2-research`의 main은 `d511c15`(2026-12-07 01:45 KST). 기존에는 HTML 3개·README·.nojekyll뿐이라 재생성이 불가능했다. 최근 커밋은 기제 중심 재구성 → 이미지 보존 → 통합 검색 → 한영 태그 검색 → 공식 트리/페이지/툴팁 제거 순이다.
+
+PR #1(`003f5f3`, draft)은 전직 확인창의 이전 생성본이며 main에 미병합이다. 이번 소스는 그 이후 한국어·원화·프리뷰 이미지 선택을 포함한 로컬 수정본을 보존한다. PR #1을 병합하면 최신 화면이 되돌아갈 수 있으므로 그대로 병합하지 않는다.
+
+일회성 `import-*`, `update-*`, `finalize-*` 등은 과거 데이터 이관 도구이며 일부는 제외한 원시 captures·로컬 PoB에 의존한다. 일반 개발에서 재실행하지 않는다. 현재 원장으로 빌드·전체 테스트·패키징은 저장소만으로 가능하도록 구성했다.

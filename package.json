@@ -1,0 +1,15 @@
+{
+  "name": "poe2-research",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PoE2 빌드 설계자를 위한 근거 기반 정보 탐색 시스템",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node research/poe2-1.0/render.cjs",
+    "test": "node scripts/check.cjs",
+    "package": "node research/poe2-1.0/package-site.cjs",
+    "check": "node scripts/run.cjs check",
+    "preview": "node scripts/preview.cjs",
+    "stage-release": "node scripts/stage-release.cjs"
+  }
+}
