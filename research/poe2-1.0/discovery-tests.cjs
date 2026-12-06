@@ -1,0 +1,23 @@
+const fs=require('fs'),vm=require('vm'),a=require('assert/strict'),path=require('path');
+const d=require('./data.json'),index=require('./discovery.cjs').buildIndex(d),context={};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'discovery-engine.js'),'utf8'),context);
+const search=(q,kind='',expand=true)=>context.PoE2Discovery.search(index,d.discovery_aliases,q,kind,expand);
+for(const word of ['중독','회복','방어구 파괴'])a(search(word).matches.length>0,word);
+a(!index.some(r=>r.id.startsWith('BN')||r.type==='기제 분석'));
+a.equal(d.builder_notes.length,8,'separate analysis data preserved');
+a(search('중독','고유 아이템').matches.length>0);
+a(search('출혈','보조 젬').matches.length>0);
+a(search('중독').matches.every(r=>r.matched.length>0));
+a(search('중독 투사체').matches.every(r=>/중독|poison/i.test(r.item.text)&&/투사체|projectile/i.test(r.item.text)));
+a.equal(search('xyz_missing_mechanic').matches.length,0);
+a(search('중독','스킬').matches.every(r=>r.item.type==='스킬'));
+a(search('poison').matches.some(r=>r.item.title.includes('중독')));
+a(search('스냅샷','',false).matches.every(r=>r.item.text.includes('스냅샷')));
+const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');
+for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g))if(!m[1].includes('application/json'))new vm.Script(m[2]);
+const rendered=JSON.parse(html.match(/id="discovery-config">([\s\S]*?)<\/script>/)[1]);a.equal(rendered.items.length,index.length);a.equal(rendered.aliases.length,d.discovery_aliases.length);
+const ids=new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]));
+for(const item of index){a(item.external?item.url.startsWith('https://poe2db.tw/'):ids.has(item.id),'missing result target '+item.id);a(item.sources.every(s=>s.url.startsWith('https://')));}
+a.equal(index.length,new Set(index.map(x=>x.id)).size,'duplicate search targets');
+const markup=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
+const visualCount=(markup.match(/<img\b/g)||[]).length;a.equal(visualCount,569,'preserved published images');
+console.log(JSON.stringify({indexed:index.length,queries:['중독','샷건','스냅샷','중독 투사체','poison'].map(q=>({q,results:search(q).matches.length})),filters:'passed',AND_concepts:'passed',aliases:'passed',all_targets:'passed',preserved_images:visualCount},null,2));

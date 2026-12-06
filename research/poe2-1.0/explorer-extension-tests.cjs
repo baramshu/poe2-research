@@ -1,0 +1,23 @@
+const fs=require('fs'),path=require('path'),vm=require('vm'),a=require('assert/strict');
+const d=require('./data.json'),raw=require('./fixtures/official-tree-0.5.5.json'),index=require('./discovery.cjs').buildIndex(d),ctx={};
+vm.runInNewContext(fs.readFileSync(path.join(__dirname,'discovery-engine.js'),'utf8'),ctx);
+const search=(q,options={},kind='')=>ctx.PoE2Discovery.search(index,d.discovery_aliases,q,kind,true,{definitions:d.gem_tags,...options});
+a.equal(d.passive_tree.nodes.length,Object.keys(raw.nodes).length);a.equal(d.passive_tree.nodes.length,5153);
+for(const n of d.passive_tree.nodes){a(raw.nodes[n.hash]);a.equal(n.connections.length,new Set(n.connections).size);for(const hash of n.connections)a(raw.nodes[hash],`missing connected node ${hash}`);}
+a.equal(search('4',{stage:'tree'}).matches.length,1);a.equal(search('4',{stage:'tree'}).matches[0].item.treeNode.hash,4);
+a(search('중독',{stage:'tree'}).matches.length>0);a(search('Blood Mage',{stage:'tree'}).matches.some(x=>x.item.type==='전직 패시브'));
+a(search('Shroud',{stage:'preview'}).matches.some(x=>x.item.id==='G001'));
+a(search('공격',{stage:'preview',mode:'tags'}).matches.some(x=>x.item.id==='G001'));
+a(!search('주문',{stage:'preview',mode:'tags'}).matches.some(x=>x.item.id==='G001'),'preview must not inherit legacy spell tags');
+a(search('',{stage:'preview',mode:'tags'}).matches.some(x=>!x.item.tags.length),'unconfirmed tags still browsable');
+a.equal(index.find(x=>x.en==='Fireball'&&x.stage==='db').image,'https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressGreaterFireball.webp');
+a(index.find(x=>x.id==='U001').image);a(index.filter(x=>x.sprite).length>4500);
+const sorted=[...d.gem_tags].sort((x,y)=>x.ko.localeCompare(y.ko,'ko'));a.deepEqual(d.gem_tags.map(x=>x.id),sorted.map(x=>x.id));
+const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');
+a(!html.includes('role="tooltip"'));a(!html.includes("addEventListener('mouseenter'"));a(html.includes('노드를 클릭해 설명 펼치기'));
+for(const prefix of ['unique','db','catalog','claim','creator','audit','term','source','asc'])for(const suffix of ['numbers','bottom-numbers'])a(html.includes(`id="${prefix}-${suffix}"`),prefix+'-'+suffix);
+for(const id of ['discovery-top-numbers','discovery-numbers','discovery-stage'])a(html.includes(`id="${id}"`));
+const window={};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'paging.js'),'utf8'),{window});
+a.deepEqual(Array.from(window.reportPageRange(50,100)),[0,48,49,50,51,52,99]);a.deepEqual(Array.from(window.reportPageRange(0,1)),[0]);
+a(search('생명력',{stage:'tree'}).matches.length>0);a(search('블러드 메이지',{stage:'tree'}).matches.length>0);
+console.log(JSON.stringify({indexed:index.length,official_nodes:d.passive_tree.nodes.length,official_ascendancy_nodes:d.passive_tree.nodes.filter(x=>x.ascendancy).length,preview_search:search('',{stage:'preview'}).matches.length,preview_with_header_tags:index.filter(x=>x.stage==='preview'&&x.tags?.length).length,representative_images:index.filter(x=>x.image||x.sprite).length,tag_order:'passed',hover_removed:'passed',two_pagers:'passed',tree_graph:'passed'},null,2));

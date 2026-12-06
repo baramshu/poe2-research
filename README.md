@@ -1,17 +1,20 @@
-# PoE2 1.0 공개 정보 보고서
+# PoE2 빌드 정보 탐색
 
-정보 기준: 2026-12-03 KST
+빌드 설계자가 스킬·패시브·장비·실제 게임 기제와 근거를 한영으로 탐색하는 정적 사이트입니다. POE1 자료와 POE2 자료, 공식 발표와 DB 문구·추정·미확인을 구분합니다.
 
-- index.html: 주제별 탭, 검색, 기본 10개 페이지 나누기
-- uniques.html: 고유 아이템 전용
-- glossary.html: 한영 용어집
+[공개 사이트](https://baramshu.github.io/poe2-research/) · [작업 상태](WORKSTATE.md) · [구조](PROJECT_STATE.md) · [계획](ROADMAP.md) · [변경 기록](CHANGELOG.md)
 
-각 HTML은 외부 스크립트·서버 없이 작동합니다. 출처 링크에는 인터넷 연결이 필요합니다.
+## 개발
 
-## GitHub Pages 배포
+Node.js 24 권장(22 이상). 외부 패키지 설치 없이 실행합니다.
 
-이 폴더의 파일을 공개 저장소의 main 브랜치 최상위에 올립니다. Settings → Pages → Build and deployment에서 Deploy from a branch를 선택하고 main / (root)로 저장합니다. 배포 완료 후 Pages에 표시된 URL을 사용하세요.
+```sh
+node scripts/run.cjs check
+node scripts/run.cjs preview
+```
 
-공식 안내: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+브라우저에서 `http://127.0.0.1:4173`을 엽니다. npm이 있으면 `npm run check`, `npm run preview`도 같습니다. 생성 결과만으로 화면 검수를 완료했다고 판정하지 않습니다.
 
-공개 예고·이전 DB·미확인 정보를 구분한 비공식 조사 문서입니다. 최종 게임 데이터·드롭 확률·성능을 보증하지 않습니다. 원문은 각 항목의 출처 링크를 참고하세요.
+정보 원장은 `research/poe2-1.0/data.json`, 배포 HTML은 루트 3개입니다. 일반 변경은 소스·원장 편집 → 검사 → 실제 UI 검수 → 배포 순서입니다. 상세 절차는 [작업 재개·배포](docs/HANDOFF.md), 조사 규칙은 [AGENTS.md](AGENTS.md)를 참고하세요.
+
+HTML은 서버 없이도 열람할 수 있지만 출처·원격 이미지는 인터넷 연결이 필요합니다. 정보 기준일은 항목별로 다릅니다. PoE2DB 자료 출처·[CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) 표시를 보존합니다. 게임 데이터와 원문 권리는 각 권리자에게 있습니다. 비공식 조사이며 출시 버전의 실제 성능을 보증하지 않습니다.
