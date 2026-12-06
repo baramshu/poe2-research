@@ -21,9 +21,9 @@ node scripts/run.cjs preview
 
 ## 배포
 
-1. 검사와 화면 검수 통과 후 `npm run stage-release`로 패키지 해시를 검증하고 루트 HTML 3개에 반영한다.
+1. 검사와 화면 검수 통과 후 `node scripts/run.cjs stage-release`로 패키지 해시를 검증하고 루트 HTML 3개에 반영한다.
 2. `git diff --stat`와 원장·소스의 필요한 범위를 검토한다. 원시 captures·개인 파일이 포함되지 않았는지 선택한 파일 목록으로 확인한다.
-3. 작업 브랜치를 push한다. main 반영 전에 원격 HEAD·기존 PR 상태·CI를 다시 확인한다. PR #1은 이전 생성본이므로 그대로 병합하지 않는다.
+3. 작업 브랜치를 push한다. main 반영 전에 원격 HEAD·기존 PR 상태·CI를 다시 확인한다. 닫힌 PR #1은 이전 생성본이며 PR #2로 대체되었다.
 4. 사용자의 배포 승인 범위에서 main에 반영한다. 현재 설정은 main/root 기반 Pages다. Pages 빌드 성공과 공개 URL의 변경 기능을 확인한 뒤 완료로 기록한다.
 5. 실패 시 main을 덮어쓰거나 force-push하지 않는다. 실패 원인·마지막 정상 커밋·미완료를 `WORKSTATE.md`에 기록한다. 되돌리기는 검증한 revert 커밋으로 한다.
 
