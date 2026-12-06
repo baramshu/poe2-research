@@ -5,6 +5,7 @@
 - 공개 원장·생성기·검색/전직 UI 소스·기존 회귀 검사와 정제 fixture를 저장소에 추가.
 - `AGENTS.md`, `PROJECT_STATE.md`, `ROADMAP.md`, `WORKSTATE.md`, `docs/HANDOFF.md`로 지침·상태·계획·세션·절차를 분리.
 - 외부 의존성 없는 build/test/package/preview/stage-release 명령과 소스 검사 CI 추가.
+- SHA-256 저장소에 맞춘 CI 초기화와 최신 확인된 checkout/setup-node 버전 적용. 기본 형식 초기화의 ref 조회 실패 수정.
 - 원시 수집본·개인 환경·대용량 과거 인계는 제외. 기존 로컬 원본은 삭제하지 않음.
 - 최신 전직 한글·배경·프리뷰 선택 수정본을 소스로 보존. 실제 검수/배포 결과는 `WORKSTATE.md` 참고.
 

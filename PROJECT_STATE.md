@@ -6,6 +6,8 @@
 
 Node.js 24 권장(22 이상), Git. 외부 패키지 의존성이나 설치 단계는 없다. 저장소 루트에서 `node scripts/run.cjs check` → `node scripts/run.cjs preview`로 재개한다. npm이 있으면 `npm run check`, `npm run preview`도 동일하다. Codex 내장 환경에는 Node만 있고 npm이 PATH에 없을 수 있다.
 
+이 저장소의 Git 객체 형식은 SHA-256이다(`git rev-parse --show-object-format`). CI는 checkout 전에 `git init --object-format=sha256`을 실행한다. 기본 SHA-1 초기화에서는 64자리 커밋을 ref로 오인해 checkout이 실패했다.
+
 | 경로 | 역할 / 필요한 때만 조회 |
 | --- | --- |
 | `research/poe2-1.0/data.json` | 공개 정보·출처·용어·트리 단일 원장. JSON 파싱으로 필드만 조회 |
