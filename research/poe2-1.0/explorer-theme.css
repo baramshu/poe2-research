@@ -1,4 +1,12 @@
 /* Superdesign-approved responsive explorer layout. */
+.tree-merge-badge{display:inline-block;margin-top:6px;padding:3px 7px;border:1px solid var(--line);border-radius:3px;color:var(--gold);font-size:11px;line-height:1.4}
+.tree-group-note{font-size:12px;color:var(--muted)}
+.tree-occurrences{margin-top:12px;border:1px solid var(--line);border-radius:4px}
+.tree-occurrences>summary,.tree-occurrence>summary{padding:10px 12px;min-height:44px;font-size:12px;line-height:1.7;cursor:pointer}
+.tree-occurrence{margin:0;border:0;border-top:1px solid var(--line);border-radius:0}
+.tree-occurrence p,.tree-occurrence small{margin:6px 12px;display:block}
+.tree-occurrence button{min-height:36px;padding:5px 8px;margin:2px;font-size:12px}
+@media(max-width:650px){.tree-occurrence button{min-height:44px}}
 .report-header{padding:15px 0;gap:20px}
 .brand-mark{font-size:27px;padding:8px 10px}
 .brand b{font-size:21px}
