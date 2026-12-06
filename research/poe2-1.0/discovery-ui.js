@@ -10,7 +10,7 @@ const displayDate=v=>Number.isNaN(Date.parse(v))?v:new Date(v).toLocaleString('s
 function toggleTag(id){selected=selected.includes(id)?selected.filter(t=>t!==id):[...selected,id];kind='';run();}
 function run(reset=true){if(reset)page=0;
  const result=window.PoE2Discovery.search(config.items,config.aliases,q.value,kind,expand.checked,{mode,stage:$('discovery-stage').value,tags:selected,match:$('gem-tag-match').value,definitions:config.tags}),pages=Math.max(1,Math.ceil(result.matches.length/size));page=Math.min(Math.max(0,page),pages-1);
- $('discovery-count').textContent=`${result.matches.length}개 결과${kind?' · 전체 '+result.total+'개':''}`;
+ $('discovery-count').textContent=`${result.matches.length}개 결과${kind?' · 전체 '+result.total+'개':''}${result.rawTotal>result.total?' · 동일 효과 트리 노드 묶음':''}`;
  $('discovery-expansion').textContent=mode!=='tags'&&q.value.trim()&&result.expansions.length?'연관어: '+result.expansions.slice(0,6).join(' · '):'';
  expand.disabled=mode==='tags';
  for(const b of modes)b.setAttribute('aria-pressed',String(b.dataset.searchMode===mode));
