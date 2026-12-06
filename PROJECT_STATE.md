@@ -15,6 +15,7 @@ Node.js 24 권장(22 이상), Git. 외부 패키지 의존성이나 설치 단�
 | `discovery.cjs`, `discovery-engine.js`, `discovery-ui.js`, `search-details.cjs`, `search-result.js` | 통합 검색·조건·카드 상세 |
 | `ascendancy-tree.{cjs,js}`, `ascendancy-view.cjs` | 전직 이미지·그래프·고정 상세 |
 | `builder-theme.css`, `builder-ui.js`, `ui.js`, `paging.js` | 테마·탭·필터·양쪽 페이지 이동 |
+| `explorer-theme.css`, `presentation-release.json` | 승인된 반응형 디자인과 UI 갱신일(게임 정보 날짜와 별도) |
 | `image-state.cjs`, `image-audit.json`, `image-baseline-0.5.json` | 이미지 상태·항목별 전수 결과·0.5 이름 대조. 큰 JSON은 요약만 조회 |
 | `fixtures/` | 테스트에 필요한 공개 목록 행·아이콘 대조 자료. 원시 도구 응답 제외 |
 | `scripts/` | 전체 검사, 공개 HTML만 제공하는 로컬 서버, 배포 파일 반영 |
@@ -40,3 +41,5 @@ PR #1(`003f5f3`)은 전직 확인창의 이전 생성본으로 닫았다. PR #2�
 일회성 `import-*`, `update-*`, `finalize-*` 등은 과거 데이터 이관 도구이며 일부는 제외한 원시 captures·로컬 PoB에 의존한다. 일반 개발에서 재실행하지 않는다. 현재 원장으로 빌드·전체 테스트·패키징은 저장소만으로 가능하도록 구성했다.
 
 이미지 전수 대조 결과와 재조사 절차는 `docs/IMAGE_AUDIT.md`. 현재 전체 검사는 8종이며 네트워크 없이 저장된 이미지 검증 영수증도 검사한다.
+
+Superdesign 반응형 개선과 실제 화면 측정은 `docs/DESIGN_REVIEW.md`. 다음 디자인 작업은 `.superdesign/resume.json`의 저장 초안과 선택 문맥을 우선 재사용한다.

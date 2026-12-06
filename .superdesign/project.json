@@ -1,0 +1,17 @@
+{
+  "projectId": "f644dc50-f097-4aae-be0e-6ed909716ca1",
+  "canvas": "https://superdesign.dev/teams/89be584d-77f3-4860-9cd7-33829a0949a4/projects/f644dc50-f097-4aae-be0e-6ed909716ca1",
+  "target": "/",
+  "contextFiles": [
+    ".superdesign/design-system.md",
+    "research/poe2-1.0/builder-theme.css",
+    "research/poe2-1.0/builder-view.cjs",
+    "research/poe2-1.0/presentation.cjs",
+    "research/poe2-1.0/discovery.cjs",
+    "research/poe2-1.0/search-result.js",
+    "research/poe2-1.0/gem-keywords.cjs",
+    "research/poe2-1.0/reading-guide.cjs",
+    ".superdesign/home-content.json"
+  ],
+  "model": "gemini-3.1-pro"
+}
