@@ -19,5 +19,5 @@ const ids=new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]));
 for(const item of index){a(item.external?item.url.startsWith('https://poe2db.tw/'):ids.has(item.id),'missing result target '+item.id);a(item.sources.every(s=>s.url.startsWith('https://')));}
 a.equal(index.length,new Set(index.map(x=>x.id)).size,'duplicate search targets');
 const markup=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
-const visualCount=(markup.match(/<img\b/g)||[]).length;a.equal(visualCount,569,'preserved published images');
+const visualCount=(markup.match(/<img\b/g)||[]).length;a(visualCount>=569,'published image coverage must not decrease when adding images');
 console.log(JSON.stringify({indexed:index.length,queries:['중독','샷건','스냅샷','중독 투사체','poison'].map(q=>({q,results:search(q).matches.length})),filters:'passed',AND_concepts:'passed',aliases:'passed',all_targets:'passed',preserved_images:visualCount},null,2));

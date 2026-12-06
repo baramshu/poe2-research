@@ -3,7 +3,9 @@ function view(d){return `<section id="ascendancy-map-viewer"><div class="eyebrow
 function script(d){
  const classes=d.ascendancies.map(a=>({id:a.id,en:a.en,ko:a.ko,class_ko:a.class_ko,url:a.poe2db_url,preview:(a.passives||[]).map(n=>({...n,sprite:d.passive_icons?.[n.id]?.sprite,previewImage:d.passive_preview_images?.[n.id]})),treeImage:a.preview_layout?.image||d.ascendancy_tree_images?.[a.id]||'',layout:a.preview_layout,art:d.ascendancy_art?.[a.en]?.url||''}));
  for(const en of new Set(d.passive_tree.nodes.filter(n=>n.ascendancy).map(n=>n.ascendancy)))if(!classes.some(a=>a.en===en))classes.push({id:en,en,ko:en,class_ko:'',url:'https://poe2db.tw/us/passive-skill-tree/',preview:[]});
- const config={classes,nodes:d.passive_tree.nodes.filter(n=>n.ascendancy),sprite:d.passive_tree.sprite_url,size:d.passive_tree.sprite_size,media:d.media};
+ const nodes=d.passive_tree.nodes.filter(n=>n.ascendancy),ids=new Set([...nodes,...classes.flatMap(c=>c.preview)].map(n=>n.id));
+ const media=Object.fromEntries(Object.entries(d.media).filter(([id])=>ids.has(id)).map(([id,m])=>[id,{url:m.url}]));
+ const config={classes,nodes,sprite:d.passive_tree.sprite_url,size:d.passive_tree.sprite_size,media};
  return `<script type="application/json" id="asc-tree-config">${JSON.stringify(config).replaceAll('<','\\u003c')}</script><script data-feature="ascendancy-tree">${fs.readFileSync(path.join(__dirname,'ascendancy-tree.js'),'utf8')}</script>`;
 }
 module.exports={view,script};

@@ -1,4 +1,4 @@
-const fs=require('fs'),path=require('path');
+const fs=require('fs'),path=require('path'),imageState=require('./image-state.cjs');
 function buildIndex(d){
  const sourceMap=new Map(d.sources.map(s=>[s.id,s]));
  const index=[];
@@ -15,12 +15,13 @@ function buildIndex(d){
  }
  for(const n of index){const x=[...d.catalog,...d.db_catalog].find(x=>x.id===n.id);if(x&&['스킬','보조 젬'].includes(n.type)){const preview=d.preview_gem_tags?.[n.id];n.stage='preview';n.status='사전 공개 · '+n.status;n.tags=preview?.tags||[];n.tagChecked=preview?.checked_at||'';n.tagBasis=preview?.basis||'태그 미확인';if(preview)n.text+=' '+preview.tags.map(t=>t+' '+(d.gem_tags.find(g=>g.id===t)?.ko||t)).join(' ');}}
  for(const n of index)if(n.type==='패시브'){n.type='전직 패시브';n.stage='preview';n.status='사전 공개 · '+n.status;}
- const mediaByName=new Map([...d.catalog,...d.db_catalog,...d.uniques,...d.cultivated].filter(x=>d.media?.[x.id]).map(x=>[x.en,d.media[x.id].url]));
+ const mediaByName=new Map([...d.catalog,...d.db_catalog,...d.uniques,...d.cultivated].filter(x=>imageState.imageUrl(d,x.id)).map(x=>[x.en,imageState.imageUrl(d,x.id)]));
  for(const n of index)if(n.external){n.stage='db';n.image=n.image||mediaByName.get(n.en)||'';}
  if(d.passive_tree)for(const x of d.passive_tree.nodes){
   add({id:x.id,sources:[d.passive_tree.source],checked_at:d.passive_tree.checked_at},x.ascendancy?'전직 패시브':'트리 패시브',x.ko,x.en,[x.stats,x.keywords,x.kind,x.ascendancy,x.class,x.node_id,x.hash],x.stats.join(' · ')||x.kind,'공식 트리 '+d.passive_tree.version);
   Object.assign(index.at(-1),{external:true,url:'https://poe2db.tw/us/passive-skill-tree/',stage:'tree',sprite:x.sprite,treeNode:{hash:x.hash,id:x.node_id,kind:x.kind,ascendancy:x.ascendancy,class:x.class,stats:x.stats,connections:x.connections,x:x.x,y:x.y}});
  }
+ for(const n of index){if(d.image_review?.failed_urls?.some(f=>f.url===n.image))n.image='';const label=d.media?.[n.id]?.representation;if(label)n.imageLabel=label;if(!n.image&&!n.sprite)n.imageStatus=imageState.label(imageState.unavailable(d,n.id));}
  return require('./search-details.cjs').enrich(index,d);
 }
 function home(d,{esc}){

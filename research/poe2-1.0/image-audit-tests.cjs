@@ -1,0 +1,25 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),a=require('node:assert/strict'),crypto=require('node:crypto');
+const d=require('./data.json'),audit=require('./image-audit.json'),state=require('./image-state.cjs');
+const hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const preserved=Object.fromEntries(Object.entries(d).filter(([k])=>!['media','sources','changelog','image_review','screen_updated_at'].includes(k)));
+a.equal(hash(preserved),d.image_review.original_media.payload_sha256,'game data, effects, names, dates and IDs must remain unchanged');
+a.equal(hash(Object.fromEntries(d.image_review.original_media.ids.map(id=>[id,d.media[id]]))),d.image_review.original_media.sha256,'existing media evidence must remain intact');
+const index=require('./discovery.cjs').buildIndex(d),http=new Map(audit.http_checks.map(x=>[x.url,x]));
+a.equal(index.length,audit.summary.search_items);
+a.equal(audit.records.length,audit.summary.initial_missing+audit.summary.existing_broken_images);
+a.equal(new Set(audit.records.map(x=>x.id)).size,audit.records.length);
+a.equal(audit.records.filter(x=>x.result==='filled').length,d.image_review.added_media_ids.length);
+for(const id of d.image_review.added_media_ids){const m=d.media[id],item=index.find(x=>x.id===id);a.equal(m.game,'poe2');a(http.get(m.url)?.ok,'unverified asset '+id);a.equal(item.image,m.url);a(m.checked_at&&m.http_checked_at);}
+for(const [id,r]of Object.entries(d.image_review.unresolved)){const item=index.find(x=>x.id===id);a(item,id);a(!item.image&&!item.sprite,id+' must stay explicitly unresolved');a.equal(item.imageStatus,state.label(r.status));}
+for(const entry of audit.http_checks.filter(x=>x.ok))a(entry.status===200&&entry.type.startsWith('image/')&&entry.bytes>0);
+const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');
+const cfg=JSON.parse(html.match(/id="asc-tree-config">([\s\S]*?)<\/script>/)[1]);
+const nodes=new Set([...cfg.nodes,...cfg.classes.flatMap(c=>c.preview)].map(n=>n.id));
+for(const id of Object.keys(cfg.media))a(nodes.has(id),'unrelated image metadata must not be embedded in the ascendancy viewer');
+// Simulate a failed table image: preserve headings and unrelated preview images.
+const frame={className:'entry-visual',textContent:''},tableImage={parentElement:frame,complete:true,naturalWidth:0,addEventListener(){}},otherFrame={textContent:'keep heading and preview'},otherImage={parentElement:otherFrame};
+const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)],handler=scripts.at(-1)[1];
+vm.runInNewContext(handler,{document:{querySelectorAll(selector){return selector==='.entry-visual img'?[tableImage]:[tableImage,otherImage];}}});
+a.equal(frame.textContent,'이미지 연결 오류');a.equal(otherFrame.textContent,'keep heading and preview');
+a(!fs.readFileSync(path.join(__dirname,'search-result.js'),'utf8').includes('준비중'));
+console.log(JSON.stringify({added:d.image_review.added_media_ids.length,remaining:audit.summary.remaining,preserved_game_data:true,http_checked:audit.summary.http_urls,image_failure_keeps_titles:true}));
