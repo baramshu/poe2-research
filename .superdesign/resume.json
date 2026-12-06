@@ -50,10 +50,10 @@
           "currentVersion": 5
         }
       },
-      "updatedAt": "2026-12-06T19:26:25.955Z",
+      "updatedAt": "2026-12-06T19:30:17.175Z",
       "baselineVersion": 2,
       "implementation": {
-        "status": "implemented_and_locally_verified",
+        "status": "deployed_and_publicly_verified",
         "scope": [
           "desktop",
           "tablet",
@@ -61,7 +61,8 @@
         ],
         "reviewDoc": "docs/DESIGN_REVIEW.md",
         "stylePath": "research/poe2-1.0/explorer-theme.css",
-        "nextDesignRouting": "incremental refresh: implementation changed source fingerprints; add explorer-theme.css as targeted context"
+        "nextDesignRouting": "incremental refresh: implementation changed source fingerprints; add explorer-theme.css as targeted context",
+        "releaseCommit": "e21071e77fc883f1078c3e641fce7b20ccf988972b4bcbe28b7191daab294e19"
       }
     }
   }
