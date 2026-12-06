@@ -1,12 +1,15 @@
 # 현재 작업 · 2026-12-07 KST
 
-- 목표: 이미지 준비중 전수 조사·0.5 기준 보완 후, 사용자가 지정한 Superdesign으로 웹페이지 디자인 개선.
-- 실제 Git 루트는 이 파일이 있는 poe2-research. 상위 개인 작업본은 수정/배포 기준이 아니다.
-- 이미지 완료: 검색 7,521개 전체 대조. 미연결 2,002개+기존 404 항목 2개 중 1,393개 이미지 연결(스킬 360, 보조 532, 전직 23, 고유 1, 용어 477).
-- 근거: PoE2DB 실제 img src·개별 엔티티 URL, PoB2 v0.23.1 고정 이름 목록, GGG PoE2 0.5.5 원화/부여 스킬. 기존 1.0 검증 이미지의 동일 용어집 재사용은 별도 구분. 역사적 0.5 비트맵 동일성·효과 재검증을 주장하지 않음.
-- 남은 611개: 구조 노드 244, 문서·기제 개념 191, 0.5 식별/이미지 미확인 172, 링크 오류 4개(2 URL의 아이템/용어집). 이유별 표시로 변경, 임의 PoE1 이미지 대체 없음.
-- 검증: 고유 URL 1,349개 HEAD 검사(정상 이미지 1,347, 기존 404 2). 전체 8종 테스트 통과. 효과·이름·기존 확인일·기존 media 해시 보존.
-- 실제 Chrome: 데스크톱/390×844에서 전염, 앗지리의 성찬식, 대가의 깜냥, 용어집 이미지 로딩; 포악함 공통 아이콘 표기; 카옴의 근본 오류 상태·제목 보존; 패스파인더 원화·전직 Enter 선택; 독립 고유 페이지 확인. 모바일 override 해제.
-- 이미지 보고서: docs/IMAGE_AUDIT.md. 상세 image-audit.json/image-baseline-0.5.json은 ID·상태 요약만 조회. 원시 HTML은 무시된 captures에만 보관.
-- 이미지 오류 처리 범위를 .entry-visual에 제한해 제목/전직 화면 삭제 방지. 전직 config에는 관련 노드 이미지 URL만 내장. 현재 브랜치 images/0.5-coverage, 배포 준비 완료, 아직 원격 반영 전.
-- 다음: 이미지 변경 커밋→원격 CI→main/Pages 확인. 그 후 Superdesign 연결 확인 및 디자인 작업. 기존 검색·필터·출처·전직 조작 보존, 디자인 수정 후 검사·실제 UI 검수·배포.
+- 목표/확정 범위: Superdesign 개선안을 데스크톱·태블릿·모바일에 구현하고 검증 후 배포.
+- 실제 Git 루트는 이 파일이 있는 poe2-research. 필요한 소스/문서 범위만 조회한다.
+- 이전 이미지 작업 완료: PR #3, main 36453c3, Pages 47687985155 성공. 1,393개 연결·남은 611개 이유별 구분. 세부는 docs/IMAGE_AUDIT.md만 필요할 때 읽는다.
+- 이번 구현: explorer-theme.css 반응형 스타일, discovery.cjs 결과/페이지 도구 줄, builder-view.cjs 테마 로딩, presentation-release.json UI 갱신일 분리. 기존 효과·정보 날짜·출처·검색/전직 동작 보존.
+- 검증: node scripts/run.cjs check 8종 통과. 이미지 검사에서 효과·이름·기존 정보 확인일·기존 media 해시 보존도 통과.
+- 실제 Chrome: 1280×900 3열·첫 결과 937→619px, 768×1024 2열, 390×844 1열·첫 결과 약833px. 페이지 가로 넘침 없음. 태그 AND89/OR384, 초기화·빈 결과0·2/627 페이지, 전직 Enter 선택, 독립 고유/용어집 검색 검수.
+- Superdesign 프로젝트 f644dc50-f097-4aae-be0e-6ed909716ca1. 초안 bc3245fa-18e6-4e0d-b457-6b0efc8b4c67 버전5(기준 재현 버전2).
+- 캔버스 https://superdesign.dev/teams/89be584d-77f3-4860-9cd7-33829a0949a4/projects/f644dc50-f097-4aae-be0e-6ed909716ca1
+- 미리보기 https://p.superdesign.dev/draft/bc3245fa-18e6-4e0d-b457-6b0efc8b4c67 . 검수·구현 요약은 docs/DESIGN_REVIEW.md.
+- 다음 디자인 요청: .superdesign/resume.json의 저장 ID/선택 문맥 우선. 구현으로 소스 해시가 바뀌었으므로 incremental refresh로 해당 파일과 explorer-theme.css 문맥만 보완. init 전체 재독·기준안 재생성 금지.
+- 로컬 도구: Superdesign CLI0.14.0, 모델 gemini-3.1-pro. npx가 없는 환경에서는 무시된 .superdesign/tooling/package/bin/npx-cli.js 사용. 인증/도구/로그는 Git에 포함하지 않음.
+- 현재 브랜치 design/superdesign-refresh. 로컬 구현·8종 검사·실제 UI 검수 완료, 배포 HTML staging 완료. 아직 이번 디자인의 원격 반영/배포 성공을 기록하지 않음.
+- 다음: 선택 파일 커밋→push→PR/CI 확인→main 병합→Pages 및 공개 데스크톱/모바일 화면 확인→이 파일에 최종 결과 기록.

@@ -1,0 +1,221 @@
+{
+  "route": "/",
+  "selectedTab": "summary",
+  "searchItems": 7521,
+  "currentDefaultResults": [
+    {
+      "id": "G015",
+      "ko": "감전 축적 덫",
+      "en": "Electrocution Trap",
+      "type": "스킬",
+      "summary": "전기 충격으로 Electrocution을 축적하며 대상의 Impale를 전기화한다.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Electrocution_Trap.webp",
+      "status": "사전 공개 · 시연 전사",
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Lightning",
+        "Hazard"
+      ]
+    },
+    {
+      "id": "DB014",
+      "ko": "강철비",
+      "en": "Rain of Steel",
+      "type": "스킬",
+      "summary": "강력 기절로 영광을 모아 검의 비를 부르며 검이 지면에 Buried Blade를 남긴다. Lv13 예시는 영광 40·투사체 18개.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Rain_of_Steel.webp",
+      "status": "사전 공개 · 본문 일부 또는 전체",
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Projectile",
+        "Trigger",
+        "Sustained",
+        "Duration",
+        "Conditional"
+      ]
+    },
+    {
+      "id": "ASC04-N07",
+      "ko": "강화 공격 피해",
+      "en": "Empowered Attack Damage",
+      "type": "전직 패시브",
+      "summary": "강화된 공격 피해 20% 증가.",
+      "image": "",
+      "status": "사전 공개 · 출시 전 잠정",
+      "imageStatus": "0.5 이미지 미확인"
+    },
+    {
+      "id": "G032",
+      "ko": "고르의 계약",
+      "en": "Covenant of Ghorr",
+      "type": "스킬",
+      "summary": "생명력을 지속 소비해 벌레 무리를 소환하고 범위 내 자신·아군의 지속 피해와 처치 회복을 강화한다.",
+      "image": "",
+      "status": "사전 공개 · 시연 전사",
+      "imageStatus": "0.5 이미지 미확인",
+      "tags": []
+    },
+    {
+      "id": "G038",
+      "ko": "고철 수집가",
+      "en": "Scrap Collector",
+      "type": "스킬",
+      "summary": "덫·수류탄 폭발이 Scrap Remnant를 남긴다. 고철 수집으로 얻은 Ordnance를 사용해 재사용 대기를 우회한다.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Scrap_Collector.webp",
+      "status": "사전 공개 · 시연 전사",
+      "tags": [
+        "Buff",
+        "Persistent",
+        "Remnant"
+      ]
+    },
+    {
+      "id": "G016",
+      "ko": "공허 덫",
+      "en": "Null Trap",
+      "type": "스킬",
+      "summary": "혼돈 폭발이 Engulf in Darkness를 발동해 어둠 생성 경로를 연다.",
+      "image": "",
+      "status": "사전 공개 · 시연 전사",
+      "imageStatus": "0.5 이미지 미확인",
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Chaos",
+        "Duration",
+        "Hazard"
+      ]
+    },
+    {
+      "id": "G055",
+      "ko": "과집중",
+      "en": "Overchannel",
+      "type": "보조 젬",
+      "summary": "집중 유지를 충분히 하면 피해를 높이고, 종료 직후 사용하는 비집중 스킬에도 같은 보너스를 넘긴다.",
+      "image": "",
+      "status": "사전 공개 · 시연 전사",
+      "imageStatus": "0.5 이미지 미확인",
+      "tags": [
+        "Support",
+        "Trigger",
+        "Channelling"
+      ]
+    },
+    {
+      "id": "DB053",
+      "ko": "교전",
+      "en": "Engage",
+      "type": "스킬",
+      "summary": "찌르기로 밀어내기·기절을 축적한다. Parried를 소비하면 폭발과 격분 충전 1개를 얻으며 다른 스킬 사용을 끊을 수 있다.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Engage.webp",
+      "status": "사전 공개 · 본문 일부 또는 전체",
+      "tags": [
+        "Attack",
+        "AoE",
+        "Melee",
+        "Strike"
+      ]
+    },
+    {
+      "id": "ASC04-N02",
+      "ko": "군기 지휘관",
+      "en": "Bannerlord",
+      "type": "전직 패시브",
+      "summary": "마라케스·카루이·바알·에조미어·칼구르 군기 중 하나를 선택해 부여.",
+      "image": "",
+      "status": "사전 공개 · 출시 전 잠정",
+      "imageStatus": "0.5 이미지 미확인"
+    },
+    {
+      "id": "G017",
+      "ko": "군집 덫",
+      "en": "Cluster Trap",
+      "type": "스킬",
+      "summary": "주 덫과 소형 폭탄 모두 Impale를 부여한다. 폭탄은 지연 또는 기폭으로 폭발한다.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Cluster_Trap.webp",
+      "status": "사전 공개 · 시연 전사",
+      "tags": [
+        "Attack",
+        "AoE",
+        "Projectile",
+        "Trigger",
+        "Physical",
+        "Hazard"
+      ]
+    },
+    {
+      "id": "G008",
+      "ko": "기만",
+      "en": "Duplicity",
+      "type": "스킬",
+      "summary": "피격을 유도해 대신 맞을 음영을 남기고 적 뒤에서 은신한다. 막는 과정에 강력 기절 축적이 생긴다.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Duplicity.webp",
+      "status": "사전 공개 · 시연 전사",
+      "tags": [
+        "Attack",
+        "AoE",
+        "Trigger",
+        "Duration",
+        "Channelling",
+        "Remnant"
+      ]
+    },
+    {
+      "id": "G018",
+      "ko": "기폭",
+      "en": "Detonate",
+      "type": "스킬",
+      "summary": "설치 순서대로 덫을 기폭한다. 은신 중 사용하면 기습 판정과 Darkness 피해 보너스를 받는다고 전사된다.",
+      "image": "https://cdn.poe2db.tw/image/1.0.0/Detonate.webp",
+      "status": "사전 공개 · 시연 전사",
+      "tags": []
+    }
+  ],
+  "examples": [
+    {
+      "id": "G064",
+      "ko": "연쇄",
+      "en": "Chain",
+      "type": "보조 젬",
+      "image": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ChainSupport.webp",
+      "status": "사전 공개 · 보도·전언"
+    },
+    {
+      "id": "U125",
+      "ko": "대가의 깜냥 연을 맺는 고리",
+      "en": "The Master's Reach",
+      "type": "고유 아이템",
+      "image": "https://cdn.poe2db.tw/image/Art/2DItems/Armours/Gloves/Uniques/Darkreach.webp",
+      "status": "일반 DB · 버전 미확정"
+    },
+    {
+      "id": "ASC12",
+      "ko": "데드아이",
+      "en": "Deadeye",
+      "type": "직업·전직",
+      "image": "https://cdn.poe2db.tw/image/Art/2DArt/BaseClassIllustrations/DeadeyeAscendancy.webp",
+      "status": "목록 확인 · 변경 미검수"
+    },
+    {
+      "id": "GK0001",
+      "ko": "전염",
+      "en": "Contagion",
+      "type": "스킬",
+      "image": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WitchContagion.webp",
+      "status": "일반 DB 태그 · 버전 미확정"
+    }
+  ],
+  "sourceRule": "Use exact public image URLs from these samples; do not fabricate substitute art or effects.",
+  "meta": {
+    "information_checked_at": "2026-12-03 KST",
+    "screen_updated_at": "2026-12-06T18:45:53.818Z",
+    "default_page": 1,
+    "page_size": 12,
+    "pages": 627
+  }
+}

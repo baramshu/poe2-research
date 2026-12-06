@@ -13,3 +13,6 @@ artifacts/
 *.log
 .env
 .env.*
+.superdesign/tmp/
+.superdesign/tooling/
+.superdesign/cache/
