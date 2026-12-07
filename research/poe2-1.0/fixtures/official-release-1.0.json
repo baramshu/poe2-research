@@ -1,0 +1,178 @@
+{
+  "checked_at": "2026-12-07 KST",
+  "manifest": {
+    "url": "https://pathofexile2.com/internal-api/content/league-announcement",
+    "sha256": "346294616ed454bb68cf8851f7910188b2545fdc157350d8f8eebb41899d7f24"
+  },
+  "components": [
+    {
+      "component": "league-announcement",
+      "language": {
+        "url": "https://web.poecdn.com/dist/ko_KR.6711207ec917.json",
+        "sha256": "6711207ec9178a999bc2a89b5848c8a9f866dc44e02301602bd9feb32e0d8553"
+      },
+      "module": {
+        "url": "https://web.poecdn.com/dist/js/chunk.aUVDkPWjZeeT.js",
+        "sha256": "633b84e653f48349abf6717430777830fceae79a1284c7bedffa00ae10a87c6f"
+      },
+      "entries": 8,
+      "prose": 2,
+      "matched": 2
+    },
+    {
+      "component": "campaign",
+      "language": {
+        "url": "https://web.poecdn.com/dist/ko_KR.e1cfe576f210.json",
+        "sha256": "e1cfe576f2102aa22c291e436a087318b1d2fe4654a86a0bf01bd2ecc8b80766"
+      },
+      "module": {
+        "url": "https://web.poecdn.com/dist/js/chunk.5h6s5wbX_ucu.js",
+        "sha256": "68361cf5a13d5ddafa32323a2f4bd1c06b9cac01051640e6910ec2e623ba3eb1"
+      },
+      "entries": 7,
+      "prose": 4,
+      "matched": 4
+    },
+    {
+      "component": "classes",
+      "language": {
+        "url": "https://web.poecdn.com/dist/ko_KR.34668c5bb60f.json",
+        "sha256": "34668c5bb60f03971561a501c3bdceb103aacb679c9b7d7a6e354991b2195c6b"
+      },
+      "module": {
+        "url": "https://web.poecdn.com/dist/js/chunk.eoCrHcew-vGB.js",
+        "sha256": "b6fc4bb5b67bd7eedc5f80ff66639744882c295754627c54c556510218896735"
+      },
+      "entries": 30,
+      "prose": 16,
+      "matched": 16
+    },
+    {
+      "component": "conquerors",
+      "language": {
+        "url": "https://web.poecdn.com/dist/ko_KR.c94f31facfe6.json",
+        "sha256": "c94f31facfe604abff9b404efd6a1926a74ea9622dd3d261ccb2fba7d5a0f8d6"
+      },
+      "module": {
+        "url": "https://web.poecdn.com/dist/js/chunk.rWYnbBhp9dxx.js",
+        "sha256": "e48b88737c145227995563dea0cb4fea03c085af939dcda79b4b2c310e983014"
+      },
+      "entries": 24,
+      "prose": 16,
+      "matched": 16
+    },
+    {
+      "component": "other",
+      "language": {
+        "url": "https://web.poecdn.com/dist/ko_KR.67534c5b7522.json",
+        "sha256": "67534c5b7522bd1124ffe8a97a4fe8f9a9ccd12a428ccc1ac335da7c77b0d585"
+      },
+      "module": {
+        "url": "https://web.poecdn.com/dist/js/chunk.CUmHRDKJH_uU.js",
+        "sha256": "66f442653fc98b11e94b442dd501643c8d348c74aee3133a55db5f33a6b40f74"
+      },
+      "entries": 18,
+      "prose": 10,
+      "matched": 10
+    }
+  ],
+  "facts": [
+    {
+      "id": "O001",
+      "sources": [
+        "S791",
+        "S35",
+        "S796"
+      ]
+    },
+    {
+      "id": "O002",
+      "sources": [
+        "S791"
+      ]
+    },
+    {
+      "id": "O003",
+      "sources": [
+        "S791"
+      ]
+    },
+    {
+      "id": "O004",
+      "sources": [
+        "S792"
+      ]
+    },
+    {
+      "id": "O005",
+      "sources": [
+        "S792"
+      ]
+    },
+    {
+      "id": "O006",
+      "sources": [
+        "S792"
+      ]
+    },
+    {
+      "id": "O007",
+      "sources": [
+        "S792",
+        "S754"
+      ]
+    },
+    {
+      "id": "O008",
+      "sources": [
+        "S793",
+        "S781"
+      ]
+    },
+    {
+      "id": "O009",
+      "sources": [
+        "S794"
+      ]
+    },
+    {
+      "id": "O010",
+      "sources": [
+        "S795"
+      ]
+    },
+    {
+      "id": "O011",
+      "sources": [
+        "S797",
+        "S778"
+      ]
+    },
+    {
+      "id": "O012",
+      "sources": [
+        "S798",
+        "S779"
+      ]
+    },
+    {
+      "id": "O013",
+      "sources": [
+        "S799",
+        "S07"
+      ]
+    },
+    {
+      "id": "O014",
+      "sources": [
+        "S781"
+      ]
+    }
+  ],
+  "tree": {
+    "repository": "grindinggear/poe2-skilltree-export",
+    "latest_commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+    "version": "0.5.5",
+    "checked_at": "2026-12-07 KST"
+  }
+}

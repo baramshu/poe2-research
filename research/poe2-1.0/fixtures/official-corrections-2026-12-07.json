@@ -1,0 +1,267 @@
+{
+  "checked_at": "2026-12-07 KST",
+  "reason": "GGG 공식 공개 한영 콘텐츠 및 한국 공지 본문 직접 대조. 이름·확인 수준·출처만 정정하고 효과·패시브는 보존.",
+  "collections": {
+    "glossary": [
+      {
+        "id": "assassin",
+        "before_fields": {
+          "ko": "어쌔신",
+          "note": "일반 명사 암살자·PoE1 어쌔신과 버전 구분. 1.0 공식 한국어 대응 미확인.",
+          "translation": "임시",
+          "sources": [
+            "S04"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "어쌔신",
+          "note": "공식 정식 출시 소개에서 어쌔신 확인. 일반 명사 암살자·PoE1 전직 효과와 구분.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "infiltrator",
+        "before_fields": {
+          "ko": "인필트레이터",
+          "note": "2026-12-03 한국 공식 공지로 확정. 기존 임시 번역 잠입자·침투자는 검색 별칭으로 보존.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S35"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "인필트레이터",
+          "note": "공식 한국 공지와 GGG 소개에서 확인. 기존 잠입자·침투자는 검색 별칭으로 보존.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S35",
+            "S791",
+            "S796"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "knight",
+        "before_fields": {
+          "ko": "기사",
+          "note": "나이트. Squire와 구분. 한국어 공식명 미확인.",
+          "translation": "임시",
+          "sources": [
+            "S04",
+            "S11"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "나이트",
+          "note": "공식 정식 출시 소개 표기 나이트. 기존 작업 번역 기사도 검색 별칭으로 보존. Squire(종자)와 구분.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S11",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "master-at-arms",
+        "before_fields": {
+          "ko": "무기의 달인",
+          "note": "마스터 앳 암즈. 한국어 공식명 미확인.",
+          "translation": "임시",
+          "sources": [
+            "S04"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "마스터 앳 암즈",
+          "note": "공식 정식 출시 소개 표기. 기존 작업 번역 무기의 달인은 검색 별칭으로 보존. 전직 상세 효과는 공식 미확보.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "ready-stance",
+        "before_fields": {
+          "ko": "준비 자세",
+          "note": "Blood/Sand Stance와 무조건 동시 적용된다고 가정하지 않기.",
+          "translation": "임시",
+          "sources": [
+            "S04"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "준비 태세",
+          "note": "공식 소개 표기. 기존 준비 자세는 별칭. 핏빛/모래 태세의 스킬별 관계·보스 진입 조건은 별도 확인.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "blood-stance",
+        "before_fields": {
+          "ko": "피 자세",
+          "note": "혈액 지대(Blood Ground)·출혈(Bleeding)과 구분.",
+          "translation": "임시",
+          "sources": [
+            "S04"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "핏빛 태세",
+          "note": "공식 소개 표기. 기존 피 자세·피의 태세는 별칭. 혈액 지대(Blood Ground)·출혈(Bleeding)과 구분.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "sand-stance",
+        "before_fields": {
+          "ko": "모래 자세",
+          "note": "PoE1 Blood and Sand 젬의 수치 복사 금지.",
+          "translation": "임시",
+          "sources": [
+            "S04"
+          ],
+          "checked_at": "2026-12-02 KST"
+        },
+        "after_fields": {
+          "ko": "모래 태세",
+          "note": "공식 소개 표기. 기존 모래 자세는 별칭. PoE1 Blood and Sand의 수치 복사 금지.",
+          "translation": "공식",
+          "sources": [
+            "S04",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      }
+    ],
+    "ascendancies": [
+      {
+        "id": "ASC01",
+        "before_fields": {
+          "ko": "어쌔신",
+          "translation": "임시",
+          "limits": "PoE1 어쌔신의 효과를 PoE2에 복사하지 않는다.",
+          "sources": [
+            "S04",
+            "S691"
+          ],
+          "checked_at": "2026-12-03 KST"
+        },
+        "after_fields": {
+          "ko": "어쌔신",
+          "translation": "공식",
+          "limits": "PoE1 어쌔신의 효과를 PoE2에 복사하지 않는다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+          "sources": [
+            "S04",
+            "S691",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "ASC02",
+        "before_fields": {
+          "ko": "인필트레이터",
+          "translation": "공식",
+          "limits": "공식 한국어명은 인필트레이터. DB의 Longliner·Phantom 미사용 노드는 별도로 취급한다.",
+          "sources": [
+            "S35",
+            "S41",
+            "S692"
+          ],
+          "checked_at": "2026-12-03 KST"
+        },
+        "after_fields": {
+          "ko": "인필트레이터",
+          "translation": "공식",
+          "limits": "공식 한국어명은 인필트레이터. DB의 Longliner·Phantom 미사용 노드는 별도로 취급한다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+          "sources": [
+            "S35",
+            "S41",
+            "S692",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "ASC03",
+        "before_fields": {
+          "ko": "무기의 달인",
+          "translation": "임시",
+          "limits": "무기의 달인은 임시 번역. 듀얼리스트 공통 자세 스킬을 이 전직 전용 효과로 귀속하지 않는다.",
+          "sources": [
+            "S04",
+            "S694"
+          ],
+          "checked_at": "2026-12-03 KST"
+        },
+        "after_fields": {
+          "ko": "마스터 앳 암즈",
+          "translation": "공식",
+          "limits": "공식 소개의 한국어명은 마스터 앳 암즈. 기존 무기의 달인은 검색 별칭. 듀얼리스트 공통 자세를 전직 전용 효과로 귀속하지 않으며 상세 노드는 공식 미확보. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+          "sources": [
+            "S04",
+            "S694",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      },
+      {
+        "id": "ASC04",
+        "before_fields": {
+          "ko": "기사",
+          "translation": "임시",
+          "limits": "Glory와 Valour를 동의어로 쓰지 않는다. DB 상단의 Giller 미사용 노드와 본문 전사를 구분한다.",
+          "sources": [
+            "S04",
+            "S693"
+          ],
+          "checked_at": "2026-12-03 KST"
+        },
+        "after_fields": {
+          "ko": "나이트",
+          "translation": "공식",
+          "limits": "Glory와 Valour를 동의어로 쓰지 않는다. DB 상단의 Giller 미사용 노드와 본문 전사를 구분한다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+          "sources": [
+            "S04",
+            "S693",
+            "S791"
+          ],
+          "checked_at": "2026-12-07 KST"
+        }
+      }
+    ]
+  }
+}

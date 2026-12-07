@@ -4,7 +4,16 @@ const hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex'
 // Keep the image-only release checksum as a historical receipt. Later research
 // revisions can update reviewed claims/dates while entity effects remain frozen.
 const baseline=require('./fixtures/research-content-baseline.json');
-for(const [key,digest]of Object.entries(baseline.fields))a.equal(hash(d[key]),digest,'unchanged content field '+key);
+const corrections=require('./fixtures/official-corrections-2026-12-07.json');
+for(const [key,digest]of Object.entries(baseline.fields)){
+ const restored=structuredClone(d[key]);
+ for(const correction of corrections.collections[key]||[]){
+  const item=restored.find(x=>x.id===correction.id);a(item,'reviewed item must remain '+correction.id);
+  for(const [field,expected]of Object.entries(correction.after_fields))a.deepEqual(item[field],expected,'reviewed field '+correction.id+'.'+field);
+  Object.assign(item,correction.before_fields);
+ }
+ a.equal(hash(restored),digest,'unchanged content field '+key);
+}
 a.equal(hash(d.claims.filter(c=>!baseline.updated_claim_ids.includes(c.id))),baseline.unchanged_claims,'unreviewed claims must remain intact');
 a.equal(hash(Object.fromEntries(d.image_review.original_media.ids.map(id=>[id,d.media[id]]))),d.image_review.original_media.sha256,'existing media evidence must remain intact');
 const index=require('./discovery.cjs').buildIndex(d),http=new Map(audit.http_checks.map(x=>[x.url,x]));

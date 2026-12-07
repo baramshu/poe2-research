@@ -83,8 +83,8 @@
       "published": "2026-12-01",
       "access": "공식 본문",
       "origin": "GGG-death-recap",
-      "note": "이번 조사에서 확인한 최신 공식 기능 공지.",
-      "checked": "2026-12-02 KST",
+      "note": "이번 조사에서 확인한 최신 공식 기능 공지. 공식 대조 작업에서 한국어 본문 재확인. 원문 게시일은 표시 시간대 차이가 있어 임의 변환하지 않음.",
+      "checked": "2026-12-07 KST",
       "source_date": "2026-12-01",
       "date_kind": "게시일"
     },
@@ -419,8 +419,8 @@
       "published": "2026-12-03 KST",
       "access": "공식 한국어 본문",
       "origin": "GGG-infiltrator",
-      "note": "공식 한글명 인필트레이터·음영 확인. 게시 화면에 지역별 시각 차이가 있어 본문 표시 12/3 KST와 글로벌 12/2 PST를 구분.",
-      "checked": "2026-12-03 KST",
+      "note": "공식 한글명 인필트레이터·음영 확인. 게시 화면에 지역별 시각 차이가 있어 본문 표시 12/3 KST와 글로벌 12/2 PST를 구분. 공식 대조 작업에서 한국어 본문 재확인. 원문 게시일은 표시 시간대 차이가 있어 임의 변환하지 않음.",
+      "checked": "2026-12-07 KST",
       "source_date": "2026-12-03",
       "date_kind": "한국어 공지 화면의 게시일"
     },
@@ -9653,8 +9653,8 @@
       "date_kind": "공식 데이터 커밋일",
       "origin": "GGG-official-tree-0.5.5",
       "access": "고정 커밋 JSON 전체 수집",
-      "checked": "2026-12-06T16:37:14.727Z",
-      "note": "전체 5,153개 노드, 6,076개 연결. 1.0 공개 예정 트리와 구분. 노드 ID·좌표·효과·연결을 보존."
+      "checked": "2026-12-07 KST",
+      "note": "전체 5,153개 노드, 6,076개 연결. 1.0 공개 예정 트리와 구분. 노드 ID·좌표·효과·연결을 보존. 12/7 GitHub 최신커밋 API 재확인: bd87e6512c92b868542eddfb1ba4ea8b6dc2da36, 메시지0.5.5. 1.0 export 미확보."
     },
     {
       "id": "S755",
@@ -9942,7 +9942,7 @@
       "origin": "GGG-QoL-2026-12-03",
       "access": "본문 표시 텍스트 · 연결 영상/댓글 직접 검수 제외",
       "checked": "2026-12-07 KST",
-      "note": "본문 입력 장치 전환·일시정지 UI 조작 확인. 목록과 본문의 표시 시각 차이는 날짜 이상으로 확정하지 않음."
+      "note": "본문 입력 장치 전환·일시정지 UI 조작 확인. 목록과 본문의 표시 시각 차이는 날짜 이상으로 확정하지 않음. 공식 대조 작업에서 한국어 본문 재확인. 원문 게시일은 표시 시간대 차이가 있어 임의 변환하지 않음."
     },
     {
       "id": "S779",
@@ -9954,7 +9954,7 @@
       "origin": "GGG-couch-coop-2026-12-04",
       "access": "본문 표시 텍스트 · 연결 영상/댓글 직접 검수 제외",
       "checked": "2026-12-07 KST",
-      "note": "PoE2 정식 출시 시 콘솔 두 번째 계정 지원 공지 본문 확인."
+      "note": "PoE2 정식 출시 시 콘솔 두 번째 계정 지원 공지 본문 확인. 공식 대조 작업에서 한국어 본문 재확인. 원문 게시일은 표시 시간대 차이가 있어 임의 변환하지 않음."
     },
     {
       "id": "S780",
@@ -9978,7 +9978,7 @@
       "origin": "GGG-launch",
       "access": "본문 표시 텍스트 · 연결 영상/댓글 직접 검수 제외",
       "checked": "2026-12-07 KST",
-      "note": "한국 출시 날짜·무료화·신규 액트/클래스 소개 본문 확인. 세부 배율·노드 효과의 근거는 아님."
+      "note": "한국 출시 날짜·무료화·신규 액트/클래스 소개 본문 확인. 세부 배율·노드 효과의 근거는 아님. 공식 대조 작업에서 한국어 본문 재확인. 원문 게시일은 표시 시간대 차이가 있어 임의 변환하지 않음."
     },
     {
       "id": "S782",
@@ -10087,6 +10087,178 @@
       "access": "본문 직접 열람 · 버전/수정일/운용 대조",
       "checked": "2026-12-07 KST",
       "note": "브라우저 최신 본문·레벨 전환·장비·WIP 확인. 전직 선택 확정 미확보; Vaal Standard 연계의 전직 의존성을 따로 표시. 영상·실행·스냅샷·최종 트리 미검증. 고유 조련의 변경으로 확정150% 추가 원소 전제를 보류."
+    },
+    {
+      "id": "S791",
+      "title": "GGG · 정식 출시 직업·전직 한영 공식 콘텐츠",
+      "url": "https://pathofexile2.com/fullrelease/classes",
+      "published": "공식 소개 페이지 · 게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "GGG-fullrelease-official",
+      "access": "공식 페이지 연결 manifest·한국어 콘텐츠·영문 키·실제 화면 모듈의 문구 일치 검수",
+      "checked": "2026-12-07 KST",
+      "note": "일반 소개 문구의 확인. 전체1.0 밸런스 패치나 실행 데이터로 취급하지 않음. 한국어 표기가 DB와 다르면 별칭으로 보존.",
+      "official_capture": {
+        "manifest": {
+          "url": "https://pathofexile2.com/internal-api/content/league-announcement",
+          "sha256": "346294616ed454bb68cf8851f7910188b2545fdc157350d8f8eebb41899d7f24"
+        },
+        "language": {
+          "url": "https://web.poecdn.com/dist/ko_KR.34668c5bb60f.json",
+          "sha256": "34668c5bb60f03971561a501c3bdceb103aacb679c9b7d7a6e354991b2195c6b"
+        },
+        "module": {
+          "url": "https://web.poecdn.com/dist/js/chunk.eoCrHcew-vGB.js",
+          "sha256": "b6fc4bb5b67bd7eedc5f80ff66639744882c295754627c54c556510218896735"
+        },
+        "prose": 16,
+        "matched": 16
+      }
+    },
+    {
+      "id": "S792",
+      "title": "GGG · 정식 출시 기존 직업·스킬·트리 변경",
+      "url": "https://pathofexile2.com/fullrelease/other",
+      "published": "공식 소개 페이지 · 게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "GGG-fullrelease-official",
+      "access": "공식 페이지 연결 manifest·한국어 콘텐츠·영문 키·실제 화면 모듈의 문구 일치 검수",
+      "checked": "2026-12-07 KST",
+      "note": "일반 소개 문구의 확인. 전체1.0 밸런스 패치나 실행 데이터로 취급하지 않음. 한국어 표기가 DB와 다르면 별칭으로 보존.",
+      "official_capture": {
+        "manifest": {
+          "url": "https://pathofexile2.com/internal-api/content/league-announcement",
+          "sha256": "346294616ed454bb68cf8851f7910188b2545fdc157350d8f8eebb41899d7f24"
+        },
+        "language": {
+          "url": "https://web.poecdn.com/dist/ko_KR.67534c5b7522.json",
+          "sha256": "67534c5b7522bd1124ffe8a97a4fe8f9a9ccd12a428ccc1ac335da7c77b0d585"
+        },
+        "module": {
+          "url": "https://web.poecdn.com/dist/js/chunk.CUmHRDKJH_uU.js",
+          "sha256": "66f442653fc98b11e94b442dd501643c8d348c74aee3133a55db5f33a6b40f74"
+        },
+        "prose": 10,
+        "matched": 10
+      }
+    },
+    {
+      "id": "S793",
+      "title": "GGG · 정식 출시 5·6막 공식 콘텐츠",
+      "url": "https://pathofexile2.com/fullrelease/campaign",
+      "published": "공식 소개 페이지 · 게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "GGG-fullrelease-official",
+      "access": "공식 페이지 연결 manifest·한국어 콘텐츠·영문 키·실제 화면 모듈의 문구 일치 검수",
+      "checked": "2026-12-07 KST",
+      "note": "일반 소개 문구의 확인. 전체1.0 밸런스 패치나 실행 데이터로 취급하지 않음. 한국어 표기가 DB와 다르면 별칭으로 보존.",
+      "official_capture": {
+        "manifest": {
+          "url": "https://pathofexile2.com/internal-api/content/league-announcement",
+          "sha256": "346294616ed454bb68cf8851f7910188b2545fdc157350d8f8eebb41899d7f24"
+        },
+        "language": {
+          "url": "https://web.poecdn.com/dist/ko_KR.e1cfe576f210.json",
+          "sha256": "e1cfe576f2102aa22c291e436a087318b1d2fe4654a86a0bf01bd2ecc8b80766"
+        },
+        "module": {
+          "url": "https://web.poecdn.com/dist/js/chunk.5h6s5wbX_ucu.js",
+          "sha256": "68361cf5a13d5ddafa32323a2f4bd1c06b9cac01051640e6910ec2e623ba3eb1"
+        },
+        "prose": 4,
+        "matched": 4
+      }
+    },
+    {
+      "id": "S794",
+      "title": "GGG · 레이클라스트의 정복자들 공식 콘텐츠",
+      "url": "https://pathofexile2.com/fullrelease/conquerors",
+      "published": "공식 소개 페이지 · 게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "GGG-fullrelease-official",
+      "access": "공식 페이지 연결 manifest·한국어 콘텐츠·영문 키·실제 화면 모듈의 문구 일치 검수",
+      "checked": "2026-12-07 KST",
+      "note": "일반 소개 문구의 확인. 전체1.0 밸런스 패치나 실행 데이터로 취급하지 않음. 한국어 표기가 DB와 다르면 별칭으로 보존.",
+      "official_capture": {
+        "manifest": {
+          "url": "https://pathofexile2.com/internal-api/content/league-announcement",
+          "sha256": "346294616ed454bb68cf8851f7910188b2545fdc157350d8f8eebb41899d7f24"
+        },
+        "language": {
+          "url": "https://web.poecdn.com/dist/ko_KR.c94f31facfe6.json",
+          "sha256": "c94f31facfe604abff9b404efd6a1926a74ea9622dd3d261ccb2fba7d5a0f8d6"
+        },
+        "module": {
+          "url": "https://web.poecdn.com/dist/js/chunk.rWYnbBhp9dxx.js",
+          "sha256": "e48b88737c145227995563dea0cb4fea03c085af939dcda79b4b2c310e983014"
+        },
+        "prose": 16,
+        "matched": 16
+      }
+    },
+    {
+      "id": "S795",
+      "title": "GGG · Mac 클라이언트 지원 공지",
+      "url": "https://www.pathofexile.com/forum/view-thread/4022317",
+      "published": "2026-12-06 · 원문 표시 날짜(표시 시간대 미확인)",
+      "source_date": "2026-12-06",
+      "date_kind": "게시일 표시",
+      "origin": "GGG-fullrelease-official",
+      "access": "GGG 공식 공지 본문 직접 열람 · 영상·전체 댓글 미검수",
+      "checked": "2026-12-07 KST",
+      "note": "독립/Steam Mac 클라이언트와 최소 사양을 본문으로 확인. 전체 플랫폼 다운로드 용량으로 일반화하지 않음."
+    },
+    {
+      "id": "S796",
+      "title": "GGG · Infiltrator 공식 소개 본문",
+      "url": "https://www.pathofexile.com/forum/view-thread/4022027",
+      "published": "2026-12-03 · 원문 표시 날짜(표시 시간대 미확인)",
+      "source_date": "2026-12-03",
+      "date_kind": "게시일 표시",
+      "origin": "GGG-fullrelease-official",
+      "access": "GGG 공식 공지 본문 직접 열람 · 영상·전체 댓글 미검수",
+      "checked": "2026-12-07 KST",
+      "note": "본문의 기능/정체성만 확인, 세부 노드·숫자·영상 내용으로 확대하지 않음."
+    },
+    {
+      "id": "S797",
+      "title": "GGG · Hotswapping·Active Pause 공식 본문",
+      "url": "https://www.pathofexile.com/forum/view-thread/4022238",
+      "published": "2026-12-04 · 원문 표시 날짜(표시 시간대 미확인)",
+      "source_date": "2026-12-04",
+      "date_kind": "게시일 표시",
+      "origin": "GGG-fullrelease-official",
+      "access": "GGG 공식 공지 본문 직접 열람 · 영상·전체 댓글 미검수",
+      "checked": "2026-12-07 KST",
+      "note": "본문의 기능/정체성만 확인, 세부 노드·숫자·영상 내용으로 확대하지 않음."
+    },
+    {
+      "id": "S798",
+      "title": "GGG · 콘솔 로컬 협동 두 계정 공식 본문",
+      "url": "https://www.pathofexile.com/forum/view-thread/4022314",
+      "published": "2026-12-05 · 원문 표시 날짜(표시 시간대 미확인)",
+      "source_date": "2026-12-05",
+      "date_kind": "게시일 표시",
+      "origin": "GGG-fullrelease-official",
+      "access": "GGG 공식 공지 본문 직접 열람 · 영상·전체 댓글 미검수",
+      "checked": "2026-12-07 KST",
+      "note": "두 번째 계정 지원은 consoles라고 명시. PC까지 확대하지 않음."
+    },
+    {
+      "id": "S799",
+      "title": "GGG · Death Recap 공식 본문",
+      "url": "https://www.pathofexile.com/forum/view-thread/4021629",
+      "published": "2026-12-01 · 원문 표시 날짜(표시 시간대 미확인)",
+      "source_date": "2026-12-01",
+      "date_kind": "게시일 표시",
+      "origin": "GGG-fullrelease-official",
+      "access": "GGG 공식 공지 본문 직접 열람 · 영상·전체 댓글 미검수",
+      "checked": "2026-12-07 KST",
+      "note": "본문의 기능/정체성만 확인, 세부 노드·숫자·영상 내용으로 확대하지 않음."
     }
   ],
   "claims": [
@@ -10463,15 +10635,18 @@
     {
       "id": "C22",
       "category": "출시",
-      "status": "DB 번역 · 원문 대조 전",
+      "status": "공식 부분 대조 · 전문 미확보",
       "title": "전체 1.0 패치 문서 · 텐센트 번역 확보",
       "detail": "12/7 PoE2DB 최신 페이지에서 텐센트 중국 패치 번역 전문을 확보했다. 독·꿰뚫기·동결·보조·석궁·전직·아이템·캠페인 핵심 변경을 별도 요약했다.",
       "sources": [
         "S787",
         "S780",
-        "S10"
+        "S10",
+        "S792",
+        "S793",
+        "S794"
       ],
-      "check": "검색 도구의 과거 인터뷰 본문과 브라우저 최신 전문이 달랐다. 한·영 공식 패치 목록 열람 범위에서는 전체1.0 원문을 확보하지 못했으며 중국 원문 직접 대조도 미완료.",
+      "check": "GGG·카카오 공식 공지와 공식 소개 콘텐츠를 직접 대조했다. 전체 국제판·중국어 패치 원문은 여전히 미확보이며 세부 밸런스 수치를 공식 확정으로 승격하지 않았다.",
       "impact": "패치·공개 정보 탭 상단의 1.0 패치 핵심 변경과 액트 계획의 패치 영향을 함께 확인. 신규 영문명 자동 치환·0.5 데이터 덮어쓰기 금지.",
       "timestamp": "",
       "information_date": "2026-12-07",
@@ -10917,13 +11092,14 @@
       "id": "assassin",
       "ko": "어쌔신",
       "en": "Assassin",
-      "translation": "임시",
+      "translation": "공식",
       "definition": "쉐도우의 전직명",
-      "note": "일반 명사 암살자·PoE1 어쌔신과 버전 구분. 1.0 공식 한국어 대응 미확인.",
+      "note": "공식 정식 출시 소개에서 어쌔신 확인. 일반 명사 암살자·PoE1 전직 효과와 구분.",
       "sources": [
-        "S04"
+        "S04",
+        "S791"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "infiltrator",
@@ -10931,37 +11107,41 @@
       "en": "Infiltrator",
       "translation": "공식",
       "definition": "쉐도우의 전직명",
-      "note": "2026-12-03 한국 공식 공지로 확정. 기존 임시 번역 잠입자·침투자는 검색 별칭으로 보존.",
+      "note": "공식 한국 공지와 GGG 소개에서 확인. 기존 잠입자·침투자는 검색 별칭으로 보존.",
       "sources": [
         "S04",
-        "S35"
+        "S35",
+        "S791",
+        "S796"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "knight",
-      "ko": "기사",
+      "ko": "나이트",
       "en": "Knight",
-      "translation": "임시",
+      "translation": "공식",
       "definition": "듀얼리스트의 전직명",
-      "note": "나이트. Squire와 구분. 한국어 공식명 미확인.",
+      "note": "공식 정식 출시 소개 표기 나이트. 기존 작업 번역 기사도 검색 별칭으로 보존. Squire(종자)와 구분.",
       "sources": [
         "S04",
-        "S11"
+        "S11",
+        "S791"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "master-at-arms",
-      "ko": "무기의 달인",
+      "ko": "마스터 앳 암즈",
       "en": "Master-at-Arms",
-      "translation": "임시",
+      "translation": "공식",
       "definition": "듀얼리스트의 전직명",
-      "note": "마스터 앳 암즈. 한국어 공식명 미확인.",
+      "note": "공식 정식 출시 소개 표기. 기존 작업 번역 무기의 달인은 검색 별칭으로 보존. 전직 상세 효과는 공식 미확보.",
       "sources": [
-        "S04"
+        "S04",
+        "S791"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "squire",
@@ -11101,39 +11281,42 @@
     },
     {
       "id": "ready-stance",
-      "ko": "준비 자세",
+      "ko": "준비 태세",
       "en": "Ready Stance",
-      "translation": "임시",
+      "translation": "공식",
       "definition": "검 스킬 강화 자세명",
-      "note": "Blood/Sand Stance와 무조건 동시 적용된다고 가정하지 않기.",
+      "note": "공식 소개 표기. 기존 준비 자세는 별칭. 핏빛/모래 태세의 스킬별 관계·보스 진입 조건은 별도 확인.",
       "sources": [
-        "S04"
+        "S04",
+        "S791"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "blood-stance",
-      "ko": "피 자세",
+      "ko": "핏빛 태세",
       "en": "Blood Stance",
-      "translation": "임시",
+      "translation": "공식",
       "definition": "공개된 자세명",
-      "note": "혈액 지대(Blood Ground)·출혈(Bleeding)과 구분.",
+      "note": "공식 소개 표기. 기존 피 자세·피의 태세는 별칭. 혈액 지대(Blood Ground)·출혈(Bleeding)과 구분.",
       "sources": [
-        "S04"
+        "S04",
+        "S791"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "sand-stance",
-      "ko": "모래 자세",
+      "ko": "모래 태세",
       "en": "Sand Stance",
-      "translation": "임시",
+      "translation": "공식",
       "definition": "공개된 자세명",
-      "note": "PoE1 Blood and Sand 젬의 수치 복사 금지.",
+      "note": "공식 소개 표기. 기존 모래 자세는 별칭. PoE1 Blood and Sand의 수치 복사 금지.",
       "sources": [
-        "S04"
+        "S04",
+        "S791"
       ],
-      "checked_at": "2026-12-02 KST"
+      "checked_at": "2026-12-07 KST"
     },
     {
       "id": "campaign",
@@ -20138,6 +20321,10 @@
     {
       "date": "2026-12-07",
       "summary": "텐센트 중국판을 번역한 PoE2DB1.0 전문 확보: 핵심17주제 검색·기존 DB 패치 연결·액트 계획 대조. 다른 제작자 스타터3건 추가."
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "GGG 공식 공개 콘텐츠·한영 공지9개 추가/기존5개 재검수. 공식14개 범위·번역 수치 구분, 명칭 별칭·콘솔 협동 범위 정정, 패치18주제로 확장. 공식 용어7개·전직명/표기수준4개 정정, 기존 별칭과 효과 보존."
     }
   ],
   "catalog": [
@@ -45053,15 +45240,16 @@
       "class_ko": "쉐도우",
       "en": "Assassin",
       "ko": "어쌔신",
-      "translation": "임시",
+      "translation": "공식",
       "status": "발표 확인 · 수치 보류",
       "summary": "쉐도우의 신규 전직으로 발표됐다. DB의 미사용 노드·외형 상품 데이터와 섞여 있어 최종 전직 효과는 확정하지 않았다.",
-      "limits": "PoE1 어쌔신의 효과를 PoE2에 복사하지 않는다.",
+      "limits": "PoE1 어쌔신의 효과를 PoE2에 복사하지 않는다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
       "information_date": "2026-12-03",
-      "checked_at": "2026-12-03 KST",
+      "checked_at": "2026-12-07 KST",
       "sources": [
         "S04",
-        "S691"
+        "S691",
+        "S791"
       ],
       "class_url": "https://poe2db.tw/us/Shadow",
       "poe2db_url": "https://poe2db.tw/us/Assassin",
@@ -45081,13 +45269,14 @@
       "translation": "공식",
       "status": "공식 소개 확인",
       "summary": "훔친 유물·기계 장치를 활용하는 쉐도우 전직. 독·카오스, 다트 덫과 음영을 활용하는 방향의 공식 소개를 확보했다.",
-      "limits": "공식 한국어명은 인필트레이터. DB의 Longliner·Phantom 미사용 노드는 별도로 취급한다.",
+      "limits": "공식 한국어명은 인필트레이터. DB의 Longliner·Phantom 미사용 노드는 별도로 취급한다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
       "information_date": "2026-12-03",
-      "checked_at": "2026-12-03 KST",
+      "checked_at": "2026-12-07 KST",
       "sources": [
         "S35",
         "S41",
-        "S692"
+        "S692",
+        "S791"
       ],
       "class_url": "https://poe2db.tw/us/Shadow",
       "poe2db_url": "https://poe2db.tw/us/Infiltrator",
@@ -45370,16 +45559,17 @@
       "class_en": "Duelist",
       "class_ko": "듀얼리스트",
       "en": "Master-at-Arms",
-      "ko": "무기의 달인",
-      "translation": "임시",
+      "ko": "마스터 앳 암즈",
+      "translation": "공식",
       "status": "발표 확인 · 수치 보류",
       "summary": "듀얼리스트의 신규 전직명은 확인했다. 상세 노드 표를 확보하지 못해 능력·수치를 임의로 채우지 않았다.",
-      "limits": "무기의 달인은 임시 번역. 듀얼리스트 공통 자세 스킬을 이 전직 전용 효과로 귀속하지 않는다.",
+      "limits": "공식 소개의 한국어명은 마스터 앳 암즈. 기존 무기의 달인은 검색 별칭. 듀얼리스트 공통 자세를 전직 전용 효과로 귀속하지 않으며 상세 노드는 공식 미확보. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
       "information_date": "2026-12-03",
-      "checked_at": "2026-12-03 KST",
+      "checked_at": "2026-12-07 KST",
       "sources": [
         "S04",
-        "S694"
+        "S694",
+        "S791"
       ],
       "class_url": "https://poe2db.tw/us/Duelist",
       "poe2db_url": "https://poe2db.tw/us/Ascendancy_class",
@@ -45390,16 +45580,17 @@
       "class_en": "Duelist",
       "class_ko": "듀얼리스트",
       "en": "Knight",
-      "ko": "기사",
-      "translation": "임시",
+      "ko": "나이트",
+      "translation": "공식",
       "status": "공개 전사 · 잠정",
       "summary": "깃발·종자·전차로 아군을 지원하는 듀얼리스트 전직. 군기 선택과 Summon Squire, Liberator’s Chariot가 관련 자료에 표시된다.",
-      "limits": "Glory와 Valour를 동의어로 쓰지 않는다. DB 상단의 Giller 미사용 노드와 본문 전사를 구분한다.",
+      "limits": "Glory와 Valour를 동의어로 쓰지 않는다. DB 상단의 Giller 미사용 노드와 본문 전사를 구분한다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
       "information_date": "2026-12-03",
-      "checked_at": "2026-12-03 KST",
+      "checked_at": "2026-12-07 KST",
       "sources": [
         "S04",
-        "S693"
+        "S693",
+        "S791"
       ],
       "class_url": "https://poe2db.tw/us/Duelist",
       "poe2db_url": "https://poe2db.tw/us/Knight",
@@ -264985,8 +265176,8 @@
       "이미지는 정확한 엔티티와 실제 이미지 src·버전 식별을 대조합니다. HTTP 성공과 이미지 판독을 구분하며 미확인 이미지는 추정 대체하지 않습니다.",
       "전체 효과·종류·버전이 같은 트리 패시브만 검색에서 병합합니다. 원본 ID·좌표·연결은 보존하고 변경 항목만 재검수 후 검사·실제 화면 검수·배포합니다."
     ],
-    "summary": "PoE2DB의 텐센트 중국1.0 패치 번역 전문을 확인하고 핵심 변경·액트 계획 영향을 정리했습니다. Fubgun·BigDaddy Gaming·FGKorbyn21의 스타터 본문도 대조했습니다.",
-    "limits": "국제판 전체 노트와 중국 원문 직접 대조·최종1.0 데이터·게임/PoB 실행 검증은 미완료입니다. 기존0.5 효과·이미지·트리는 해당 버전으로 유지합니다.",
+    "summary": "공식 정식 출시5개 콘텐츠 모듈·한영 기능 공지·전직 명칭·공식 트리 최신커밋을 직접 대조해14개 확인 범위를 추가했습니다. 콘솔 협동 지원 범위와 번역 명칭 혼용을 교정했습니다.",
+    "limits": "공식 소개와 공지는 직접 대조했으나 GGG·카카오 전체1.0 패치와 중국어 원문은 미확보. 독3초·꿰뚫기20·저격 배율 등 상세 밸런스는 번역본 상태를 유지한다.",
     "sources": [
       "S778",
       "S779",
@@ -265000,7 +265191,17 @@
       "S787",
       "S788",
       "S789",
-      "S790"
+      "S790",
+      "S791",
+      "S792",
+      "S793",
+      "S794",
+      "S795",
+      "S796",
+      "S797",
+      "S798",
+      "S799",
+      "S754"
     ]
   },
   "mod_search": {
@@ -307620,7 +307821,7 @@
           "P1005",
           "P1010"
         ],
-        "summary": "파편 탄환의 고유 대상 폭발 보너스 제거, 태풍 파열 볼트 단계11, 비활성 재장전·기폭 변경을 재검수한다. 위치헌터 Sorcery Ward 최대치는5000으로 표기된다."
+        "summary": "비활성 탄약 백그라운드 재장전은 공식 확인. 파편 탄환·태풍 파열 볼트 단계11·기폭 계수와 Sorcery Ward 최대5000은 번역 수치이며 국제판 전체 노트 대조가 남았다."
       }
     },
     {
@@ -307776,8 +307977,8 @@
   "patch_review": {
     "version": "1.0.0",
     "checked_at": "2026-12-07 KST",
-    "status": "PoE2DB · 텐센트 중국 패치 번역 / GGG·카카오 전체 원문 미대조",
-    "scope": "최신 번역 본문에서 빌드·액트에 영향을 주는 핵심 변경을 분리했습니다. 신규 명칭은 임시 번역이며 국제판 최종 문구와 다를 수 있습니다.",
+    "status": "공식 소개·공지 부분 대조 / 상세 밸런스는 텐센트 번역",
+    "scope": "공식 근거로 확인한 내용과 번역에만 있는 세부 수치를 항목별로 나눴습니다. 공식 소개 일부 일치가 주제 전체 수치의 확정을 뜻하지 않습니다.",
     "url": "https://poe2db.tw/us/Version_1.0.0",
     "sources": [
       "S787",
@@ -307786,7 +307987,7 @@
     ],
     "capture_sha256": "db6cbb1ba584cae49ca74b27120852d2b3a5c7a8b4d39068c7e5f8c66500cf98",
     "item_limit": "번역 문서 기준 · 자체 게임/PoB 실행 검증 없음",
-    "limits": "핵심 기제·스킬·전직·아이템·캠페인 변경을 선별한 요약입니다. 모든 개별 고유/기반/패시브의 신규 수치를 기존 DB에 이관한 것이 아닙니다. 중국 원문·국제판 전체 노트·최종1.0 데이터·레거시 적용은 후속 대조 대상입니다.",
+    "limits": "핵심 기제·스킬·전직·아이템·캠페인 변경을 선별한 요약입니다. 모든 개별 고유/기반/패시브의 신규 수치를 기존 DB에 이관한 것이 아닙니다. 중국 원문·국제판 전체 노트·최종1.0 데이터·레거시 적용은 후속 대조 대상입니다. 공식 대조 결과는 각 카드의 별도 근거와 공식 확인 범위에서 확인합니다.",
     "topics": [
       {
         "id": "P1001",
@@ -307804,7 +308005,9 @@
           "G002",
           "DB036",
           "GK0795"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1002",
@@ -307822,7 +308025,9 @@
           "GK0057",
           "GK0039",
           "GK0046"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1003",
@@ -307836,7 +308041,11 @@
           "몬스터 출혈 기본 지속시간5초 → 8초(s14). 플레이어·소환수에는 이 변경이 적용되지 않음."
         ],
         "impact": "위축을 카오스 적중 배율로 계속 적용하지 않는다. 타락한 피를 이전 지속 피해 공식과 혼합하지 않는다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [
+          "O005"
+        ],
+        "evidence_kind": "mixed"
       },
       {
         "id": "P1004",
@@ -307855,7 +308064,9 @@
           "GK0446",
           "G002",
           "DB036"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1005",
@@ -307864,7 +308075,7 @@
         "en": "Crossbow / Stormblast Bolts / Explosive Shot",
         "section": "s10",
         "changes": [
-          "비활성 석궁 탄약도 각자의 재장전 시간에 따라 재장전.",
+          "다른 탄약을 사용하는 동안 비활성 탄약을 백그라운드에서 재장전할 수 있음.",
           "Stormblast Bolts는 젬 단계9 → 11. 폭발 피해(젬9–20)222–470% → 267–632%, Detonator로 기폭 시30% 증폭.",
           "폭발성 사격은 점화 대상 적중 시 점화 초당 피해 비례 폭발을 일으키며 스스로 점화 불가.",
           "Galvanic Shards/ Shockburst Rounds의 이름·역할·단계가 재배치됨. 이름만으로 기존 빌드를 치환하지 않음."
@@ -307874,6 +308085,13 @@
           "GK0175",
           "GK0168",
           "GK0156"
+        ],
+        "official_checks": [
+          "O004"
+        ],
+        "evidence_kind": "mixed",
+        "confirmed_change_indices": [
+          0
         ]
       },
       {
@@ -307888,7 +308106,9 @@
           "폭발/집속 수류탄과 소이탄의 열 소모15 → 5."
         ],
         "impact": "점화 적 접촉을 기폭원으로 쓴 계획은 수정 대상이다. 순차 발사 시간·각 재사용·겹침을 분리해 보스 지속 성능을 본다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1007",
@@ -307904,7 +308124,9 @@
         "impact": "배치 비용0을 지속 사용 비용0으로 계산하지 않는다. 여러 토템의 재사용과 자원 공급을 합산 검증한다.",
         "related_ids": [
           "GK0093"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1008",
@@ -307921,7 +308143,9 @@
         "related_ids": [
           "GK0162",
           "G024"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1009",
@@ -307935,7 +308159,11 @@
           "기존 최대 충전+2 주요 노드는+1로 변경, 기존+1은 다른 효과 강화. 주얼 반경은30% 감소(s13)."
         ],
         "impact": "0.5 트리를 1.0 최종 배분으로 사용하지 않는다. 경로·스탯 공급·반경 주얼 범위를 다시 확보해야 한다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [
+          "O007"
+        ],
+        "evidence_kind": "mixed"
       },
       {
         "id": "P1010",
@@ -307953,7 +308181,9 @@
           "ASC24",
           "ASC23",
           "ASC26"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1011",
@@ -307971,7 +308201,11 @@
           "ASC06",
           "ASC05",
           "ASC09"
-        ]
+        ],
+        "official_checks": [
+          "O006"
+        ],
+        "evidence_kind": "mixed"
       },
       {
         "id": "P1012",
@@ -307985,7 +308219,9 @@
           "주얼에서 치명타 확률과 일부 확률형 상태 공급 제거. 무기별 공격 속도는 모든 무기 공격 속도로 정리."
         ],
         "impact": "기존0.5 MCP 속성 검색은 해당 버전의 신뢰 수치로 유지한다. 1.0 속성 목록·티어 전체를 이 패치 요약만으로 생성하지 않는다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1013",
@@ -308001,7 +308237,9 @@
         "impact": "FGKorbyn21의 조련으로 확정150% 추가 원소라는 엔드게임 전제는 재검증 대상이다. 레거시·신규·신성한 오브 적용은 항목별로 확인한다.",
         "related_ids": [
           "U339"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
       },
       {
         "id": "P1014",
@@ -308015,7 +308253,12 @@
           "세케마 시련 Rattlecage 첫 처치 시 미가공 정신력 젬 지급(s14)."
         ],
         "impact": "레벨 기준 진행 계획과 확정 퀘스트·보상 동선을 구분한다. 스타터의 정신력·젬 전환 시점을 재검수한다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [
+          "O008",
+          "O014"
+        ],
+        "evidence_kind": "mixed"
       },
       {
         "id": "P1015",
@@ -308029,7 +308272,11 @@
           "초기 무작위 리그 콘텐츠 출현 감소는 서판과 경로석을 함께 쓰는 단계 이후 적용되지 않음. 일부 특수 지도는 사망 시 실패."
         ],
         "impact": "캠페인 보상을 과거 리그 보장 드롭과 혼합하지 않는다. 일반 사냥·희귀·시련·최종 보스 목적을 구분한다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [
+          "O009"
+        ],
+        "evidence_kind": "mixed"
       },
       {
         "id": "P1016",
@@ -308038,12 +308285,22 @@
         "en": "UI / Active Pause / Support compatibility",
         "section": "s16",
         "changes": [
-          "사망 요약·입력 장치 전환·로컬 협동 별도 계정·Mac 지원(s2).",
+          "사망 요약·입력 장치 즉시 전환·Mac 클라이언트 지원. 콘솔 로컬 협동은 두 번째 계정 지원.",
           "은신처 로그인 실패 시 Shift로 마을 입장(s6). 경로석 툴팁에서 지역 몬스터 레벨 표시.",
           "보조 툴팁은 부여 스킬·보조가 생성한 하위 스킬의 적용 가능 여부를 더 명확히 표시."
         ],
         "impact": "소켓 장착 가능 여부와 실제 하위 피해에 대한 지원 효과를 구분한다. 게임 UI 기능과 이 사이트 기능을 혼동하지 않는다.",
-        "related_ids": []
+        "related_ids": [],
+        "official_checks": [
+          "O010",
+          "O011",
+          "O012",
+          "O013"
+        ],
+        "evidence_kind": "mixed",
+        "confirmed_change_indices": [
+          0
+        ]
       },
       {
         "id": "P1017",
@@ -308060,8 +308317,324 @@
         "related_ids": [
           "GK0132",
           "GK0039"
-        ]
+        ],
+        "official_checks": [],
+        "evidence_kind": "translation"
+      },
+      {
+        "id": "P1018",
+        "category": "공식 명칭·기제",
+        "title": "공식 직업명·태세·덫 순서",
+        "en": "Assassin / Infiltrator / Knight / Master-at-Arms / Stances / Traps",
+        "section": null,
+        "evidence_kind": "official",
+        "official_checks": [
+          "O001",
+          "O002",
+          "O003"
+        ],
+        "confirmed_change_indices": [
+          0,
+          1,
+          2
+        ],
+        "changes": [
+          "공식 원어는 Assassin·Infiltrator·Knight·Master-at-Arms. Stalker·Weapon Master로 바꾸지 않음.",
+          "공식 한국어 소개는 준비 태세·모래 태세·핏빛 태세. 기존 DB 표기는 별칭과 함께 보존.",
+          "공식 소개의 덫은 은신 준비·타격 발동·투척 순서대로 폭발."
+        ],
+        "impact": "다른 번역의 이름을 서로 다른 전직으로 늘리거나 미검증 동일 항목으로 병합하지 않는다. 순차 발동과 실제 보스 유효 적중 수를 구분한다.",
+        "related_ids": [
+          "ASC01",
+          "ASC02",
+          "ASC03",
+          "ASC04",
+          "G001",
+          "G010",
+          "G019"
+        ],
+        "sources": [
+          "S791",
+          "S35",
+          "S796"
+        ],
+        "limits": "공식 소개의 명칭·작동 개요 확인. 최종 노드별 데이터·수치·스냅샷 실측을 의미하지 않음."
       }
-    ]
+    ],
+    "official_review": {
+      "checked_at": "2026-12-07 KST",
+      "facts": [
+        {
+          "id": "O001",
+          "title": "직업·전직 원어와 한국어 별칭",
+          "text": "공식 원어는 Assassin·Infiltrator·Knight·Master-at-Arms. 한국어 소개는 어쌔신·인필트레이터·나이트·마스터 앳 암즈로 표기한다.",
+          "sources": [
+            "S791",
+            "S35",
+            "S796"
+          ],
+          "limit": "한국어 DB 대응 미확보로 공식 소개 표기를 채택. 기존 기사·무기의 달인은 검색 별칭으로 보존. 번역본 Stalker·Weapon Master로 원어를 바꾸지 않음."
+        },
+        {
+          "id": "O002",
+          "title": "은신·덫의 순서",
+          "text": "공식 소개는 은신 중 덫을 준비하고 타격하면서 발동하며 투척한 순서대로 폭발한다고 설명한다.",
+          "sources": [
+            "S791"
+          ],
+          "limit": "순차 폭발 설명은 모든 덫의 유효 적중 수·재사용 공유·피해 배수의 확정 근거가 아님."
+        },
+        {
+          "id": "O003",
+          "title": "검의 태세",
+          "text": "공식 한국어는 준비 태세·모래 태세·핏빛 태세를 사용한다. 기절·공격 흘려보내기와 태세 진입을 연결한다.",
+          "sources": [
+            "S791"
+          ],
+          "limit": "구체 스킬별 조건·발동 횟수·보스 첫 진입 자원은 별도 대조."
+        },
+        {
+          "id": "O004",
+          "title": "비활성 탄약 재장전",
+          "text": "다른 탄약을 사용하는 동안 백그라운드에서 탄약을 재장전할 수 있다고 공식 소개가 명시한다.",
+          "sources": [
+            "S792"
+          ],
+          "limit": "재장전 가능 여부만 공식 확인. 태풍 파열 볼트 단계·폭발 계수·젬 이름 재편 수치는 번역본 대조 상태."
+        },
+        {
+          "id": "O005",
+          "title": "타락한 피의 기본 기제",
+          "text": "공식 소개는 타락한 피가 소모되며 추가 피해를 유발하는 개편을 설명한다.",
+          "sources": [
+            "S792"
+          ],
+          "limit": "상시 모든 피해2배로 계산하지 않는다. 축적 상한·생명력/에너지 보호막 처리·초과 회복·개별 수치는 전체 패치 원문 대조 전."
+        },
+        {
+          "id": "O006",
+          "title": "기존 세 전직 개편",
+          "text": "차율라의 육척봉 동료·몸 교대, 인퍼널리스트의 주문 악마·최대3마리 지옥불 사냥개·계약, 블러드 메이지의 피 저장·적 지배·피 촉수를 공식 소개에서 확인한다.",
+          "sources": [
+            "S792"
+          ],
+          "limit": "개편 방향만 확인. 신규 노드명·생명력 점유33%·삭제 노드 목록 등 상세 수치 전체는 공식 미대조."
+        },
+        {
+          "id": "O007",
+          "title": "패시브와 주얼 홈",
+          "text": "공식 소개는 수백 개 능력치 추가와 주얼 홈의 스킬 군 이동을 명시한다. 공개 공식 트리 저장소 최신 커밋은0.5.5다.",
+          "sources": [
+            "S792",
+            "S754"
+          ],
+          "limit": "1.0 좌표·연결·수치가 공개된 것으로 취급하지 않음. 기존 트리0.5.5 유지."
+        },
+        {
+          "id": "O008",
+          "title": "5·6막 규모",
+          "text": "공식 영어 소개는5·6막 총24지역, 신규 고유 보스18종,20개 초과 용사 희귀 조우를 명시한다.",
+          "sources": [
+            "S793",
+            "S781"
+          ],
+          "limit": "Interlude 퀘스트 은퇴·새 젬 보상·액트별 레벨 동선은 이 소개만으로 확정하지 않음."
+        },
+        {
+          "id": "O009",
+          "title": "정복자 리그 구조",
+          "text": "공식 소개는 캠페인 관심 지점70개 초과, 임무20개 초과,3진영,진영별 건물/업그레이드20개 초과,지휘관 최대3명,성100개 초과와 분열 속성 재련을 설명한다.",
+          "sources": [
+            "S794"
+          ],
+          "limit": "진영 경쟁을 플레이어 직접 PvP로 해석하지 않는다. 드롭률·아틀라스 포인트6→3은 별도 패치 미대조."
+        },
+        {
+          "id": "O010",
+          "title": "Mac 지원과 최소 사양",
+          "text": "GGG 공지는 독립·Steam Mac 클라이언트, macOS Ventura13 이상,Apple M1 Pro/M2 이상,메모리8GB,가용 저장공간170GB를 명시한다.",
+          "sources": [
+            "S795"
+          ],
+          "limit": "170GB는 Mac 최소 가용 공간 조건이며 다운로드 파일 크기나 모든 플랫폼 용량이 아님."
+        },
+        {
+          "id": "O011",
+          "title": "입력 즉시 전환·일시 정지",
+          "text": "키보드/마우스·컨트롤러 전환, 일시 정지 중 아이템·능력치·버프/디버프 확인을 한·영 공지에서 대조했다.",
+          "sources": [
+            "S797",
+            "S778"
+          ],
+          "limit": "공식 소개/공지의 명시 범위만 확인. 자체 게임·PoB 실행 없음."
+        },
+        {
+          "id": "O012",
+          "title": "콘솔 로컬 협동 두 계정",
+          "text": "GGG와 한국 공지는 콘솔 로컬 협동에서 두 번째 계정으로 자신의 캐릭터를 사용하는 기능을 명시한다.",
+          "sources": [
+            "S798",
+            "S779"
+          ],
+          "limit": "이 공지로 PC 로컬 협동의 두 계정 지원을 확정하지 않음."
+        },
+        {
+          "id": "O013",
+          "title": "사망 요약",
+          "text": "사망 원인과 받은 피해 유형별 경감 비율을 확인하는 기능을 공식 한·영 공지에서 확인했다.",
+          "sources": [
+            "S799",
+            "S07"
+          ],
+          "limit": "공식 소개/공지의 명시 범위만 확인. 자체 게임·PoB 실행 없음."
+        },
+        {
+          "id": "O014",
+          "title": "한국 출시일·무료화",
+          "text": "한국 공식 공지는2026년12월12일(토) 정식 출시·무료 플레이와5·6막·두 신규 직업을 명시한다.",
+          "sources": [
+            "S781"
+          ],
+          "limit": "정확한 오픈 시각·점검/사전 다운로드 일정은 이 날짜 공지만으로 확정하지 않음."
+        }
+      ],
+      "aliases": [
+        {
+          "entity_id": "ASC01",
+          "en": "Assassin",
+          "names": [
+            "어쌔신"
+          ]
+        },
+        {
+          "entity_id": "ASC02",
+          "en": "Infiltrator",
+          "names": [
+            "인필트레이터"
+          ]
+        },
+        {
+          "entity_id": "ASC03",
+          "en": "Master-at-Arms",
+          "names": [
+            "마스터 앳 암즈",
+            "무기의 달인"
+          ]
+        },
+        {
+          "entity_id": "ASC04",
+          "en": "Knight",
+          "names": [
+            "나이트",
+            "기사"
+          ]
+        }
+      ],
+      "sources": [
+        "S791",
+        "S792",
+        "S793",
+        "S794",
+        "S795",
+        "S796",
+        "S797",
+        "S798",
+        "S799"
+      ],
+      "capture_manifest": {
+        "url": "https://pathofexile2.com/internal-api/content/league-announcement",
+        "sha256": "346294616ed454bb68cf8851f7910188b2545fdc157350d8f8eebb41899d7f24"
+      },
+      "components": [
+        {
+          "component": "league-announcement",
+          "language": {
+            "url": "https://web.poecdn.com/dist/ko_KR.6711207ec917.json",
+            "sha256": "6711207ec9178a999bc2a89b5848c8a9f866dc44e02301602bd9feb32e0d8553"
+          },
+          "module": {
+            "url": "https://web.poecdn.com/dist/js/chunk.aUVDkPWjZeeT.js",
+            "sha256": "633b84e653f48349abf6717430777830fceae79a1284c7bedffa00ae10a87c6f"
+          },
+          "entries": 8,
+          "prose": 2,
+          "matched": 2
+        },
+        {
+          "component": "campaign",
+          "language": {
+            "url": "https://web.poecdn.com/dist/ko_KR.e1cfe576f210.json",
+            "sha256": "e1cfe576f2102aa22c291e436a087318b1d2fe4654a86a0bf01bd2ecc8b80766"
+          },
+          "module": {
+            "url": "https://web.poecdn.com/dist/js/chunk.5h6s5wbX_ucu.js",
+            "sha256": "68361cf5a13d5ddafa32323a2f4bd1c06b9cac01051640e6910ec2e623ba3eb1"
+          },
+          "entries": 7,
+          "prose": 4,
+          "matched": 4
+        },
+        {
+          "component": "classes",
+          "language": {
+            "url": "https://web.poecdn.com/dist/ko_KR.34668c5bb60f.json",
+            "sha256": "34668c5bb60f03971561a501c3bdceb103aacb679c9b7d7a6e354991b2195c6b"
+          },
+          "module": {
+            "url": "https://web.poecdn.com/dist/js/chunk.eoCrHcew-vGB.js",
+            "sha256": "b6fc4bb5b67bd7eedc5f80ff66639744882c295754627c54c556510218896735"
+          },
+          "entries": 30,
+          "prose": 16,
+          "matched": 16
+        },
+        {
+          "component": "conquerors",
+          "language": {
+            "url": "https://web.poecdn.com/dist/ko_KR.c94f31facfe6.json",
+            "sha256": "c94f31facfe604abff9b404efd6a1926a74ea9622dd3d261ccb2fba7d5a0f8d6"
+          },
+          "module": {
+            "url": "https://web.poecdn.com/dist/js/chunk.rWYnbBhp9dxx.js",
+            "sha256": "e48b88737c145227995563dea0cb4fea03c085af939dcda79b4b2c310e983014"
+          },
+          "entries": 24,
+          "prose": 16,
+          "matched": 16
+        },
+        {
+          "component": "other",
+          "language": {
+            "url": "https://web.poecdn.com/dist/ko_KR.67534c5b7522.json",
+            "sha256": "67534c5b7522bd1124ffe8a97a4fe8f9a9ccd12a428ccc1ac335da7c77b0d585"
+          },
+          "module": {
+            "url": "https://web.poecdn.com/dist/js/chunk.CUmHRDKJH_uU.js",
+            "sha256": "66f442653fc98b11e94b442dd501643c8d348c74aee3133a55db5f33a6b40f74"
+          },
+          "entries": 18,
+          "prose": 10,
+          "matched": 10
+        }
+      ],
+      "tree": {
+        "repository": "grindinggear/poe2-skilltree-export",
+        "latest_commit": "bd87e6512c92b868542eddfb1ba4ea8b6dc2da36",
+        "version": "0.5.5",
+        "checked_at": "2026-12-07 KST"
+      },
+      "limits": "공식 소개와 공지는 직접 대조했으나 GGG·카카오 전체1.0 패치와 중국어 원문은 미확보. 독3초·꿰뚫기20·저격 배율 등 상세 밸런스는 번역본 상태를 유지한다.",
+      "terminology_db_check": {
+        "checked_at": "2026-12-07 KST",
+        "urls": [
+          "https://poe2db.tw/kr/Knight",
+          "https://poe2db.tw/kr/Master-at-Arms",
+          "https://poe2db.tw/kr/Ready_Stance",
+          "https://poe2db.tw/kr/Blood_Stance",
+          "https://poe2db.tw/kr/Sand_Stance"
+        ],
+        "finding": "한국어 경로에서 해당 제목·본문의 한국어 대응을 확보하지 못함. Master-at-Arms의 미확인 경고 블록은 전직 효과로 채택하지 않음."
+      }
+    }
   }
 }
