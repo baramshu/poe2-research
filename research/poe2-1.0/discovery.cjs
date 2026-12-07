@@ -22,7 +22,9 @@ function buildIndex(d){
   Object.assign(index.at(-1),{external:true,url:'https://poe2db.tw/us/passive-skill-tree/',stage:'tree',sprite:x.sprite,treeNode:{hash:x.hash,id:x.node_id,kind:x.kind,ascendancy:x.ascendancy,class:x.class,stats:x.stats,connections:x.connections,x:x.x,y:x.y}});
  }
  for(const n of index){if(d.image_review?.failed_urls?.some(f=>f.url===n.image))n.image='';const label=d.media?.[n.id]?.representation;if(label)n.imageLabel=label;if(!n.image&&!n.sprite)n.imageStatus=imageState.label(imageState.unavailable(d,n.id));}
- return require('./search-details.cjs').enrich(index,d);
+ const enriched=require('./search-details.cjs').enrich(index,d);
+ for(const alias of d.patch_review?.official_review?.aliases||[]){const item=enriched.find(x=>x.id===alias.entity_id);if(item){item.officialNames=alias.names;item.text+=' '+alias.names.join(' ').toLocaleLowerCase();}}
+ return enriched;
 }
 function home(d,{esc}){
  const recent=['C28','C22','C32'].map(id=>d.claims.find(c=>c.id===id)).filter(Boolean).map(c=>`<a class="news-row" href="#${c.id}"><time>${esc(c.checked_at.slice(5,10).replace('-','.'))} 확인</time><strong>${esc(c.title)} · ${esc(c.status)}</strong><span>→</span></a>`).join('');
