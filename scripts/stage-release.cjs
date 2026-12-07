@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const root=path.resolve(__dirname,'..'),src=path.join(root,'research/poe2-1.0');
 const manifest=JSON.parse(fs.readFileSync(path.join(src,'site-manifest.json'),'utf8'));
 for(const entry of manifest.files){
- if(!['index.html','uniques.html','glossary.html'].includes(entry.path))throw Error('Unexpected public path');
+ if(!['index.html','uniques.html','glossary.html'].includes(entry.path)&&!/^mod-search-v\d+\.\d+(?:\.\d+)?\.json$/.test(entry.path))throw Error('Unexpected public path');
  const file=fs.readFileSync(path.join(src,'site',entry.path));
  if(crypto.createHash('sha256').update(file).digest('hex')!==entry.sha256)throw Error('Stale package: '+entry.path);
 }

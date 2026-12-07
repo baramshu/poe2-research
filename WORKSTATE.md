@@ -1,14 +1,13 @@
 # 현재 작업 · 2026-12-07 KST
 
-- 완료: 오늘 기준 자료 부분 재검수·수집 방법 정리·인쇄 버튼 제거 구현/검수/배포. main, PR #6 병합 bc64943. https://baramshu.github.io/poe2-research/
-- 수집/판정 절차: docs/RESEARCH_METHOD.md. 적용 패치 research/poe2-1.0/updates/2026-12-07.json. 공개 안내 collection_review + collection-review.cjs(6단계·9개 출처 링크).
-- C28 한국 공식 편의성/로컬 협동 본문으로 공식 발표 확인. C22 한·영 패치 목록 첫 페이지 미확보로 보류 유지. C32 정로안 목록 재확인. 신규 출처6개, 총783개. 기존 효과·이미지·트리·나머지 주장 보존.
-- 모든 페이지의 인쇄 버튼/이벤트 제거. 자료 갱신일과 UI 날짜 구분. 홈 최근 정보는 실제 주장 확인일/상태에서 생성.
-- apply-update는 미지정 조합·같은 날짜의 다른 이력을 보존. 생성기는 미검수 날짜를 일괄 채우지 않음. 패치 재적용 데이터 해시 동일 확인.
-- 검증: node scripts/run.cjs check 9종 통과·stage-release. 원격 push/PR/main CI 성공(main 47742643170), Pages 47742642372 성공.
-- 이미지 작업 당시 전체 해시는 역사적 영수증으로 보존. 이후 자료 갱신 허용 ID 외 필드·효과·이미지는 fixtures/research-content-baseline.json의 별도 해시로 검사. 다음 실제 자료 변경 시 검수 근거와 함께 범위를 갱신한다.
-- 실제 앱 브라우저: 수집 안내 펼침·협동 검색1개·공식 날짜/출처·홈 C28 이동 정상. 1280/390px 가로 넘침 없음. 독립 고유511/용어679건과 인쇄 제거 확인. 콘솔 오류 없음·viewport 해제.
-- 공개 배포도 12/7 날짜·인쇄 부재·실제 확인일 기반 최근3건·안내6단계/9개 링크·5,199개 결과를 확인. 이번 요청에 필요한 미완료 없음. 로컬 서버 종료.
-- 조사 한계: 전체1.0노트·영상/댓글 직접 검수·출시 빌드 실측은 미확보. 다음은 공식 전체 노트 확보 후 영향 ID만 재검수. 자동 주기 수집은 설정하지 않음.
-- 이전 이미지/반응형/트리 병합 배포 PR #3/#4/#5. docs/IMAGE_AUDIT.md, DESIGN_REVIEW.md, TREE_GROUPING.md. 다음 디자인은 .superdesign/resume.json 재사용.
-- 종료 문서 커밋의 실제 SHA는 git log -1 --oneline으로 확인한다. 원장·HTML 전체 출력 금지; ID/함수/검사 요약만 조회.
+- 진행: 버전별 아이템 속성 검색 구현·10종 검사·실제 UI 검수 완료. 브랜치 feature/versioned-mod-search. 다음 push → PR CI → 병합 → Pages/공개 JSON 로딩 확인.
+- 사용자 원칙: PoB/MCP 수치는 해당 버전의 신뢰 데이터로 취급. 0.5↔1.0 차이를 오류로 취급하지 않으며 버전 간 자동 대체하지 않음. AGENTS.md에 반영.
+- 기능: DB 자료 상단/홈 바로가기. 기본1.0 준비 상태, 별도선택0.5 장비접두·접미2585개. 한영·종류·레벨상한·stat_id 필터/12개페이지/원본범위·출처/재시도.
+- 원장 mod_search.datasets에 정제 데이터·버전·커밋·파일 해시. scripts/import-mcp-mods.cjs로 고정MCP체크아웃 수집. 1.0계열을 수집하면 기본대상 실제버전 선택. Node만 필요, 실행서버/LLM 불필요.
+- 파생공개 mod-search-v0.5.json 533257바이트 지연로딩. package/stage/preview 허용목록·해시 포함. 새 모듈 mod-search{.cjs,-engine.js,-ui.js,-tests.cjs}. 절차 docs/MOD_SEARCH.md.
+- 자동검사10종 통과. 기존 게임필드·이미지·나머지 주장 해시 유지. 향후1.0fixture가 새값을 선택하고0.5자동혼입 차단하는 검사 포함. stage-release 완료.
+- 실제 앱 브라우저: 0.5전체2585, 힘21, 접미+Lv30상한13, 화염저항12, 페이지2·상세원본·초기화·빈결과·390px가로넘침없음. 늦은0.5응답→1.0혼입없음. 파일요청실패/재시도복구 확인. 기존Contagion1개 유지. viewport해제.
+- 1.0게임 데이터는 아직 외부원본 미등록. 구현 미완료가 아니라 다음 데이터 갱신 항목. 실제 수치는0.5로만 제공.
+- 로컬서버90448실행중. 이전30664는 누락파일실험으로 종료; preview404처리 보완. 배포 후90448종료.
+- 이전MCP검토 docs/MCP_REVIEW.md, MCP_INTEGRATION.md 및 scripts/mcp-review/도 이번브랜치에 함께 보존 예정. 원시vendor/runtime/log는artifacts무시, 외부서버14호출·172선택테스트 기록만 요약.
+- 직전배포 PR#6/bf7d141. 이번배포 상태는 아직미확인. 다음디자인 .superdesign/resume.json 재사용. 큰 원장/HTML/외부JSON 전체출력금지.
