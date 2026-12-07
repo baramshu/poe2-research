@@ -1,8 +1,11 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),a=require('node:assert/strict'),crypto=require('node:crypto');
 const d=require('./data.json'),audit=require('./image-audit.json'),state=require('./image-state.cjs');
 const hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
-const preserved=Object.fromEntries(Object.entries(d).filter(([k])=>!['media','sources','changelog','image_review','screen_updated_at'].includes(k)));
-a.equal(hash(preserved),d.image_review.original_media.payload_sha256,'game data, effects, names, dates and IDs must remain unchanged');
+// Keep the image-only release checksum as a historical receipt. Later research
+// revisions can update reviewed claims/dates while entity effects remain frozen.
+const baseline=require('./fixtures/research-content-baseline.json');
+for(const [key,digest]of Object.entries(baseline.fields))a.equal(hash(d[key]),digest,'unchanged content field '+key);
+a.equal(hash(d.claims.filter(c=>!baseline.updated_claim_ids.includes(c.id))),baseline.unchanged_claims,'unreviewed claims must remain intact');
 a.equal(hash(Object.fromEntries(d.image_review.original_media.ids.map(id=>[id,d.media[id]]))),d.image_review.original_media.sha256,'existing media evidence must remain intact');
 const index=require('./discovery.cjs').buildIndex(d),http=new Map(audit.http_checks.map(x=>[x.url,x]));
 a.equal(index.length,audit.summary.search_items);
