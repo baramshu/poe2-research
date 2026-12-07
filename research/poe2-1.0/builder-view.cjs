@@ -11,7 +11,9 @@ function enhance(html,d,{esc},mode){
  html=html.replace(/<tr\b([^>]*id="((?:U|CV|G|DB)\d+)"[^>]*)>([\s\S]*?)<\/tr>/g,(whole,attrs,id,body)=>{
   const item=items.get(id);if(!item)return whole;
   const url=imageState.imageUrl(d,id);const visual=url?`<span class="entry-visual"><img src="${esc(url)}" alt="${esc(item.ko)}" loading="lazy" decoding="async" width="64" height="72" referrerpolicy="no-referrer"></span>`:`<span class="image-pending">${esc(imageState.label(imageState.unavailable(d,id)))}</span>`;
-  body=body.replace(/(<td[^>]*>)/,'$1'+visual);return '<tr'+attrs+'>'+body+'</tr>';
+  const changed=(d.patch_review?.topics||[]).filter(t=>t.related_ids.includes(id));
+  const patchNote=changed.length?'<p class="notice">1.0 번역 패치 대조<br>'+changed.map(t=>'<a href="'+(mode==='report'?'':'index.html')+'#'+esc(t.id)+'">'+esc(t.title)+' →</a>').join(' · ')+'</p>':'';
+  body=body.replace(/(<td[^>]*>)/,'$1'+visual+patchNote);return '<tr'+attrs+'>'+body+'</tr>';
  });
  // Cell labels make the same semantic tables readable as stacked entries on phones.
  html=html.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/g,(_,attrs,body)=>{
@@ -25,7 +27,7 @@ function enhance(html,d,{esc},mode){
  html=html.replace('<noscript>',require('./collection-review.cjs')(d,esc)+'<noscript>');
  html=html.replace('</head>',`<style>${fs.readFileSync(path.join(__dirname,'builder-theme.css'),'utf8')}</style><style>${fs.readFileSync(path.join(__dirname,'explorer-theme.css'),'utf8')}</style></head>`);
  if(mode==='report')html=html.replace('<section id="db-ledger">',require('./mod-search.cjs').panel(d,{esc})+'<section id="db-ledger">');
- const analysisScript=mode==='report'?`<script>${fs.readFileSync(path.join(__dirname,'builder-ui.js'),'utf8')}</script>`+require('./discovery.cjs').scripts(d)+require('./ascendancy-tree.cjs').script(d)+require('./mod-search.cjs').script(d)+require('./act-analysis.cjs').script(d):'';
+ const analysisScript=mode==='report'?`<script>${fs.readFileSync(path.join(__dirname,'builder-ui.js'),'utf8')}</script>`+require('./discovery.cjs').scripts(d)+require('./ascendancy-tree.cjs').script(d)+require('./mod-search.cjs').script(d)+require('./act-analysis.cjs').script(d)+require('./patch-review.cjs').script():'';
  const imageScript=`<script>(()=>{for(const img of document.querySelectorAll('.entry-visual img')){function failed(){const frame=img.parentElement;frame.className='entry-visual image-failed';frame.textContent='이미지 연결 오류';}img.addEventListener('error',failed);if(img.complete&&img.naturalWidth===0)failed();}})();</script>`;
  html=html.replace('</body>',analysisScript+imageScript+'</body>');
  return html;
