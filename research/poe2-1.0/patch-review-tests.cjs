@@ -1,14 +1,14 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const d=require('./data.json'),p=d.patch_review;
 assert.equal(p.version,'1.0.0');assert(p.status.includes('번역'));assert(p.status.includes('부분 대조'));assert(p.official_review.limits.includes('미확보'));
-assert.equal(p.topics.length,18);assert.equal(new Set(p.topics.map(x=>x.id)).size,18);
+assert.equal(p.topics.length,40);assert.equal(new Set(p.topics.map(x=>x.id)).size,40);
 const entities=new Set([...d.catalog,...d.db_catalog,...d.gem_index,...d.uniques,...d.cultivated,...d.ascendancies].map(x=>x.id));
-for(const t of p.topics){assert(t.changes.length&&t.impact);assert(t.evidence_kind==='official'?t.section===null:/^s(?:[1-9]|1[0-8])$/.test(t.section));for(const id of t.related_ids)assert(entities.has(id),id);}
+for(const t of p.topics){assert(t.changes.length&&t.impact);assert(t.section===null?t.official_checks.length>0:/^s(?:[1-9]|1[0-8])$/.test(t.section));for(const id of t.related_ids)assert(entities.has(id),id);}
 for(const g of d.act_guides)for(const id of g.patch_impact.topics)assert(p.topics.some(t=>t.id===id));
 const source=d.sources.find(x=>x.id==='S787');assert(source.note.includes('신규 영어 이름'));assert(!source.source_date);
 assert(d.claims.find(x=>x.id==='C22').sources.includes('S787'));
 // Patch translation is not a complete 1.0 modifier dataset or a 1.0 tree export.
-assert(d.mod_search.datasets.every(x=>x.version!=='1.0'));assert.equal(d.passive_tree.version,'0.5.5');
+assert(d.mod_search.datasets.find(x=>x.version==='1.0').partial);assert.equal(d.passive_tree.version,'0.5.5');
 const html=fs.readFileSync(require('node:path').join(__dirname,'report.html'),'utf8');
 for(const t of p.topics)assert(html.includes('id="'+t.id+'"'));
 assert(html.includes('id="patch-review"'));assert(html.includes('data-feature="patch-review"'));

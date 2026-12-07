@@ -1,0 +1,329 @@
+{
+  "schema": 1,
+  "game": "poe2",
+  "version": "1.0",
+  "revision": "patch-1.0.0-user-adopted",
+  "source": "S787",
+  "source_url": "https://poe2db.tw/us/Version_1.0.0#s13",
+  "source_kind": "patch-extract",
+  "partial": true,
+  "scope": "1.0 공식 기준 · 사용자 지정 문서의 명시 수치만 수록. 전체 속성/하위 티어/요구 레벨/접두·접미 분류 미기재. PATCH ID는 사이트용 식별자이며 게임 내부 ID가 아님.",
+  "capture_sha256": "8db4287cd5e1c3b17d11cac1fa5cc40e77418212e33ab731cc2c1f99b6f51a91",
+  "checked_at": "2026-12-07 KST",
+  "templates": {
+    "patch_weapon_critical_chance": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased local Critical Hit Chance"
+      }
+    ],
+    "patch_global_critical_chance": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Critical Hit Chance"
+      }
+    ],
+    "patch_body_max_life": [
+      {
+        "range": "#|#",
+        "text": "+{0} to maximum Life"
+      }
+    ],
+    "patch_amulet_spell_damage": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Spell Damage"
+      }
+    ],
+    "patch_ring_fire_damage": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Fire Damage"
+      }
+    ],
+    "patch_ring_cold_damage": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Cold Damage"
+      }
+    ],
+    "patch_ring_lightning_damage": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Lightning Damage"
+      }
+    ],
+    "patch_ring_chaos_damage": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Chaos Damage"
+      }
+    ],
+    "patch_jewellery_cast_speed": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Cast Speed"
+      }
+    ],
+    "patch_wand_focus_cast_speed": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Cast Speed"
+      }
+    ],
+    "patch_staff_cast_speed": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Cast Speed"
+      }
+    ],
+    "patch_quiver_projectile_speed": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Projectile Speed"
+      }
+    ],
+    "patch_quiver_bow_damage": [
+      {
+        "range": "#|#",
+        "text": "{0}% increased Damage with Bow Skills"
+      }
+    ]
+  },
+  "mods": [
+    {
+      "id": "PATCH-1.0-s13-51",
+      "name": "Martial Weapons · T1 local Critical Hit Chance",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 51
+      },
+      "stats": [
+        {
+          "id": "patch_weapon_critical_chance",
+          "min": 57,
+          "max": 66
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-52",
+      "name": "of Unmaking · Critical Hit Chance",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 52
+      },
+      "stats": [
+        {
+          "id": "patch_global_critical_chance",
+          "min": 35,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-55",
+      "name": "Body Armour · T1 maximum Life",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 55
+      },
+      "stats": [
+        {
+          "id": "patch_body_max_life",
+          "min": 225,
+          "max": 250
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-79",
+      "name": "Amulet · T1 Spell Damage",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 79
+      },
+      "stats": [
+        {
+          "id": "patch_amulet_spell_damage",
+          "min": 39,
+          "max": 45
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-80",
+      "name": "Ring · T1 Fire Damage",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 80
+      },
+      "stats": [
+        {
+          "id": "patch_ring_fire_damage",
+          "min": 35,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-81",
+      "name": "Ring · T1 Cold Damage",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 81
+      },
+      "stats": [
+        {
+          "id": "patch_ring_cold_damage",
+          "min": 35,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-82",
+      "name": "Ring · T1 Lightning Damage",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 82
+      },
+      "stats": [
+        {
+          "id": "patch_ring_lightning_damage",
+          "min": 35,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-83",
+      "name": "Ring · T1 Chaos Damage",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 83
+      },
+      "stats": [
+        {
+          "id": "patch_ring_chaos_damage",
+          "min": 35,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-84",
+      "name": "Jewellery · T1 Cast Speed",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 84
+      },
+      "stats": [
+        {
+          "id": "patch_jewellery_cast_speed",
+          "min": 21,
+          "max": 24
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-85",
+      "name": "Wand / Focus · T1 Cast Speed",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 85
+      },
+      "stats": [
+        {
+          "id": "patch_wand_focus_cast_speed",
+          "min": 28,
+          "max": 30
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-86",
+      "name": "Staff · T1 Cast Speed",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 86
+      },
+      "stats": [
+        {
+          "id": "patch_staff_cast_speed",
+          "min": 43,
+          "max": 48
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-90",
+      "name": "Quiver · T1 Projectile Speed",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 90
+      },
+      "stats": [
+        {
+          "id": "patch_quiver_projectile_speed",
+          "min": 36,
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "PATCH-1.0-s13-91",
+      "name": "Quiver · T1 Damage with Bow Skills",
+      "level": null,
+      "kind": "PATCH",
+      "family": "patch-s13",
+      "clause": {
+        "section": "s13",
+        "ordinal": 91
+      },
+      "stats": [
+        {
+          "id": "patch_quiver_bow_damage",
+          "min": 41,
+          "max": 45
+        }
+      ]
+    }
+  ]
+}

@@ -5,8 +5,13 @@ const hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex'
 // revisions can update reviewed claims/dates while entity effects remain frozen.
 const baseline=require('./fixtures/research-content-baseline.json');
 const corrections=require('./fixtures/official-corrections-2026-12-07.json');
+const migration=require('./updates/2026-12-07-entity-migration.json');
 for(const [key,digest]of Object.entries(baseline.fields)){
  const restored=structuredClone(d[key]);
+ for(const entry of migration.entries.filter(e=>e.collection===key||key==='passive_tree'&&e.collection==='tree_nodes')){
+  const list=entry.collection==='tree_nodes'?restored.nodes:restored;
+  const i=list.findIndex(x=>x.id===entry.id);a(i>=0,entry.id);a.deepEqual(list[i],entry.after,'reviewed migration '+entry.id);list[i]=structuredClone(entry.before);
+ }
  for(const correction of corrections.collections[key]||[]){
   const item=restored.find(x=>x.id===correction.id);a(item,'reviewed item must remain '+correction.id);
   for(const [field,expected]of Object.entries(correction.after_fields))a.deepEqual(item[field],expected,'reviewed field '+correction.id+'.'+field);

@@ -21,7 +21,7 @@
  function search(dataset,{version,query='',kind='',maxLevel='',stat=''}={}){
   if(dataset.game!=='poe2'||dataset.version!==version)return [];
   const words=normalize(query).split(' ').filter(Boolean);
-  return index(dataset).filter(m=>(!kind||m.kind===kind)&&(maxLevel===''||m.level<=Number(maxLevel))&&(!stat||m.stats.some(s=>s.id===stat))&&words.every(w=>m.text.includes(w))).sort((a,b)=>a.family.localeCompare(b.family,undefined,{numeric:true})||b.level-a.level||a.id.localeCompare(b.id));
+  return index(dataset).filter(m=>(!kind||m.kind===kind)&&(maxLevel===''||Number.isInteger(m.level)&&m.level<=Number(maxLevel))&&(!stat||m.stats.some(s=>s.id===stat))&&words.every(w=>m.text.includes(w))).sort((a,b)=>a.family.localeCompare(b.family,undefined,{numeric:true})||b.level-a.level||a.id.localeCompare(b.id));
  }
  root.PoE2Mods={normalize,statText,search};
 })(typeof window!=='undefined'?window:globalThis);

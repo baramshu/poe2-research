@@ -16,7 +16,10 @@ for(const m of engine.search(old,{version:'0.5',stat:'additional_strength'}))a(m
 a.equal(engine.search(old,{version:'0.5',query:'zz_no_match'}).length,0);
 a.equal(engine.statText({id:'unknown',min:1,max:3},{}),'unknown: (1–3)');
 a.equal(engine.statText({id:'test',min:-2,max:-1},{test:[{range:'1|#',text:'{0}% increased'}]}),'test: (-2–-1)','Do not apply an incompatible variant');
-for(const dataset of d.mod_search.datasets)for(const m of dataset.mods){a(['PREFIX','SUFFIX'].includes(m.kind));a(m.id&&m.name&&Number.isInteger(m.level));for(const s of m.stats)a(s.id&&Number.isFinite(s.min)&&s.min<=s.max);}
+for(const dataset of d.mod_search.datasets)for(const m of dataset.mods){a(['PREFIX','SUFFIX','PATCH'].includes(m.kind));a(m.id&&m.name&&(Number.isInteger(m.level)||dataset.partial&&m.level===null));for(const s of m.stats)a(s.id&&Number.isFinite(s.min)&&s.min<=s.max);}
+const patch=d.mod_search.datasets.find(x=>x.version==='1.0');a.equal(patch.mods.length,13);a(patch.partial&&patch.source_kind==='patch-extract');
+a.equal(engine.search(patch,{version:'1.0',maxLevel:'100'}).length,0,'Unknown level is excluded by a level bound');
+a(engine.search(patch,{version:'1.0',query:'생명력'})[0].effects[0].includes('225–250'));
 for(const asset of assets){a.equal(crypto.createHash('sha256').update(asset.text).digest('hex'),asset.sha256);a.equal(JSON.parse(asset.text).version,asset.version);a.match(asset.name,/^mod-search-v\d+\.\d+(?:\.\d+)?\.json$/);}
 const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');a(html.includes('id="mod-search"'));a(html.includes('href="#mod-search"'));a(html.includes('id="mod-search-config"'));a(!html.includes('"id":"Strength1"'),'Affix data must stay outside the main HTML');
 console.log(JSON.stringify({version:old.version,mods:old.mods.length,separate_versions:true,filters:true,lazy_asset:true}));
