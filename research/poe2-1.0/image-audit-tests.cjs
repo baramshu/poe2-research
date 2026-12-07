@@ -8,6 +8,9 @@ const corrections=require('./fixtures/official-corrections-2026-12-07.json');
 const migration=require('./updates/2026-12-07-entity-migration.json');
 for(const [key,digest]of Object.entries(baseline.fields)){
  const restored=structuredClone(d[key]);
+ if(key==='creators')for(const approved of require('./updates/2026-12-07-korean-creators.json').creators){
+  const i=restored.findIndex(x=>x.name===approved.name);a(i>=0,approved.name);a.deepEqual(restored[i],approved,'reviewed creator addition');restored.splice(i,1);
+ }
  for(const entry of migration.entries.filter(e=>e.collection===key||key==='passive_tree'&&e.collection==='tree_nodes')){
   const list=entry.collection==='tree_nodes'?restored.nodes:restored;
   const i=list.findIndex(x=>x.id===entry.id);a(i>=0,entry.id);a.deepEqual(list[i],entry.after,'reviewed migration '+entry.id);list[i]=structuredClone(entry.before);

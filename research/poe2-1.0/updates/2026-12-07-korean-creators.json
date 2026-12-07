@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-07 KST",
+  "summary": "국내 0.5 계열 제작자 7명과 근거 7개 추가. WisMoon 우선 포함, 원작성자·진행자·가이드 정리자 역할과 검수 범위 구분.",
+  "sources": [
+    {
+      "id": "S812",
+      "title": "POE2 0.5 최고의 가성비 빌드를 찾아라!!🥇10디바인 빌드 콘테스트!🥇(투표는 이곳에!) [패스 오브 엑자일 2]",
+      "url": "https://www.youtube.com/watch?v=cI4lugbfkKg",
+      "published": "2026-06-20T05:13:15-07:00",
+      "source_date": "2026-06-20",
+      "date_kind": "YouTube 원문 게시 시각 · 원문 시간대 보존",
+      "origin": "UCMMNW1SNXPyYKfK123N0snQ",
+      "access": "공개 watch HTML의 제목·작성자·설명·게시 시각 직접 확인",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 식별: 제목의 POE2 0.5 및 설명의 12개 출품작 목록. 카카오게임즈 지원 제작 표기. 영상 전체·자막·댓글·링크된 문서 및 PoB 실행은 미검수. 설명의 빌더와 업로더를 구분한다.",
+      "game": "poe2",
+      "version": "0.5"
+    },
+    {
+      "id": "S813",
+      "title": "[POE 2] 순수 성능으로 승부한다! 가스 유탄 타이탄 [10디바인 빌드 콘테스트]",
+      "url": "https://www.youtube.com/watch?v=nn-7XryClbE",
+      "published": "2026-06-17T19:30:04-07:00",
+      "source_date": "2026-06-17",
+      "date_kind": "YouTube 원문 게시 시각 · 원문 시간대 보존",
+      "origin": "UCMMNW1SNXPyYKfK123N0snQ",
+      "access": "공개 watch HTML의 제목·작성자·설명·게시 시각 직접 확인",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 식별: 제목의 POE 2 및 설명의 빌더 이름·PoB 링크. S812의 0.5 콘테스트 목록과 영상 ID 대조. 영상 전체·자막·댓글·링크된 문서 및 PoB 실행은 미검수. 설명의 빌더와 업로더를 구분한다.",
+      "game": "poe2",
+      "version": "0.5"
+    },
+    {
+      "id": "S814",
+      "title": "[POE 2] 탄탄한 생존 레이어, 자로크를 뛰어넘는 진정한 시간술사, 커스마스터 크로노맨서 [10디바인 빌드 콘테스트]",
+      "url": "https://www.youtube.com/watch?v=J9Wpl7E37xk",
+      "published": "2026-06-14T20:00:11-07:00",
+      "source_date": "2026-06-14",
+      "date_kind": "YouTube 원문 게시 시각 · 원문 시간대 보존",
+      "origin": "UCMMNW1SNXPyYKfK123N0snQ",
+      "access": "공개 watch HTML의 제목·작성자·설명·게시 시각 직접 확인",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 식별: 제목의 POE 2 및 설명의 빌더 이름·PoB 링크. S812의 0.5 콘테스트 목록과 영상 ID 대조. 영상 전체·자막·댓글·링크된 문서 및 PoB 실행은 미검수. 설명의 빌더와 업로더를 구분한다.",
+      "game": "poe2",
+      "version": "0.5"
+    },
+    {
+      "id": "S815",
+      "title": "[POE 2] 압도적 시원함! 힘스태킹 방패벽 키타바 [10디바인 빌드 콘테스트]",
+      "url": "https://www.youtube.com/watch?v=EvYy3cmmR88",
+      "published": "2026-06-17T05:00:02-07:00",
+      "source_date": "2026-06-17",
+      "date_kind": "YouTube 원문 게시 시각 · 원문 시간대 보존",
+      "origin": "UCMMNW1SNXPyYKfK123N0snQ",
+      "access": "공개 watch HTML의 제목·작성자·설명·게시 시각 직접 확인",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 식별: 제목의 POE 2 및 설명의 빌더 이름·PoB 링크. S812의 0.5 콘테스트 목록과 영상 ID 대조. 영상 전체·자막·댓글·링크된 문서 및 PoB 실행은 미검수. 설명의 빌더와 업로더를 구분한다.",
+      "game": "poe2",
+      "version": "0.5"
+    },
+    {
+      "id": "S816",
+      "title": "[POE2 0.5] 늙고 병든 당신을 위한 그 빌드",
+      "url": "https://www.youtube.com/watch?v=4fT1PRrRu5Q",
+      "published": "2026-06-02T22:20:15-07:00",
+      "source_date": "2026-06-02",
+      "date_kind": "YouTube 원문 게시 시각 · 원문 시간대 보존",
+      "origin": "UC9Xgbq66WpoioLXSSSGPnJQ",
+      "access": "공개 watch HTML의 제목·작성자·설명·게시 시각 직접 확인",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 식별: 제목의 POE2 및 0.5 표기. 영상 전체·자막·댓글·링크된 문서 및 PoB 실행은 미검수. 설명의 빌더와 업로더를 구분한다.",
+      "game": "poe2",
+      "version": "0.5"
+    },
+    {
+      "id": "S817",
+      "title": "가이드는 역시 냥현이! 0.5.5 새시즌 젬링유탄 스타터 연습 [패스오브엑자일2]",
+      "url": "https://www.youtube.com/watch?v=F0oVn8RpdQA",
+      "published": "2026-09-01T20:31:36-07:00",
+      "source_date": "2026-09-01",
+      "date_kind": "YouTube 원문 게시 시각 · 원문 시간대 보존",
+      "origin": "UC0MzYyOxKaTdR7dVZiAhdxA",
+      "access": "공개 watch HTML의 제목·작성자·설명·게시 시각 직접 확인",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 식별: 제목의 POE2 및 0.5.5 표기. 영상 전체·자막·댓글·링크된 문서 및 PoB 실행은 미검수. 설명의 빌더와 업로더를 구분한다.",
+      "game": "poe2",
+      "version": "0.5.5"
+    },
+    {
+      "id": "S818",
+      "title": "레임 · POE2 0.5 마셜 아티스트 냉기 기름포화 빌드 후기",
+      "url": "https://reims.tistory.com/1173",
+      "published": "2026-06-07 · 본문 표시일, 시각·시간대·수정일 미확인",
+      "source_date": "2026-06-07",
+      "date_kind": "본문 게시일 표시",
+      "origin": "레임3D",
+      "access": "게시자·날짜·PoE2 0.5 본문 및 원작자 귀속 직접 열람",
+      "checked": "2026-12-07 KST",
+      "note": "분류 경로는 POE1이지만 본문 제목과 0.5 설명으로 PoE2 식별. J_Macc 가이드·PoB와 Thuad 레벨링을 참고한 플레이 후기이며 해당 빌드의 원발견자로 귀속하지 않음. 첨부 PoB 실행·영상·댓글 검수 미완료.",
+      "game": "poe2",
+      "version": "0.5"
+    }
+  ],
+  "creators": [
+    {
+      "name": "WisMoon · Wismoon",
+      "tier": "국내 · 0.5 자료",
+      "kind": "빌더 · 콘테스트 출품",
+      "sources": [
+        "S813",
+        "S812"
+      ],
+      "finding": "0.5 10디바인 빌드 콘테스트의 가스 유탄 타이탄 출품자. 소개 영상 설명에 빌더 Wismoon과 작성 자료·PoB 링크가 명시됨.",
+      "use": "가스 유탄 타이탄의 설계 자료와 PoB를 후속 검수할 우선 국내 제작자.",
+      "limit": "영상 전체·자막·댓글 및 PoB 계산은 미검수. 0.5 자료를 1.0 성능 보장으로 사용하지 않음. 소개 영상 업로더는 게이머비누이며 WisMoon 본인 채널로 오인하지 않음.",
+      "information_date": "2026-06-18",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5"
+    },
+    {
+      "name": "탱정 · 탱커의정석",
+      "tier": "국내 · 0.5 자료",
+      "kind": "빌더 · 콘테스트 출품",
+      "sources": [
+        "S814",
+        "S812"
+      ],
+      "finding": "0.5 콘테스트 커스마스터 크로노맨서 출품자. 소개 영상 설명이 탱커의정석(탱정)과 빌더 작성 문서·PoB를 연결함.",
+      "use": "생존 구성과 시간술사 설계를 조사할 자료 출발점.",
+      "limit": "영상 전체·자막·댓글 및 PoB 계산은 미검수. 0.5 자료를 1.0 성능 보장으로 사용하지 않음.",
+      "information_date": "2026-06-15",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5"
+    },
+    {
+      "name": "세롱롱",
+      "tier": "국내 · 0.5 자료",
+      "kind": "빌더 · 콘테스트 출품",
+      "sources": [
+        "S815",
+        "S812"
+      ],
+      "finding": "0.5 콘테스트 힘 스태킹 방패벽 키타바 출품자. 소개 영상 설명에 빌더 세롱롱·빌드 소개 자료·PoB가 연결됨.",
+      "use": "힘 스태킹과 방패벽 조합의 작성자 자료 후속 조사.",
+      "limit": "영상 전체·자막·댓글 및 PoB 계산은 미검수. 0.5 자료를 1.0 성능 보장으로 사용하지 않음. 본인 채널은 이번 검수에서 확보하지 못함.",
+      "information_date": "2026-06-17",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5"
+    },
+    {
+      "name": "엠피스 · AMPHIS",
+      "tier": "국내 · 0.5 자료",
+      "kind": "본인 채널 · 가이드 메타데이터",
+      "sources": [
+        "S816"
+      ],
+      "finding": "본인 채널 엠피스 AMPHIS의 [POE2 0.5] 빌드 소개 게시 확인. 게시 시각을 KST로 환산한 근거일은 6월 3일.",
+      "use": "국내 0.5 빌드 가이드 조사 대상. 채널 ID UC9Xgbq66WpoioLXSSSGPnJQ.",
+      "limit": "제목·설명만 확보하여 구체 스킬·전직·기제는 채택하지 않음. 영상 전체·자막·댓글 및 PoB 계산은 미검수. 0.5 자료를 1.0 성능 보장으로 사용하지 않음.",
+      "information_date": "2026-06-03",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5"
+    },
+    {
+      "name": "냥현이",
+      "tier": "국내 · 0.5.5 자료",
+      "kind": "본인 채널 · 스타터 연습 메타데이터",
+      "sources": [
+        "S817"
+      ],
+      "finding": "본인 채널의 0.5.5 젬링 유탄 스타터 연습 영상 게시 확인. 게시 시각을 KST로 환산한 근거일은 9월 2일.",
+      "use": "0.5 계열 스타터·액트 연습 후속 조사 대상. 채널 ID UC0MzYyOxKaTdR7dVZiAhdxA.",
+      "limit": "0.5.0과 0.5.5를 구분. 제목만으로 세부 진행 구간·클리어 시간·성능을 확정하지 않음. 영상 전체·자막·댓글 및 PoB 계산은 미검수. 0.5 자료를 1.0 성능 보장으로 사용하지 않음.",
+      "information_date": "2026-09-02",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5.5"
+    },
+    {
+      "name": "레임 · Reim",
+      "tier": "국내 · 0.5 자료",
+      "kind": "가이드 정리 · 플레이 후기",
+      "sources": [
+        "S818"
+      ],
+      "finding": "POE2 0.5 냉기 기름포화 마셜 아티스트 후기와 레벨링 정리 본문 확인. J_Macc 및 Thuad 참고를 저자가 명시함.",
+      "use": "해외 가이드의 한국어 정리와 실제 플레이 후기를 대조하는 조사 대상.",
+      "limit": "원작 빌드 발견자로 귀속하지 않음. 저자의 체감·클리어 보고는 자체 실측과 구분. 링크된 PoB 미실행·댓글 미검수·1.0 성능 미검증.",
+      "information_date": "2026-06-07",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5"
+    },
+    {
+      "name": "게이머비누 · GamerBinu",
+      "tier": "국내 · 0.5 자료",
+      "kind": "콘테스트 기획·진행 · 빌드 소개",
+      "sources": [
+        "S812"
+      ],
+      "finding": "0.5 10디바인 빌드 콘테스트의 출품자 12명과 각 영상·PoB 조사 경로를 공개한 채널. 카카오게임즈 지원 제작 표기 확인.",
+      "use": "국내 빌더 발굴과 원작성자 자료를 찾는 탐색 허브.",
+      "limit": "모든 출품작의 설계자로 귀속하지 않음. 대회 예산·홍보 제목을 현재 시세·성능 보장으로 사용하지 않음. 영상 전체·자막·댓글 및 PoB 계산은 미검수. 0.5 자료를 1.0 성능 보장으로 사용하지 않음.",
+      "information_date": "2026-06-20",
+      "checked_at": "2026-12-07 KST",
+      "region": "국내",
+      "version": "0.5"
+    }
+  ]
+}
