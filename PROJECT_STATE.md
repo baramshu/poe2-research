@@ -40,7 +40,7 @@ PR #1(`003f5f3`)은 전직 확인창의 이전 생성본으로 닫았다. PR #2�
 
 일회성 `import-*`, `update-*`, `finalize-*` 등은 과거 데이터 이관 도구이며 일부는 제외한 원시 captures·로컬 PoB에 의존한다. 일반 개발에서 재실행하지 않는다. 현재 원장으로 빌드·전체 테스트·패키징은 저장소만으로 가능하도록 구성했다.
 
-이미지 전수 대조 결과와 재조사 절차는 `docs/IMAGE_AUDIT.md`. 현재 전체 검사는 9종이며 네트워크 없이 저장된 이미지 검증 영수증도 검사한다.
+이미지 전수 대조 결과와 재조사 절차는 `docs/IMAGE_AUDIT.md`. 현재 전체 검사는 11종이며 네트워크 없이 저장된 이미지 검증 영수증도 검사한다.
 
 Superdesign 반응형 개선과 실제 화면 측정은 `docs/DESIGN_REVIEW.md`. 다음 디자인 작업은 `.superdesign/resume.json`의 저장 초안과 선택 문맥을 우선 재사용한다.
 
@@ -48,4 +48,6 @@ Superdesign 반응형 개선과 실제 화면 측정은 `docs/DESIGN_REVIEW.md`.
 
 수집·갱신 절차는 `docs/RESEARCH_METHOD.md`. 날짜별 부분 패치는 `updates/`, 공개 확인 범위는 원장 `collection_review`와 `collection-review.cjs`에서 생성한다. 인쇄 버튼은 제거했다. 기존 항목 날짜는 실제 재검수한 경우에만 갱신한다.
 
-버전별 아이템 속성 검색은 `docs/MOD_SEARCH.md`. 원장 `mod_search` → `mod-search.cjs` 파생 JSON → `mod-search-engine.js`/`mod-search-ui.js`로 제공한다. Node importer `scripts/import-mcp-mods.cjs`는 외부 체크아웃을 수집할 때만 사용하며 일반 빌드에 외부 MCP/Python은 필요 없다. 공개 자산에 `mod-search-v<version>.json`이 추가됐다. 전체 검사는10종이다.
+버전별 아이템 속성 검색은 `docs/MOD_SEARCH.md`. 원장 `mod_search` → `mod-search.cjs` 파생 JSON → `mod-search-engine.js`/`mod-search-ui.js`로 제공한다. Node importer `scripts/import-mcp-mods.cjs`는 외부 체크아웃을 수집할 때만 사용하며 일반 빌드에 외부 MCP/Python은 필요 없다. 공개 자산에 `mod-search-v<version>.json`이 추가됐다. 전체 검사는11종이다.
+
+액트 분석은 원장 `act_guides` → `act-analysis.cjs`/`act-analysis-engine.js`/`act-analysis-ui.js`로 제공한다. 직업·전직·공통 포함·액트·자료 종류·버전별 필터와 영상 시간/스킬 상세 링크. 추가 수집은 `docs/ACT_ANALYSIS.md`, 기제 검문점은 `research/mechanics-study/SHADOW_ACT.md`.
