@@ -1,6 +1,15 @@
 /* Superdesign-approved responsive explorer layout. */
 .tree-merge-badge{display:inline-block;margin-top:6px;padding:3px 7px;border:1px solid var(--line);border-radius:3px;color:var(--gold);font-size:11px;line-height:1.4}
 .tree-group-note{font-size:12px;color:var(--muted)}
+.mod-search{border-bottom:1px solid var(--line);padding-bottom:28px;margin-bottom:28px;scroll-margin-top:80px}
+.mod-entry-link{display:inline-block;margin:12px 0;color:var(--gold);font-size:13px}
+.mod-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:16px 0}
+.mod-controls label{display:flex;flex-direction:column;gap:6px;min-width:130px;font-size:12px;color:var(--muted);flex:1}
+.mod-controls .grow{flex:2;min-width:220px}.mod-controls select,.mod-controls input{width:100%;min-width:0;min-height:44px}.mod-controls label:has(#mod-stat){max-width:290px}
+.mod-status{color:var(--gold);font-size:13px;line-height:1.8}.mod-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+.mod-result h3{margin:12px 0;font-size:17px;overflow-wrap:anywhere}.mod-effects{font-size:14px;line-height:1.8}.mod-level{font-size:12px;color:var(--muted)}
+.mod-result code,.mod-stat-link{overflow-wrap:anywhere;white-space:normal;font-size:11px}.mod-stat-link{text-align:left;max-width:100%;padding:7px;min-height:36px}.mod-empty{color:var(--muted);grid-column:1/-1}
+@media(max-width:650px){.mod-controls label,.mod-controls .grow{min-width:100%;max-width:100%!important}.mod-stat-link{min-height:44px}}
 .tree-occurrences{margin-top:12px;border:1px solid var(--line);border-radius:4px}
 .tree-occurrences>summary,.tree-occurrence>summary{padding:10px 12px;min-height:44px;font-size:12px;line-height:1.7;cursor:pointer}
 .tree-occurrence{margin:0;border:0;border-top:1px solid var(--line);border-radius:0}

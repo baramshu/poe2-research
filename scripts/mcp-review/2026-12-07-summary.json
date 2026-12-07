@@ -1,0 +1,162 @@
+{
+  "checked_at": "2026-12-07 KST",
+  "commit": "6987cbdbd78de6bfc322e8f9eb5d6a0875a9bde9",
+  "python": "3.12.10",
+  "llm_enabled": false,
+  "external_network": "blocked in child; no model/API calls",
+  "registered_tools": 46,
+  "protocol_calls": 14,
+  "protocol_errors": 0,
+  "semantic_errors": [
+    {
+      "tool": "get_available_mods",
+      "error": "Error: Mod database not found. File poe2_mods_extracted.json is missing."
+    }
+  ],
+  "false_acceptances": [
+    {
+      "args": {
+        "support_gems": [
+          "ReviewMissingSupport"
+        ],
+        "spell_name": "Fireball"
+      },
+      "result": "Valid combination: ReviewMissingSupport"
+    },
+    {
+      "args": {
+        "support_gems": [
+          "Wildfire",
+          "Wildfire"
+        ],
+        "spell_name": "Fireball"
+      },
+      "result": "Valid combination: Wildfire, Wildfire"
+    }
+  ],
+  "tests": [
+    {
+      "file": "unit-tests.log",
+      "result": "94 passed, 1 warning in 12.64s"
+    },
+    {
+      "file": "focused-tests.log",
+      "result": "78 passed, 4 deselected, 1 warning in 15.15s"
+    }
+  ],
+  "canonical_tree": {
+    "normalization": "NFKC + split line breaks + whitespace + sorted nonempty effect lines",
+    "official_version": "0.5.5",
+    "official_nodes": 5153,
+    "mcp_nodes": 9605,
+    "mcp_duplicate_internal_ids": 0,
+    "matched_internal_id": 4876,
+    "equal_full_effects": 3180,
+    "different_or_missing_effects": 1696,
+    "missing_mcp_effects": 602,
+    "unmatched_official": 277,
+    "samples": [
+      {
+        "id": "AscendancyRanger3Small6",
+        "name": "Life Flask Charges",
+        "official": [
+          "20% increased Life Flask Charges gained"
+        ],
+        "mcp": [
+          "15% increased Life Flask Charges gained"
+        ]
+      },
+      {
+        "id": "chill_and_freeze19_",
+        "name": "Freeze Buildup",
+        "official": [
+          "15% increased Freeze Buildup"
+        ],
+        "mcp": []
+      },
+      {
+        "id": "physical58",
+        "name": "Physical Damage and Reduced Duration",
+        "official": [
+          "4% reduced Skill Effect Duration",
+          "8% increased Physical Damage"
+        ],
+        "mcp": []
+      },
+      {
+        "id": "AscendancyWarrior3Notable6_10",
+        "name": "Internal Layer",
+        "official": [
+          "Body Armour grants Hits against you have 100% reduced Critical Damage Bonus"
+        ],
+        "mcp": [
+          "Body Armour grants Hits against you have 50% reduced Critical Damage Bonus"
+        ]
+      },
+      {
+        "id": "accuracy6",
+        "name": "Accuracy",
+        "official": [
+          "16% increased Accuracy Rating at Close Range"
+        ],
+        "mcp": [
+          "8% increased Accuracy Rating"
+        ]
+      }
+    ]
+  },
+  "served_tree": {
+    "served_source": "data/psg_passive_nodes.json via PassiveTreeResolver",
+    "official_nodes": 5153,
+    "mcp_nodes": 4975,
+    "shared_hash": 4953,
+    "equal_full_effects": 3837,
+    "different_or_missing_effects": 1116,
+    "missing_mcp_effects": 585,
+    "same_connections": 446,
+    "unmatched_official": 200,
+    "samples": [
+      {
+        "hash": 65,
+        "name": "Freeze Buildup",
+        "official": [
+          "15% increased Freeze Buildup"
+        ],
+        "mcp": []
+      },
+      {
+        "hash": 71,
+        "name": "Physical Damage and Reduced Duration",
+        "official": [
+          "4% reduced Skill Effect Duration",
+          "8% increased Physical Damage"
+        ],
+        "mcp": []
+      },
+      {
+        "hash": 110,
+        "name": "Internal Layer",
+        "official": [
+          "Body Armour grants Hits against you have 100% reduced Critical Damage Bonus"
+        ],
+        "mcp": [
+          "Body Armour grants Hits against you have 50% reduced Critical Damage Bonus"
+        ]
+      },
+      {
+        "hash": 261,
+        "name": "Toxic Sludge",
+        "official": [
+          "40% increased Duration of Poisons you inflict against Slowed Enemies"
+        ],
+        "mcp": []
+      }
+    ]
+  },
+  "limits": [
+    "Real PoB2 engine/game not run",
+    "External poe.ninja/trade APIs not tested",
+    "Four upstream get_available_mods tests excluded after initialized-fixture suite stalled; actual MCP call separately returned missing legacy-file error",
+    "Unit tests prove implementation regressions, not complete game correctness"
+  ]
+}
