@@ -45,3 +45,5 @@ PR #1(`003f5f3`)은 전직 확인창의 이전 생성본으로 닫았다. PR #2�
 Superdesign 반응형 개선과 실제 화면 측정은 `docs/DESIGN_REVIEW.md`. 다음 디자인 작업은 `.superdesign/resume.json`의 저장 초안과 선택 문맥을 우선 재사용한다.
 
 동일 효과 일반 트리 검색 병합 규칙·수치·검수는 `docs/TREE_GROUPING.md`.
+
+수집·갱신 절차는 `docs/RESEARCH_METHOD.md`. 날짜별 부분 패치는 `updates/`, 공개 확인 범위는 원장 `collection_review`와 `collection-review.cjs`에서 생성한다. 인쇄 버튼은 제거했다. 기존 항목 날짜는 실제 재검수한 경우에만 갱신한다.

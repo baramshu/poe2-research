@@ -20,8 +20,9 @@ function enhance(html,d,{esc},mode){
  });
  html=html.replace(/<title>[^<]*<\/title>/,`<title>${mode==='report'?'PoE2 빌드 아카이브':mode==='uniques'?'PoE2 고유 아이템':'PoE2 한영 용어집'}</title>`);
  const releaseTime=new Date(require('./presentation-release.json').updated_at||d.image_review?.checked_at||d.presentation_updated_at).toLocaleString('sv-SE',{timeZone:'Asia/Seoul'});
- html=html.replace(/<header>[\s\S]*?<\/header>/,`<header class="report-header"><a class="brand" href="./"><span class="brand-mark">II</span><span><b>PoE2 <span>빌드 아카이브</span></b><small>PATH OF EXILE · RESEARCH &amp; MECHANICS</small></span></a><div class="header-actions"><span>화면 갱신 <time>${releaseTime} KST</time></span><button type="button" class="print" id="print">인쇄</button></div></header>`);
+ html=html.replace(/<header>[\s\S]*?<\/header>/,`<header class="report-header"><a class="brand" href="./"><span class="brand-mark">II</span><span><b>PoE2 <span>빌드 아카이브</span></b><small>PATH OF EXILE · RESEARCH &amp; MECHANICS</small></span></a><div class="header-actions"><span>자료 갱신 <time>${esc(d.checked_at)}</time></span><span>화면 갱신 <time>${releaseTime} KST</time></span></div></header>`);
  html=html.replace('</header>',`</header><h1 class="sr-only">${mode==='report'?'PoE2 빌드 아카이브':mode==='uniques'?'PoE2 고유 아이템':'PoE2 한영 용어집'}</h1>`);
+ html=html.replace('<noscript>',require('./collection-review.cjs')(d,esc)+'<noscript>');
  html=html.replace('</head>',`<style>${fs.readFileSync(path.join(__dirname,'builder-theme.css'),'utf8')}</style><style>${fs.readFileSync(path.join(__dirname,'explorer-theme.css'),'utf8')}</style></head>`);
  const analysisScript=mode==='report'?`<script>${fs.readFileSync(path.join(__dirname,'builder-ui.js'),'utf8')}</script>`+require('./discovery.cjs').scripts(d)+require('./ascendancy-tree.cjs').script(d):'';
  const imageScript=`<script>(()=>{for(const img of document.querySelectorAll('.entry-visual img')){function failed(){const frame=img.parentElement;frame.className='entry-visual image-failed';frame.textContent='이미지 연결 오류';}img.addEventListener('error',failed);if(img.complete&&img.naturalWidth===0)failed();}})();</script>`;

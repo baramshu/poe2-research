@@ -72,5 +72,4 @@ if(panels.length)activate(panels[0].id);
 window.reportNavigate=id=>{if(reveal(id)){history.pushState(null,'','#'+id);return true;}return false;};
 function followHash(){const hash=location.hash.slice(1);if(hash)reveal(decodeURIComponent(hash));}
 window.addEventListener('hashchange',followHash);followHash();
-byId('print').addEventListener('click',()=>window.print());
 })();

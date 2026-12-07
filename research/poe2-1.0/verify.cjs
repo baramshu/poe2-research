@@ -59,7 +59,9 @@ for(const file of ['report.html','glossary.html','uniques.html']){
  }
  if(prefixes.includes('unique')){a.equal(shown('unique').length,511);set('unique-population','고유 아이템');a.equal(shown('unique').length,463);set('unique-change','1.0 변경 공개');a.equal(shown('unique').length,13);reset('unique');set('unique-change','1.0 신규 목록');a.equal(shown('unique').length,17);reset('unique');set('unique-population','재배 변형');a.equal(shown('unique').length,48);reset('unique');set('unique-q','Geyser Keelhaul');a.equal(shown('unique').length,1);reset('unique');set('unique-from','2026-12-04');a.equal(shown('unique').length,0);reset('unique');set('unique-q','xx_no_match');a.equal(shown('unique').length,0);reset('unique');for(const k of ['category','status']){set('unique-'+k,d.uniques[0][k]);a(shown('unique').length>0);a(shown('unique').every(x=>x.dataset[k]===d.uniques[0][k]));reset('unique');}}
  if(prefixes.includes('db')){a.equal(shown('db').length,87);set('db-kind','제작 재료');a.equal(shown('db').length,6);reset('db');set('db-kind','보조 젬');a.equal(shown('db').length,22);reset('db');set('db-kind','스킬·부여 능력');a.equal(shown('db').length,59);reset('db');}
- set('source-origin','GGG-launch');a.equal(shown('source').length,3);
+ a(!html.includes('id="print"'),'removed print button must stay absent');
+ a(html.includes('id="collection-review"'),'collection scope must be visible in every page');
+ set('source-origin','GGG-launch');a.equal(shown('source').length,d.sources.filter(s=>s.origin==='GGG-launch').length);
  const lastSource=d.sources.at(-1).id;location.hash='#'+lastSource;window.listeners.hashchange();a.equal(els.get('pane-sources').hidden,false);a.equal(els.get(lastSource).hidden,false);a(els.get(lastSource).scrolled);a.equal(shown('source').length,d.sources.length);a(visible('source').length<=10);
  results.push({file,unique_ids:ids.length,filter_logic:'passed',pagination:'passed',tabs_and_source_deep_links:'passed'});
 }

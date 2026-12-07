@@ -6,7 +6,7 @@ require('./source-scope.cjs').assertPoe2Scope(d);
 const checkedDate=d.checked_at.slice(0,10);
 for(const s of d.sources){if(!Object.hasOwn(s,'source_date'))s.source_date=(s.published.match(/\d{4}-\d{2}-\d{2}/)||[])[0]||'';s.date_kind??=s.published.includes('갱신')?'수정일':s.published.includes('색인')?'색인에 표시된 날짜':s.source_date?'게시일':'동적·날짜 미확인';}
 for(const c of d.claims){const dated=c.sources.map(id=>d.sources.find(s=>s.id===id)).filter(s=>s.source_date);c.information_date??=dated.length?dated.map(s=>s.source_date).sort().at(-1):checkedDate;c.date_basis??=dated.length?'연결된 근거 문서의 최근 표시일 (현재 내용 전체의 확정일은 아님)':'게시일 미확인 · 열람일 스냅샷';c.checked_at=c.checked_at||d.checked_at;c.creators=d.creators.filter(p=>p.sources.some(id=>c.sources.includes(id))).map(p=>p.name);}
-for(const p of d.creators){const dated=p.sources.map(id=>d.sources.find(s=>s.id===id)).filter(s=>s.source_date);p.information_date=dated.length?dated.map(s=>s.source_date).sort().at(-1):checkedDate;p.checked_at=p.checked_at||d.checked_at;}
+for(const p of d.creators){const dated=p.sources.map(id=>d.sources.find(s=>s.id===id)).filter(s=>s.source_date);p.information_date??=dated.length?dated.map(s=>s.source_date).sort().at(-1):checkedDate;p.checked_at=p.checked_at||d.checked_at;}
 fs.writeFileSync(path.join(root,'data.json'),JSON.stringify(d,null,2)+'\n','utf8');
 const esc = v => String(v ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sourceMap = new Map(d.sources.map(s=>[s.id,s]));
