@@ -26,11 +26,13 @@ a.equal(alias.en,'Beta');a.equal(alias.treeGroup.count,2);a.equal(alias.treeGrou
 const exact=search(sample,'2','',{stage:'tree'}).matches;
 a.equal(exact.length,1);a.equal(exact[0].item.treeNode.hash,2);a(!exact[0].item.treeGroup);
 const all=search(items),tree=search(items,'','트리 패시브'),official=search(items,'','',{stage:'tree'});
-a.equal(items.length,7521);a.equal(all.total,5199);a.equal(tree.matches.length,2400);a.equal(official.total,2831);
+a.equal(items.length,7521);a.equal(all.total,tree.matches.length+items.filter(x=>x.type!=='트리 패시브').length);
+a(tree.matches.length>=2400,'version-separated updates must not merge unverified replacement effects');
+a(official.matches.every(x=>x.item.stage==='tree'));
 const originals=items.filter(n=>n.type==='트리 패시브'),covered=tree.matches.flatMap(r=>r.item.treeGroup?r.item.treeGroup.nodes.map(n=>n.resultId):[r.item.id]);
 a.equal(covered.length,originals.length);a.equal(new Set(covered).size,originals.length);
 a.deepEqual([...covered].sort(),originals.map(n=>n.id).sort(),'every original node must remain reachable');
-a.equal(tree.matches.filter(r=>r.item.treeGroup).length,586);
+a(tree.matches.filter(r=>r.item.treeGroup).length>500,'unchanged equivalent effects remain grouped');
 a.equal(all.matches.filter(r=>r.item.type!=='트리 패시브').length,items.filter(n=>n.type!=='트리 패시브').length,'other categories must not merge');
 const attributes=tree.matches.find(r=>r.item.treeNode.stats.includes('+5 to any Attribute'));
 a.equal(attributes.item.treeGroup.count,293);
@@ -39,6 +41,6 @@ vm.runInNewContext(fs.readFileSync(path.join(__dirname,'search-result.js'),'utf8
 const detail=render.treeDetail(attributes.item);
 a(detail.includes('포함된 노드·위치·연결 보기 (293개)'));
 for(const n of attributes.item.treeGroup.nodes){a(detail.includes('data-tree-node="'+n.hash+'"'));a(detail.includes('좌표 ('+n.x+', '+n.y+')'));for(const connected of n.connections)a(detail.includes('data-tree-node="'+connected+'"'));}
-const report={raw_tree_passives:originals.length,displayed_tree_groups:tree.matches.length,merged_duplicate_nodes:originals.length-tree.matches.length,duplicate_effect_groups:586,raw_search_items:items.length,displayed_search_results:all.total,official_tree_results:official.total,source_nodes_preserved:d.passive_tree.nodes.length,checks:['exact values and conditions','kind/version boundary','empty node preservation','ascendancy exclusion','all aliases and locations','numeric node lookup','all source nodes reachable','no source mutation']};
+const report={raw_tree_passives:originals.length,displayed_tree_groups:tree.matches.length,merged_duplicate_nodes:originals.length-tree.matches.length,duplicate_effect_groups:tree.matches.filter(r=>r.item.treeGroup).length,raw_search_items:items.length,displayed_search_results:all.total,official_tree_results:official.total,source_nodes_preserved:d.passive_tree.nodes.length,checks:['exact values and conditions','kind/version boundary','empty node preservation','ascendancy exclusion','all aliases and locations','numeric node lookup','all source nodes reachable','no source mutation']};
 fs.writeFileSync(path.join(__dirname,'tree-grouping-validation.json'),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report));

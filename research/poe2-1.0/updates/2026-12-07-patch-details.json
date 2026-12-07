@@ -1,0 +1,2523 @@
+{
+  "date": "2026-12-07 KST",
+  "summary": "1.0 번역18절·814블록 목록 재점검,19개 개별 DB 대조·충돌 기록,패치40주제와 조항별 세부 조건 보강.",
+  "sources": [
+    {
+      "id": "S800",
+      "title": "PoE2DB · Corrupted Blood · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Corrupted_Blood",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 1.0 Ref 설명은 생명력 손실의 두 배만큼 축적량을 소모한다고 쓰지만 패치 번역은 같은 양을 소모한다고 쓴다. 정확한 소모 비율·추가 손실 산식은 보류."
+    },
+    {
+      "id": "S801",
+      "title": "PoE2DB · Critical Weakness · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Critical_Weakness",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 설명은 +0.5%·20중첩·4초로 패치 번역의 +1%·10중첩·8초와 다르다."
+    },
+    {
+      "id": "S802",
+      "title": "PoE2DB · Withered · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Withered",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 설명은 받는 카오스 피해 증가로 남아 있다. 패치의 지속 피해 증가와 혼합하지 않는다."
+    },
+    {
+      "id": "S803",
+      "title": "PoE2DB · Sundered Armour · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Sundered_Armour",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 설명은 받는 물리 적중 피해 추가20% 증가, 번역 패치는25% 증폭으로 서술한다. increased/more와 적용 피해 범위를 최종 데이터 전까지 확정하지 않는다."
+    },
+    {
+      "id": "S804",
+      "title": "PoE2DB · Plague Bearer · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Plague_Bearer",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 젬은 저장4%·상한197–15257로 남아 있다. 패치 번역의6%·296–22886과 분리한다."
+    },
+    {
+      "id": "S805",
+      "title": "PoE2DB · Galvanic Shards · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Galvanic_Shards",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 페이지는 기존 이름·단계5·연쇄 설명을 유지한다. 패치는 Shockburst Shards·단계9로 개편한다고 설명한다."
+    },
+    {
+      "id": "S806",
+      "title": "PoE2DB · Stormblast Bolts · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Stormblast_Bolts",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 젬 단계9·폭발222–470%와 패치 번역 단계11·267–632%가 다르다."
+    },
+    {
+      "id": "S807",
+      "title": "PoE2DB · Frostfire · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Frostfire",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 설명은 동결 대상 점화 강도50% 증폭과 고유 대상 추가25%를 표시한다. 패치는 소비 횟수에 따른 점화 피해 증폭으로 서술한다."
+    },
+    {
+      "id": "S808",
+      "title": "PoE2DB · Derange · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Derange",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 설명은 지능 비례 보호막 비용·지능100당8% 비상태 지속 피해 증폭이며 집중 유지 지원 불가다. 패치는 마나 비용100%의 보호막 추가 비용·30% 증폭·집중 유지 지원으로 변경한다."
+    },
+    {
+      "id": "S809",
+      "title": "PoE2DB · Mysticism I · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Mysticism_I",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 본문은 지원 목록·메타데이터만 확인된다. 새 효과를 독립적으로 대조할 수 없다."
+    },
+    {
+      "id": "S810",
+      "title": "PoE2DB · Mysticism II · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Mysticism_II",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 본문은 지원 목록·메타데이터만 확인된다. 새 효과를 독립적으로 대조할 수 없다."
+    },
+    {
+      "id": "S811",
+      "title": "PoE2DB · Unwavering Stance · 개별 본문 대조",
+      "url": "https://poe2db.tw/us/Unwavering_Stance",
+      "published": "게시·수정일 미확인",
+      "source_date": "",
+      "date_kind": "미확인",
+      "origin": "PoE2DB-individual-current-page",
+      "access": "본문 직접 열람 · 1.0 번역 패치와 범위 대조",
+      "checked": "2026-12-07 KST",
+      "note": "PoE2 페이지의 본문·메타데이터를 확인. 개별 페이지는 회피 구르기·질주 불가를 유지한다. 패치 번역의 질주 중 강력 기절 축적·보너스 절반과 분리한다."
+    }
+  ],
+  "source_updates": [
+    {
+      "id": "S737",
+      "checked": "2026-12-07 KST",
+      "note": "2026-12-07 메커니즘 학습 조사. 실행 버전 실측과 원문 열람을 구분. 상세 접근 범위는 분석 카드에 표시. 12/7 세부 재검수: 개별 페이지는 기존 이름·단계11·조건부 펄스를 유지한다. 패치는 Galvanic Rounds·단계5로 개편한다고 설명한다."
+    },
+    {
+      "id": "S467",
+      "checked": "2026-12-07 KST",
+      "note": "확보 61/149줄. 페이지 일부만 반환되어 전체 본문 검수 완료를 뜻하지 않음. DB 표시는 최종 게임 적용·실측 확인과 구분. 12/7 세부 재검수: 개별 아이템은 세 원소 지면 간주를 유지한다. 번역 패치의 지면별25–50% 확률과 구분한다."
+    },
+    {
+      "id": "S285",
+      "checked": "2026-12-07 KST",
+      "note": "확보 78/115줄. 페이지 일부만 반환되어 전체 본문 검수 완료를 뜻하지 않음. DB 표시는 최종 게임 적용·실측 확인과 구분. 12/7 세부 재검수: 확보 본문에서 새 Shadow Illusion 효과를 독립 대조하지 못했다. 제작·타락 표를 새 고유 효과로 채택하지 않는다."
+    },
+    {
+      "id": "S247",
+      "checked": "2026-12-07 KST",
+      "note": "확보 88/125줄. 페이지 일부만 반환되어 전체 본문 검수 완료를 뜻하지 않음. DB 표시는 최종 게임 적용·실측 확인과 구분. 12/7 세부 재검수: 확보 본문에서 새 Valour 효과를 독립 대조하지 못했다."
+    },
+    {
+      "id": "S222",
+      "checked": "2026-12-07 KST",
+      "note": "확보 76/181줄. 페이지 일부만 반환되어 전체 본문 검수 완료를 뜻하지 않음. DB 표시는 최종 게임 적용·실측 확인과 구분. 12/7 세부 재검수: 이 URL은 고유 장갑과 재배 변형 표를 제공한다. 패치의 동명 부여 스킬과 자동 동일시하지 않는다."
+    },
+    {
+      "id": "S261",
+      "checked": "2026-12-07 KST",
+      "note": "확보 68/105줄. 페이지 일부만 반환되어 전체 본문 검수 완료를 뜻하지 않음. DB 표시는 최종 게임 적용·실측 확인과 구분. 12/7 세부 재검수: 확보 본문에서 새 Firewalker 효과를 독립 대조하지 못했다."
+    },
+    {
+      "id": "S308",
+      "checked": "2026-12-07 KST",
+      "note": "확보 81/118줄. 페이지 일부만 반환되어 전체 본문 검수 완료를 뜻하지 않음. DB 표시는 최종 게임 적용·실측 확인과 구분. 12/7 세부 재검수: 확보 본문에서 Biting Gale 새 효과를 독립 대조하지 못했다."
+    },
+    {
+      "id": "S787",
+      "checked": "2026-12-07 KST",
+      "note": "12/7 브라우저 최신 본문과 공개 HTML 확보. 상단은 텐센트 중국 패치 번역이라고 명시. GGG 영문/카카오 한국어 전체 노트와 중국 원문 직접 대조 미완료. 신규 영어 이름은 임시 번역이므로 기존 이름을 자동 변경하지 않음. 검색 도구가 반환한 과거 인터뷰 요약과 다름. 추가 재검수:18절814최상위 목록 블록·버그수정10항 포함. 전직명 두 곳이 공식 표기로 정정됨. 개별DB19개 대조 결과 충돌·구버전·효과 미확보를 별도 표시. 원문 전문/국제판 확정이 아님."
+    }
+  ],
+  "patch_review_update": {
+    "capture_sha256": "8db4287cd5e1c3b17d11cac1fa5cc40e77418212e33ab731cc2c1f99b6f51a91",
+    "detail_review": {
+      "checked_at": "2026-12-07 KST",
+      "capture_sha256": "8db4287cd5e1c3b17d11cac1fa5cc40e77418212e33ab731cc2c1f99b6f51a91",
+      "previous_capture_sha256": "db6cbb1ba584cae49ca74b27120852d2b3a5c7a8b4d39068c7e5f8c66500cf98",
+      "block_count": 814,
+      "counting": "18개 절의 최상위 li 블록814개. 중첩 하위 목록은 부모 블록에 포함하며 원자적 변경 수·전항목 효과 검증 수가 아님.",
+      "scope": "18절 목록과 주요 변경 조항을 점검하고19개 개별 DB 본문을 대조. 최종 게임 데이터·자체 재현이 아니며 모든 신규 항목의 효과 이관은 미완료.",
+      "delta": "이전 본문 대비 전직 소개의 Weapon Master→Master-at-Arms, Stalker→Infiltrator 정정 확인. 원문 게시·수정 시각은 미확인.",
+      "sections": [
+        {
+          "id": "s1",
+          "title": "캠페인",
+          "blocks": 3,
+          "topic_ids": [
+            "P1014"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s2",
+          "title": "신규 콘텐츠",
+          "blocks": 215,
+          "topic_ids": [
+            "P1016",
+            "P1018",
+            "P1030",
+            "P1039",
+            "P1040"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s3",
+          "title": "정복자 리그",
+          "blocks": 15,
+          "topic_ids": [
+            "P1015",
+            "P1039"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s4",
+          "title": "엔드게임",
+          "blocks": 10,
+          "topic_ids": [
+            "P1015",
+            "P1036"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s5",
+          "title": "기존 리그",
+          "blocks": 3,
+          "topic_ids": [
+            "P1037"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s6",
+          "title": "일반 개선",
+          "blocks": 11,
+          "topic_ids": [
+            "P1014",
+            "P1016"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s7",
+          "title": "플레이어",
+          "blocks": 22,
+          "topic_ids": [
+            "P1001",
+            "P1002",
+            "P1003",
+            "P1019",
+            "P1020",
+            "P1021",
+            "P1024",
+            "P1035"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s8",
+          "title": "전직",
+          "blocks": 22,
+          "topic_ids": [
+            "P1008",
+            "P1010",
+            "P1011"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s9",
+          "title": "패시브 트리",
+          "blocks": 59,
+          "topic_ids": [
+            "P1003",
+            "P1009",
+            "P1017",
+            "P1022",
+            "P1023"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s10",
+          "title": "스킬",
+          "blocks": 81,
+          "topic_ids": [
+            "P1002",
+            "P1005",
+            "P1006",
+            "P1007",
+            "P1008",
+            "P1017",
+            "P1020",
+            "P1024",
+            "P1025",
+            "P1026"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s11",
+          "title": "보조 젬",
+          "blocks": 189,
+          "topic_ids": [
+            "P1004",
+            "P1002",
+            "P1006",
+            "P1025",
+            "P1027",
+            "P1028",
+            "P1029",
+            "P1030",
+            "P1040"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s12",
+          "title": "고유 아이템",
+          "blocks": 41,
+          "topic_ids": [
+            "P1013",
+            "P1031",
+            "P1032",
+            "P1040"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s13",
+          "title": "아이템",
+          "blocks": 95,
+          "topic_ids": [
+            "P1009",
+            "P1012",
+            "P1033",
+            "P1034",
+            "P1035"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s14",
+          "title": "몬스터",
+          "blocks": 6,
+          "topic_ids": [
+            "P1003",
+            "P1014",
+            "P1024"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s15",
+          "title": "퀘스트",
+          "blocks": 2,
+          "topic_ids": [
+            "P1014"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s16",
+          "title": "UI",
+          "blocks": 26,
+          "topic_ids": [
+            "P1016"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        },
+        {
+          "id": "s17",
+          "title": "치장 효과",
+          "blocks": 4,
+          "topic_ids": [
+            "P1026"
+          ],
+          "status": "치장2항목 열람·이름 대응만 연결"
+        },
+        {
+          "id": "s18",
+          "title": "버그 수정",
+          "blocks": 10,
+          "topic_ids": [
+            "P1026",
+            "P1038"
+          ],
+          "status": "목록 점검·주요 조항 선별 심화"
+        }
+      ],
+      "pages": [
+        {
+          "name": "Corrupted_Blood",
+          "url": "https://poe2db.tw/us/Corrupted_Blood",
+          "sha256": "3fe34d29ebe1f6274ebaa789b27902e7944fc5df5b8c0c29bd7c10a616babb4a",
+          "bytes": 64417,
+          "checked_at": "2026-12-07T11:07:39.681Z",
+          "source_id": "S800",
+          "status": "충돌",
+          "note": "1.0 Ref 설명은 생명력 손실의 두 배만큼 축적량을 소모한다고 쓰지만 패치 번역은 같은 양을 소모한다고 쓴다. 정확한 소모 비율·추가 손실 산식은 보류."
+        },
+        {
+          "name": "Critical_Weakness",
+          "url": "https://poe2db.tw/us/Critical_Weakness",
+          "sha256": "601305486ddfcff135d4c3620e4e741b13e76c46c223a89e10a6bd96c6d67048",
+          "bytes": 51180,
+          "checked_at": "2026-12-07T11:07:39.673Z",
+          "source_id": "S801",
+          "status": "구버전 문구",
+          "note": "개별 설명은 +0.5%·20중첩·4초로 패치 번역의 +1%·10중첩·8초와 다르다."
+        },
+        {
+          "name": "Withered",
+          "url": "https://poe2db.tw/us/Withered",
+          "sha256": "a471a860314910dbd9f68867cbba1df46e2263fc2467307e4015a520807f05af",
+          "bytes": 113179,
+          "checked_at": "2026-12-07T11:07:39.753Z",
+          "source_id": "S802",
+          "status": "구버전 문구",
+          "note": "개별 설명은 받는 카오스 피해 증가로 남아 있다. 패치의 지속 피해 증가와 혼합하지 않는다."
+        },
+        {
+          "name": "Sundered_Armour",
+          "url": "https://poe2db.tw/us/Sundered_Armour",
+          "sha256": "243af657cb509ce17b0052450da54fd127a45e47676fb5c33f8dac0f08294b2b",
+          "bytes": 34947,
+          "checked_at": "2026-12-07T11:07:39.676Z",
+          "source_id": "S803",
+          "status": "충돌",
+          "note": "개별 설명은 받는 물리 적중 피해 추가20% 증가, 번역 패치는25% 증폭으로 서술한다. increased/more와 적용 피해 범위를 최종 데이터 전까지 확정하지 않는다."
+        },
+        {
+          "name": "Plague_Bearer",
+          "url": "https://poe2db.tw/us/Plague_Bearer",
+          "sha256": "4ac823f17559ce901040460209b198e877697d58ba0edf8c41767f9f2fb2dd93",
+          "bytes": 85548,
+          "checked_at": "2026-12-07T11:07:39.734Z",
+          "source_id": "S804",
+          "status": "구버전 문구",
+          "note": "개별 젬은 저장4%·상한197–15257로 남아 있다. 패치 번역의6%·296–22886과 분리한다."
+        },
+        {
+          "name": "Galvanic_Shards",
+          "url": "https://poe2db.tw/us/Galvanic_Shards",
+          "sha256": "8b8b479be04c6234d43474fed49ed1fba3bff37440db511ebbe3cdf5b862837b",
+          "bytes": 275270,
+          "checked_at": "2026-12-07T11:07:39.922Z",
+          "source_id": "S805",
+          "status": "구버전 문구",
+          "note": "개별 페이지는 기존 이름·단계5·연쇄 설명을 유지한다. 패치는 Shockburst Shards·단계9로 개편한다고 설명한다."
+        },
+        {
+          "name": "Shockburst_Rounds",
+          "url": "https://poe2db.tw/us/Shockburst_Rounds",
+          "sha256": "67741f71559b9f6dcd6536286ab229b81a68b06d05ed277f37d3eec69d05dbda",
+          "bytes": 275067,
+          "checked_at": "2026-12-07T11:07:39.909Z",
+          "source_id": "S737",
+          "status": "구버전 문구",
+          "note": "개별 페이지는 기존 이름·단계11·조건부 펄스를 유지한다. 패치는 Galvanic Rounds·단계5로 개편한다고 설명한다."
+        },
+        {
+          "name": "Stormblast_Bolts",
+          "url": "https://poe2db.tw/us/Stormblast_Bolts",
+          "sha256": "d1316debaa2c52341d57852cd555f07a6f4223152e7f4ea5069feedd186d8c4e",
+          "bytes": 271866,
+          "checked_at": "2026-12-07T11:07:39.951Z",
+          "source_id": "S806",
+          "status": "구버전 문구",
+          "note": "개별 젬 단계9·폭발222–470%와 패치 번역 단계11·267–632%가 다르다."
+        },
+        {
+          "name": "Frostfire",
+          "url": "https://poe2db.tw/us/Frostfire",
+          "sha256": "50bf357171879d9282f807fff5f41be7e53a296e2bab5a8dda3ea0a843da206e",
+          "bytes": 345782,
+          "checked_at": "2026-12-07T11:07:39.973Z",
+          "source_id": "S807",
+          "status": "구버전 문구",
+          "note": "개별 설명은 동결 대상 점화 강도50% 증폭과 고유 대상 추가25%를 표시한다. 패치는 소비 횟수에 따른 점화 피해 증폭으로 서술한다."
+        },
+        {
+          "name": "Derange",
+          "url": "https://poe2db.tw/us/Derange",
+          "sha256": "96d2aea7ea2b35349db88af9c364b58e7b4b1b0318f8e8e6c36fce4c7dd436ab",
+          "bytes": 292318,
+          "checked_at": "2026-12-07T11:07:39.875Z",
+          "source_id": "S808",
+          "status": "구버전 문구",
+          "note": "개별 설명은 지능 비례 보호막 비용·지능100당8% 비상태 지속 피해 증폭이며 집중 유지 지원 불가다. 패치는 마나 비용100%의 보호막 추가 비용·30% 증폭·집중 유지 지원으로 변경한다."
+        },
+        {
+          "name": "Mysticism_I",
+          "url": "https://poe2db.tw/us/Mysticism_I",
+          "sha256": "482f50925bcdb553015dd27c259c52de3726aea6fa552c3bba7437e8f5fc41b0",
+          "bytes": 153096,
+          "checked_at": "2026-12-07T11:07:40.145Z",
+          "source_id": "S809",
+          "status": "효과 미확보",
+          "note": "개별 본문은 지원 목록·메타데이터만 확인된다. 새 효과를 독립적으로 대조할 수 없다."
+        },
+        {
+          "name": "Mysticism_II",
+          "url": "https://poe2db.tw/us/Mysticism_II",
+          "sha256": "4391b34e7448bd8c9aff1a65232468fc5ad2c48d2da48c36ba40f9ca5400022a",
+          "bytes": 150855,
+          "checked_at": "2026-12-07T11:07:40.134Z",
+          "source_id": "S810",
+          "status": "효과 미확보",
+          "note": "개별 본문은 지원 목록·메타데이터만 확인된다. 새 효과를 독립적으로 대조할 수 없다."
+        },
+        {
+          "name": "Unwavering_Stance",
+          "url": "https://poe2db.tw/us/Unwavering_Stance",
+          "sha256": "c6a486b91460235686a60990ac713b44eab5c5718230b2ea90f2cb34ebf174de",
+          "bytes": 914937,
+          "checked_at": "2026-12-07T11:07:40.249Z",
+          "source_id": "S811",
+          "status": "구버전 문구",
+          "note": "개별 페이지는 회피 구르기·질주 불가를 유지한다. 패치 번역의 질주 중 강력 기절 축적·보너스 절반과 분리한다."
+        },
+        {
+          "name": "The_Taming",
+          "url": "https://poe2db.tw/us/The_Taming",
+          "sha256": "1f68c9cfe64743916dec6ee5f4c351d2991720dd13411c2fe595c8791c6b6296",
+          "bytes": 73985,
+          "checked_at": "2026-12-07T11:07:40.081Z",
+          "source_id": "S467",
+          "status": "구버전 문구",
+          "note": "개별 아이템은 세 원소 지면 간주를 유지한다. 번역 패치의 지면별25–50% 확률과 구분한다."
+        },
+        {
+          "name": "Gloomform",
+          "url": "https://poe2db.tw/us/Gloomform",
+          "sha256": "87b41af3580b4858fb009e70ef687747f3aff9e3604d961f9eaa9bbd5cf4b20e",
+          "bytes": 54787,
+          "checked_at": "2026-12-07T11:07:40.079Z",
+          "source_id": "S285",
+          "status": "효과 미확보",
+          "note": "확보 본문에서 새 Shadow Illusion 효과를 독립 대조하지 못했다. 제작·타락 표를 새 고유 효과로 채택하지 않는다."
+        },
+        {
+          "name": "The_Knight-errant",
+          "url": "https://poe2db.tw/us/The_Knight-errant",
+          "sha256": "a89904f0f3d797e44febed95c7c7e2d54fe2752e60aaab602fcba1647e8f67a1",
+          "bytes": 59139,
+          "checked_at": "2026-12-07T11:07:40.348Z",
+          "source_id": "S247",
+          "status": "효과 미확보",
+          "note": "확보 본문에서 새 Valour 효과를 독립 대조하지 못했다."
+        },
+        {
+          "name": "Idle_Hands",
+          "url": "https://poe2db.tw/us/Idle_Hands",
+          "sha256": "b6260c881d4791b45d51caae618791b36d98eb7d5fb8167f280f33cf96d546d9",
+          "bytes": 68493,
+          "checked_at": "2026-12-07T11:07:40.352Z",
+          "source_id": "S222",
+          "status": "효과 미확보",
+          "note": "이 URL은 고유 장갑과 재배 변형 표를 제공한다. 패치의 동명 부여 스킬과 자동 동일시하지 않는다."
+        },
+        {
+          "name": "Birth_of_Fury",
+          "url": "https://poe2db.tw/us/Birth_of_Fury",
+          "sha256": "a95f2edf7440a869d84d5dab442d27b1c4c2f24ce63bcba31f0a4debbe0dbda4",
+          "bytes": 56336,
+          "checked_at": "2026-12-07T11:07:40.363Z",
+          "source_id": "S261",
+          "status": "효과 미확보",
+          "note": "확보 본문에서 새 Firewalker 효과를 독립 대조하지 못했다."
+        },
+        {
+          "name": "Kingsguard",
+          "url": "https://poe2db.tw/us/Kingsguard",
+          "sha256": "9a2a37db414586982141a2f0455850e53a08c6e71281d2bf78c2ca5afc21783e",
+          "bytes": 55160,
+          "checked_at": "2026-12-07T11:07:40.357Z",
+          "source_id": "S308",
+          "status": "효과 미확보",
+          "note": "확보 본문에서 Biting Gale 새 효과를 독립 대조하지 못했다."
+        }
+      ],
+      "issues": [
+        {
+          "id": "D01",
+          "title": "타락한 피 소모 비율 충돌",
+          "text": "1.0 Ref 설명은 생명력 손실의 두 배만큼 축적량을 소모한다고 쓰지만 패치 번역은 같은 양을 소모한다고 쓴다. 정확한 소모 비율·추가 손실 산식은 보류.",
+          "sources": [
+            "S787",
+            "S800"
+          ],
+          "topics": [
+            "P1003"
+          ]
+        },
+        {
+          "id": "D02",
+          "title": "치명타 약화·위축·방어구·젬의 버전 혼재",
+          "text": "개별 페이지의 값과 패치 번역이 다르다. 특히 Critical Weakness 구값과 Sundered Armour의 increased/more 표기도 충돌한다.",
+          "sources": [
+            "S787",
+            "S801",
+            "S803"
+          ],
+          "topics": [
+            "P1019",
+            "P1020",
+            "P1026",
+            "P1027",
+            "P1028"
+          ]
+        },
+        {
+          "id": "D03",
+          "title": "Fidelio 중복",
+          "text": "신규 고유 추가67문장 중 같은 Fidelio 두 번. 이름 기준66개로 집계하며 두 아이템으로 생성하지 않음.",
+          "sources": [
+            "S787"
+          ],
+          "topics": [
+            "P1040"
+          ]
+        },
+        {
+          "id": "D04",
+          "title": "Excise 추가·획득 불가 동시 기재",
+          "text": "s2 신규 보조 목록과 s11 획득 불가가 충돌. 최종 획득 여부 보류.",
+          "sources": [
+            "S787"
+          ],
+          "topics": [
+            "P1030",
+            "P1040"
+          ]
+        },
+        {
+          "id": "D05",
+          "title": "Quatl’s Molt 저항 구·신값 동일",
+          "text": "17–31%가 양쪽에 동일하게 적혀 있어 저항 상향을 확정하지 않음. 새 부여 스킬과 별도로 취급.",
+          "sources": [
+            "S787"
+          ],
+          "topics": [
+            "P1031",
+            "P1040"
+          ]
+        },
+        {
+          "id": "D06",
+          "title": "동명 스킬·아이템과 빈 효과 본문",
+          "text": "Idle Hands 링크는 장갑 페이지이며 Mysticism·일부 고유의 새 효과 본문은 확보하지 못함. 제작·재배·타락 표를 신규 효과로 대체하지 않음.",
+          "sources": [
+            "S222",
+            "S809",
+            "S810"
+          ],
+          "topics": [
+            "P1027",
+            "P1032"
+          ]
+        }
+      ]
+    },
+    "scope": "사용자가 지정한 PoE2DB 1.0 문서를 기준으로 기존 항목의 변경 수치를 갱신했습니다. 원출처는 텐센트 패치 번역이며, GGG 국제판 전문 직접 검수와 구분합니다.",
+    "status": "1.0 공식 기준 · 사용자 지정 / PoE2DB 번역 / 공식 발표 부분 대조",
+    "item_limit": "1.0 기준 문서의 변경 조항 적용 · 전체 효과표/전체 티어와 구분",
+    "limits": "패치에 명시된 기존 항목 변경은1.0 기준으로 적용했습니다. 좌표·연결은 기존0.5.5 트리 구조이며 신규 위치는 미확보입니다. 패치에 없는 모든 하위 티어·기반 피해·재배 변형 효과를 새 값으로 추정하지 않습니다."
+  },
+  "patch_topic_updates": [
+    {
+      "id": "P1001",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            2,
+            3,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "축적과 추출의 분리",
+          "text": "꿰뚫기를 부여할 수 있는 적중은 추출할 수 없다. Dreadfist의 치명타 추출 불가 문구 삭제는 이 공통 규칙 이동에 따른 것이다.",
+          "limit": "폭발은 이미 저장된 피해를 기준으로 하므로 물리·범위·추가 피해를 다시 곱하지 않는다. 적중·추출 빈도는 자체 재현 전이다.",
+          "clause_refs": [
+            {
+              "section": "s7",
+              "ordinals": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1002",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            12
+          ]
+        },
+        {
+          "section": "s10",
+          "ordinals": [
+            47,
+            70
+          ]
+        },
+        {
+          "section": "s11",
+          "ordinals": [
+            13,
+            14
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "소비 횟수와 면역",
+          "text": "일반·마법1회, 희귀2회, 고유3회 소비. 소비 한도 도달과 디버프 완전 제거 뒤에 대응 면역이 생긴다고 번역한다.",
+          "limit": "일반 무리·희귀·단독 보스에 같은 소비 순서를 적용하지 않는다. 횟수3은 피해3배가 아니다.",
+          "clause_refs": [
+            {
+              "section": "s7",
+              "ordinals": [
+                12
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1003",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            1,
+            13
+          ]
+        },
+        {
+          "section": "s14",
+          "ordinals": [
+            1
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "타락한 피 산식 충돌",
+          "text": "패치는 피해로 잃은 생명력만큼 축적량을 소모해 그만큼 추가 손실, 남은 축적량 초과분에는 배가 적용되지 않는다고 설명한다. 개별1.0 Ref 문구는 소모량을 손실의 두 배로 서술한다.",
+          "limit": "정확한 소모 비율·추가 손실 산식은 미확인. 생명력이 아닌 보호막 피해까지 자동2배로 확대하지 않는다. 넘치는 생명력 회복은 무해하게 제거하며 부여 적중은 동시에 제거할 수 없다고 양쪽이 설명한다.",
+          "clause_refs": [
+            {
+              "section": "s7",
+              "ordinals": [
+                1
+              ]
+            }
+          ],
+          "sources": [
+            "S800"
+          ]
+        },
+        {
+          "label": "위축의 적용 피해",
+          "text": "번역 패치는 중첩당 받는 지속 피해5% 증가·최대10중첩이다. 개별 설명은 받는 카오스 피해 증가로 남아 있다.",
+          "limit": "Withering Collapse 키스톤은 카오스 적중에도 기여하게 하지만 자신은 지속 피해를 줄 수 없다고 설명한다. 두 선택지를 같은 빌드에 무조건 중첩하지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s7",
+              "ordinals": [
+                13
+              ]
+            },
+            {
+              "section": "s9",
+              "ordinals": [
+                3
+              ]
+            }
+          ],
+          "sources": [
+            "S802"
+          ]
+        }
+      ],
+      "changes": [
+        "위축: 중첩당 받는 카오스 피해5% 증가 → 받는 지속 피해5% 증가(최대10중첩).",
+        "타락한 피는 축적량을 소모해 생명력 추가 손실을 주는 기제로 변경. 정확한 소모 비율은 개별 DB와 패치 번역이 달라 보류.",
+        "몬스터 출혈 기본 지속시간5초 → 8초(s14). 플레이어·소환수에는 이 변경이 적용되지 않음."
+      ]
+    },
+    {
+      "id": "P1005",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            1,
+            2,
+            34,
+            38,
+            67,
+            73
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "연쇄 기폭과 Detonator 보너스",
+          "text": "Stormblast Bolts는 Galvanic Rounds의 연쇄 같은 호형 사격으로 적중·기폭 가능. Detonator 스킬로 기폭할 때의30% 증폭은 별도 조건이다.",
+          "limit": "연쇄로 기폭 가능하다는 이유로 모든 연쇄에 Detonator 증폭을 적용하지 않는다. 개별 페이지는 단계9를 유지한다.",
+          "clause_refs": [
+            {
+              "section": "s10",
+              "ordinals": [
+                67,
+                73
+              ]
+            }
+          ],
+          "sources": [
+            "S806"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1006",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            3,
+            4,
+            24,
+            33,
+            40,
+            48
+          ]
+        },
+        {
+          "section": "s11",
+          "ordinals": [
+            97
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "가스·긴 도화선",
+          "text": "가스 수류탄 반경은 전 레벨1.8m, 재사용 횟수는 젬20에서6까지 증가. Long Fuse I/II는 기폭 시간 경과 전 폭발 불가 제한을 없애 조기 기폭 피해 보너스를 허용한다.",
+          "limit": "점화된 적 접촉에 의한 자동 가스 기폭은 제거된다. 실제 폭발 중첩·순차 발사 소요시간·쿨다운 회복은 따로 검증한다.",
+          "clause_refs": [
+            {
+              "section": "s10",
+              "ordinals": [
+                3,
+                4,
+                40
+              ]
+            },
+            {
+              "section": "s11",
+              "ordinals": [
+                97
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1007",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            9,
+            10,
+            14,
+            20,
+            58,
+            68,
+            69
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "배치와 사용 비용",
+          "text": "충격파 토템 기본 마나 비용70% 감소. 박격포 포대 지속12초·생명력35% 감폭, 장착 수류탄과 쿨다운 동일. 배치와 지원 수류탄 비용은50% 감폭.",
+          "limit": "포대 표기의 기본 상한1은 실제2와 달랐던 설명을 정정한 것이다. 상한이1→2로 새로 강화된 것으로 계산하지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s10",
+              "ordinals": [
+                58,
+                68
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1008",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "section": "s8",
+          "ordinals": [
+            4
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "반경·영광 보관",
+          "text": "깃발 반경(젬4–20)은 고정6m에서4.5–6.1m. 택티션은 최대 영광의 두 배 저장, 종류별1개 규칙은 모든 캐릭터 공통이다.",
+          "limit": "고유 대상 영광50% 감폭과 적중당 절반이 함께 기재되어 있다. 실제 생성·소모·유지율을 구버전과 동일하게 두지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s10",
+              "ordinals": [
+                5
+              ]
+            },
+            {
+              "section": "s8",
+              "ordinals": [
+                4
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1009",
+      "clause_refs": [
+        {
+          "section": "s9",
+          "ordinals": [
+            1,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        {
+          "section": "s13",
+          "ordinals": [
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1010",
+      "clause_refs": [
+        {
+          "section": "s8",
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "오라클 부가 변경",
+          "text": "Harmony Within은 토템 사용 스킬 비용 효율50% 증가. Primal Sting의 비중독 적 중독 확률30→50%, 그 대상에게 부여한 독 강도 증가80→30%.",
+          "limit": "확률 상승과 강도 하락을 하나의 순수 상향으로 합치지 않는다. 첫 보스와 중독 유지 후 조건을 구분한다.",
+          "clause_refs": [
+            {
+              "section": "s8",
+              "ordinals": [
+                1,
+                3
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1011",
+      "clause_refs": [
+        {
+          "section": "s8",
+          "ordinals": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "블러드 메이지",
+          "text": "Blood Dominion은 저주한 몬스터를 처치 후 일정 시간 지배. Blood Barbs는 Exsanguinate 부여. Tide of Blood는 Vitality Siphon 선행·흡수로 회복한 생명력 일부를 Blood Vessel에 저장한다.",
+          "limit": "지배는 처치 조건이므로 단독 보스 첫 진입의 소환원으로 보장하지 않는다. 저장 배율·지속시간·출혈과 타락한 피의 상호작용은 별도다.",
+          "clause_refs": [
+            {
+              "section": "s8",
+              "ordinals": [
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "sources": []
+        },
+        {
+          "label": "인퍼널리스트",
+          "text": "Loyal Pack은 Loyal Hellhound 선행·추가2마리. 지옥사냥개는 반려수 분류에서 빠지고 돌진 폭발 명령을 받는다. Pyromantic Pact는 피해의5% 추가 화염과 비집중 주문의 최대 마나 기반 추가 비용·현재 마나 기반 추가 화염을 부여, 높은 마나에서 두 효과가 배가된다.",
+          "limit": "높은 마나 조건의 배가를 모든 피해 배가로 계산하지 않는다. 새 계약의 처치 회복은 추가 적 없는 보스전에서 보장되지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s8",
+              "ordinals": [
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ],
+          "sources": []
+        },
+        {
+          "label": "차율라",
+          "text": "Flamekeeper는 장착 육척봉으로 공격하는 반려수. Shared Teachings는 위치 교대·남긴 몸 폭발과 상호 Flame-Forged 중첩. Unravelling은 Waking Dream 선행·카오스가 동결/점화/감전에 기여하는 선택지, Chayula’s Gift는 물리 피해20%를 카오스로 받는 효과 추가.",
+          "limit": "인퍼널리스트 Altered Flesh의 물리15%→화염과 서로 다른 전직 효과다. 교대 폭발 스냅샷은 확인하지 않았다.",
+          "clause_refs": [
+            {
+              "section": "s8",
+              "ordinals": [
+                18,
+                19,
+                20,
+                21,
+                22
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ],
+      "impact": "패치에 명시된 노드·수치는1.0에 적용하고 변경 전 기록은 이관 영수증으로 보존한다. 미확인 신규 이름·내부 ID는 자동 병합하지 않는다."
+    },
+    {
+      "id": "P1012",
+      "clause_refs": [
+        {
+          "section": "s13",
+          "ordinals": [
+            51,
+            53,
+            54,
+            55,
+            73,
+            74,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            90,
+            91
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1013",
+      "clause_refs": [
+        {
+          "section": "s12",
+          "ordinals": [
+            18,
+            25,
+            36
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "조련의 확률·기존 아이템",
+          "text": "패치는 각 원소 지면 간주를25–50% 확률로 설명하지만 개별 아이템 페이지는 기존 동시 간주 효과를 유지한다.",
+          "limit": "세 확률의 독립성·판정 시점·기존 아이템/신성한 오브 적용 여부는 이 조항에 없다. 확정150%나 세 확률 곱으로 단일 기대 DPS를 확정하지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s12",
+              "ordinals": [
+                36
+              ]
+            }
+          ],
+          "sources": [
+            "S467"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1014",
+      "clause_refs": [
+        {
+          "section": "s1",
+          "ordinals": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "section": "s6",
+          "ordinals": [
+            1
+          ]
+        },
+        {
+          "section": "s14",
+          "ordinals": [
+            2
+          ]
+        },
+        {
+          "section": "s15",
+          "ordinals": [
+            1,
+            2
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "초반 동선",
+          "text": "두건 쓴 자를 영혼의 나무에서 해방한 뒤 우나를 Grim Tangle로 직접 소환 가능. Renly의 Finding the Forge는 Clearfell에서 두건 쓴 자 치유 후 시작으로 별도 변경된다.",
+          "limit": "해방과 치유를 같은 퀘스트 시점으로 합치지 않는다. 시련 첫 Rattlecage 보상과 일반 몬스터 드롭도 구분한다.",
+          "clause_refs": [
+            {
+              "section": "s6",
+              "ordinals": [
+                1
+              ]
+            },
+            {
+              "section": "s14",
+              "ordinals": [
+                2
+              ]
+            },
+            {
+              "section": "s15",
+              "ordinals": [
+                2
+              ]
+            }
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "P1015",
+      "clause_refs": [
+        {
+          "section": "s3",
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "section": "s4",
+          "ordinals": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1016",
+      "clause_refs": [
+        {
+          "section": "s2",
+          "ordinals": [
+            209,
+            210,
+            211,
+            212
+          ]
+        },
+        {
+          "section": "s6",
+          "ordinals": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "section": "s16",
+          "ordinals": [
+            1,
+            2,
+            14,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1017",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            61,
+            70,
+            75,
+            76,
+            77,
+            78
+          ]
+        },
+        {
+          "section": "s9",
+          "ordinals": [
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1018",
+      "changes": [
+        "공식 원어는 Assassin·Infiltrator·Knight·Master-at-Arms. 이번 PoE2DB 번역문도 종전 Stalker·Weapon Master를 이 표기로 정정했다.",
+        "공식 한국어 소개는 준비 태세·모래 태세·핏빛 태세. 기존 DB 표기는 별칭과 함께 보존.",
+        "공식 소개의 덫은 은신 준비·타격 발동·투척 순서대로 폭발."
+      ],
+      "confirmed_change_indices": [
+        1,
+        2
+      ],
+      "clause_refs": [
+        {
+          "section": "s2",
+          "ordinals": [
+            3,
+            4
+          ]
+        }
+      ],
+      "evidence_kind": "mixed"
+    },
+    {
+      "id": "P1019",
+      "category": "피해·상태",
+      "title": "치명타 약화의 최종 확률과 유지 시간",
+      "en": "Critical Weakness",
+      "section": "s7",
+      "changes": [
+        "패치 번역: 중첩당 기본 치명타 확률+1%에서 최종 치명타 확률+1%로 바뀌어 적중의 치명타 확률 증가율을 다시 적용하지 않는다.",
+        "기본 지속시간4→8초, 중첩 상한20→10. 개별 DB 설명은+0.5%·4초·20중첩으로 남아 있어 패치의 구값과도 다르다."
+      ],
+      "impact": "치명타 확률 공급을 새로 계산하되 최종10중첩을 기본 확률10%와 무기 로컬 치명타 증가에 중복 적용하지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            5
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "불일치 처리",
+          "text": "개별 DB 설명과 번역 노트가 서로 다른 버전의 값을 제공한다.",
+          "limit": "패치에 쓰인 구값+1%가 개별 설명+0.5%와도 불일치하므로 과거 실제 수치까지 소급 확정하지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s7",
+              "ordinals": [
+                5
+              ]
+            }
+          ],
+          "sources": [
+            "S801"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1020",
+      "category": "피해·상태",
+      "title": "방어구 파괴·Sundered Armour의 배율 구분",
+      "en": "Armour Break / Sundered Armour",
+      "section": "s7",
+      "changes": [
+        "방어구 파괴·완전히 파괴된 방어구 기본 지속12→15초. 완전히 파괴된 방어구는 받는 물리 피해 증가20→25%.",
+        "Sundered Armour는 패치 번역에서 받는 물리 피해25% 증폭으로 서술한다. 개별 설명은 물리 적중 피해 추가20% 증가로 남아 있다.",
+        "고속 탄환의 Riven Armour도15초로 정렬되고 재적용 시 지속시간 갱신."
+      ],
+      "impact": "increased와more, 물리 적중과지속 피해의 적용 범위를 자동 동일시하지 않는다. 두 상태가 실제로 함께 적용되는 최종 산식은 보류한다.",
+      "related_ids": [
+        "GK0159"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "section": "s10",
+          "ordinals": [
+            46
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "개별 용어 충돌",
+          "text": "개별 설명은 완전히 파괴된 방어구와의 중첩 및 물리 적중 추가 증가를 명시한다.",
+          "limit": "새 번역의 증폭 표기와 범위가 달라 최종 데이터·게임 확인이 필요하다.",
+          "clause_refs": [
+            {
+              "section": "s7",
+              "ordinals": [
+                8
+              ]
+            }
+          ],
+          "sources": [
+            "S803"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1021",
+      "category": "스킬",
+      "title": "쌍수·연계·스킬 내장 이동",
+      "en": "Dual Wielding / Combo / Movement",
+      "section": "s7",
+      "changes": [
+        "두 무기로 동시에 적중하는 쌍수 공격은 두 무기 평균 공격 속도. 번갈아 사용하는 공격은 해당 사용 무기의 속도.",
+        "무기 적중으로 발동한 공격은 그 무기의 피해를 사용하고, 다른 발동 공격은 양 무기를 교대로 사용.",
+        "연계는 기본6초 후 감소 시작. 이동 방향과 비슷한 스킬 초반 내장 이동은 이동 속도를 반영하되 스킬 속도가 높으면 이동 거리가 줄어든다. 돌진·순간이동·대형 도약 등 이동 자체가 핵심인 경우는 제외."
+      ],
+      "impact": "스킬별 양 무기 피해·속도를 분리한다. 기본 연계 규칙과 Combo Finisher I/II의 개별6/8초 조건을 덮어쓰지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1022",
+      "category": "패시브·전직",
+      "title": "신규 핵심노드와 질주·방어 비용",
+      "en": "Nightguard / Withering Collapse / Unwavering Stance",
+      "section": "s9",
+      "changes": [
+        "Embrace the Night(임시 영문): 정신력 없음, 기본 최대 Nightguard100에 레벨당10 추가. 피해를 먼저 점유해 남는 피해가 생명력/보호막에 적용되며 점유는5초.",
+        "Withering Collapse: 위축이 카오스 적중 피해 증가에도 기여하지만 지속 피해를 줄 수 없음. Indomitable Will은 최대 보호막 비율 기반 기절/상태 한계치 증가를 같은 비율의 최대 마나로 대체.",
+        "Emergency Aid는 낮은 생명력 반려수가 플레이어 생명력 플라스크 사용. Unwavering Stance는 약한 기절 면역, 질주 중 적중으로 강력 기절35% 축적·질주 보너스 절반으로 개편."
+      ],
+      "impact": "Nightguard를 기존 Darkness·어둠 방어와 동일 내부 ID로 합치지 않는다. 소환수가 소비하는 플라스크와 지속 피해 불가라는 기회비용을 평가한다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s9",
+          "ordinals": [
+            2,
+            3,
+            4,
+            5,
+            18
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "구버전 트리 경계",
+          "text": "개별 Unwavering Stance는 구르기·질주 불가로 표시된다.",
+          "limit": "1.0 좌표·연결·노드 비용을0.5 트리 위에 추정하지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s9",
+              "ordinals": [
+                18
+              ]
+            }
+          ],
+          "sources": [
+            "S811"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1023",
+      "category": "패시브·전직",
+      "title": "플라스크 버프·회복·처치 없는 보스 유지",
+      "en": "Flasks / Wellspring / Deep Gulps",
+      "section": "s9",
+      "changes": [
+        "플라스크 효과 중 조건의 패시브 보너스는 고정 지속시간 조건으로 전환. 마나 회복 속도 소형은 대체로10→25%, 생명력 회복량은 대체로10→20%.",
+        "초당 플라스크 충전은 대체로0.1→0.25. Wellspring은 마나 플라스크 회복40% 증가·그 회복의30%를 생명력에도 적용.",
+        "Deep Gulps는 플라스크 생명력 회복의8%를4초 가호로 부여, 생명력 회복 증가20→30%. Symbol of Defiance는 깃발 설치 시 최대 생명력·마나8% 회복."
+      ],
+      "impact": "가득 차서 플라스크 효과가 끝나는 시점과 새 고정 버프를 구분한다. 일반 무리의 처치 충전과 추가 적 없는 장기 보스의 초당 충전을 따로 본다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s9",
+          "ordinals": [
+            19,
+            20,
+            21,
+            22,
+            38,
+            39,
+            43,
+            49,
+            51,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1024",
+      "category": "스킬",
+      "title": "소환수·반려수·Archon의 분류와 복귀",
+      "en": "Minions / Companions / Archon of Undeath",
+      "section": "s7",
+      "changes": [
+        "반려수 복귀는 별도15초, 반려수가 아닌 소환수는7.5초. 플레이어 Power가 쓰이는 일부 경우의 기본값은5→1.",
+        "Archon of Undeath의25% 피해 증폭과 명령 재사용 회복100% 증가는 언데드 대상. 일시 소환수 최대 수100% 증폭은 유지.",
+        "상시 소환수 젬 퀄리티는 명령 스킬에도 적용. 길들인 Mighty Silverfist·Zekoa·Quadrilla Sergeant는 기본 치명타25→15% 및 추가 치명타 피해 보너스 제거."
+      ],
+      "impact": "인퍼널리스트 지옥사냥개가 반려수에서 빠지는 분류 변경과 함께 보되 모든 소환수를 언데드로 취급하지 않는다. 사망 후 복귀 공백은 보스 유지력의 일부다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            16,
+            21,
+            22
+          ]
+        },
+        {
+          "section": "s10",
+          "ordinals": [
+            11,
+            13
+          ]
+        },
+        {
+          "section": "s14",
+          "ordinals": [
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1025",
+      "category": "스킬",
+      "title": "재앙 운반자·농포의 저장과 반복 폭발",
+      "en": "Plague Bearer / Poison Spores / Toxic Growth",
+      "section": "s10",
+      "changes": [
+        "재앙 운반자는 아직 대상에게 적용 중인 독의 강도에 따라 계속 저장. 예상 독 저장4→6%, 젬4–20 상한197–15257→296–22886.",
+        "재앙 운반자의 피해는 이미 보정된 독을 바탕으로 하므로 피해 보정에 다시 영향받지 않는다. 개별 젬은 기존4%로 남아 있다.",
+        "Poison Spores 재사용0.1→1초, 폭발 배율(젬1–20)38–119→38–110%. Toxic Growth/Domain은 농포 폭발의 독 요구량 레벨 증가 문제를 완화하나 완전히 제거한 것은 아님."
+      ],
+      "impact": "무리에서 채운 저장량과 단독 보스 첫 진입을 구분한다. 농포 수에 무제한 초당 폭발을 곱하지 않는다.",
+      "related_ids": [
+        "GK0042",
+        "GK0047",
+        "GK0063",
+        "GK0843"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            61,
+            76,
+            77
+          ]
+        },
+        {
+          "section": "s11",
+          "ordinals": [
+            119
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "개별 DB와 분리",
+          "text": "개별 재앙 운반자4%·상한197–15257은 번역의 변경 전 값과 일치한다.",
+          "limit": "단순 합산 DPS나 직접 플레이 검증이 아니다. 저장 중인 독의 제거·재부여와 폭발 적중 수는 후속 실험 대상이다.",
+          "clause_refs": [
+            {
+              "section": "s10",
+              "ordinals": [
+                61
+              ]
+            }
+          ],
+          "sources": [
+            "S804"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1026",
+      "category": "스킬",
+      "title": "석궁 이름·단계·조건별 역할 대응",
+      "en": "Galvanic Shards → Shockburst Shards / Shockburst Rounds → Galvanic Rounds",
+      "section": "s10",
+      "changes": [
+        "Galvanic Shards→Shockburst Shards, 젬 단계5→9. 감전 적중에 펄스, 명중 파편 수에 따른 피해·범위 보너스. 자체 감전·전기 처형 축적·연쇄 불가.",
+        "Shockburst Rounds→Galvanic Rounds, 젬 단계11→5. 자체 감전 제한 제거·감전 확률400% 증폭, 번개 광선2회 연쇄. 공격 피해(젬1–20)10–36→30–190%.",
+        "Stormblast Bolts는 단계9→11. 이 세 이름의 순환 개편과 치장 효과 이름 변경을 각각 구분한다."
+      ],
+      "impact": "감전 공급용과 감전 보상용을 기존 이름만으로 바꾸면 순환이 끊긴다. 추가 적 없는 보스에서 감전 지속과 실제 파편 유효 적중 수를 확인한다.",
+      "related_ids": [
+        "GK0163",
+        "GK0175",
+        "GK0179"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s10",
+          "ordinals": [
+            38,
+            67,
+            73
+          ]
+        },
+        {
+          "section": "s17",
+          "ordinals": [
+            3,
+            4
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "개별 페이지는 이전 상태",
+          "text": "개별 세 젬 페이지는 이전 이름·단계·배율을 유지한다. 새 이름만으로 다른 스킬 ID를 만들거나 구값을1.0값으로 표시하지 않는다.",
+          "limit": "Shockburst Shards 병합 관련 버그 수정도 기재되어 있으나 다중 파편=동일 보스 피해배수라는 실측은 아니다.",
+          "clause_refs": [
+            {
+              "section": "s10",
+              "ordinals": [
+                38,
+                67,
+                73
+              ]
+            },
+            {
+              "section": "s18",
+              "ordinals": [
+                2
+              ]
+            }
+          ],
+          "sources": [
+            "S805",
+            "S737",
+            "S806"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1027",
+      "category": "보조 젬",
+      "title": "마나·보호막 비용과 발동 제한",
+      "en": "Derange / Mysticism / Mana Flare / Uhtred",
+      "section": "s11",
+      "changes": [
+        "Derange는 지능 비례 비용·배율을 제거하고 마나 비용100%만큼 보호막 추가 비용·비상태 지속 피해30% 증폭, 집중 유지 지원 가능.",
+        "Mysticism I은 보호막 가득 참 조건에서 주문 피해15% 증폭 및 마나 비용을 보호막 비용으로 전환하는 버프. II는 Mysticism 효과35% 증가.",
+        "Mana Flare는 직접 사용하는 스킬만 지원. Uhtred’s Constellation은 발동 젬 지원 불가·비용 배율100→150%. Olroth’s Conviction은 룬 수호 비용+500으로 변경."
+      ],
+      "impact": "추가 비용과 비용 전환을 구분하고 보호막이 소모되며 가득 참 조건을 잃는 주기를 검증한다. 상시 버프 가동률을100%로 두지 않는다.",
+      "related_ids": [
+        "GK0714",
+        "GK0718",
+        "GK0752",
+        "GK0757"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s11",
+          "ordinals": [
+            49,
+            98,
+            104,
+            105,
+            107,
+            174
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "독립 대조 범위",
+          "text": "Derange 개별 본문은 지능 비례·집중 유지 불가를 유지한다. Mysticism I/II 개별 본문은 새 효과 설명을 확보하지 못했다.",
+          "limit": "패치 번역을 최신 완성 젬 데이터로 바꾸지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s11",
+              "ordinals": [
+                49,
+                104,
+                105
+              ]
+            }
+          ],
+          "sources": [
+            "S808",
+            "S809",
+            "S810"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1028",
+      "category": "보조 젬",
+      "title": "동결 소비·점화 강도·피해 속도",
+      "en": "Frostfire / Ignite / Searing Flame / Swift Affliction",
+      "section": "s11",
+      "changes": [
+        "Frostfire는 소비 가능한 동결을 모두 소비해 점화 피해25% 증폭에 소비 횟수당25% 증폭을 추가한다고 설명한다.",
+        "Ignite I/II/III는 인화성 강도 증폭100/150/200→30/40/50%, 점화 피해 속도20/25/30% 가속. Searing Flame I/II는 적중 감폭과 점화 강도 증폭을 모두 조정.",
+        "Swift Affliction I/II는 기존 효과에 피해형 상태 이상 강도30% 증폭 추가. Withering Touch의 피해25% 감폭 제거."
+      ],
+      "impact": "인화성 축적·점화 강도·점화 피해 속도는 서로 다른 값이다. 고유 적 기본 소비3회를 항상 확보한 점화 배율로 확정하지 않는다.",
+      "related_ids": [
+        "GK0464",
+        "GK0506",
+        "GK0733"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s11",
+          "ordinals": [
+            73,
+            84,
+            85,
+            86,
+            152,
+            153,
+            168,
+            188
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "Frostfire 구문 충돌",
+          "text": "개별 보조는 점화 강도·고유 대상 추가 배율로 서술하고 번역은 소비 횟수 기반 점화 피해로 서술한다.",
+          "limit": "스킬별 소비·지원 제외 조건과 새 젬 문구를 확보한 뒤 최종 계산한다.",
+          "clause_refs": [
+            {
+              "section": "s11",
+              "ordinals": [
+                73
+              ]
+            }
+          ],
+          "sources": [
+            "S807"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1029",
+      "category": "보조 젬",
+      "title": "투사체 충돌·연쇄·위해 요소 재무장",
+      "en": "Phasing / Ricochet / Rearm / Haemocrystals",
+      "section": "s11",
+      "changes": [
+        "Projectile Acceleration I은 투사체 속도40% 증폭→40% 증가. II는 Phasing으로 이름 변경·40% 증가와6m 이내 적 비충돌, 기존 관통 확률 제거.",
+        "Ricochet I/II 지형 추가 연쇄 확률40/50→75/100%, 비용 배율100→120%. Rearm I/II 재무장25/35%·100% 초과 가능, I은 단계3→1.",
+        "Haemocrystals는 출혈 소비 대신 출혈 적 적중 시 결정 생성, Shard 규칙 적용·반경1→1.5m. Spectral Volley는 일반 발사60% 감폭 제거, 영체 투사체 발사20% 증폭→20% 감폭."
+      ],
+      "impact": "비충돌·관통·연쇄·재무장은 다른 기제다. 지형 연쇄 확률을 단독 보스 추가 적중으로 그대로 환산하지 않는다.",
+      "related_ids": [
+        "GK0487",
+        "GK0524",
+        "GK0782",
+        "GK0785",
+        "GK0800"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s11",
+          "ordinals": [
+            77,
+            125,
+            126,
+            138,
+            139,
+            148,
+            149,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1030",
+      "category": "보조 젬",
+      "title": "획득 중단·변환·로그인 삭제를 구분",
+      "en": "Unavailable / Converted / Removed on login",
+      "section": "s2",
+      "changes": [
+        "Poison I–III·Bleed I–IV 등은 획득 중단. Armour Break I–III 기존 젬은 Break Endurance 효과·계열로 이동.",
+        "냉기·화염·번개 관통 기존 젬은 새 Elemental Penetration으로 변환. Catharsis와 Volatility는 기존 보유분도 로그인 시 삭제한다고 명시.",
+        "Excise는 신규 추가 목록(s2)과 획득 불가(s11)에 동시에 등장한다. 문서 내부 충돌로 보류한다. 이름이 비슷한 다른 젬으로 임의 정정하지 않는다."
+      ],
+      "impact": "신규 리그 획득 계획과 기존 캐릭터의 변환·보존 여부를 따로 본다. 획득 중단을 모든 레거시 삭제로 해석하지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s2",
+          "ordinals": [
+            163
+          ]
+        },
+        {
+          "section": "s11",
+          "ordinals": [
+            7,
+            15,
+            32,
+            33,
+            63,
+            67,
+            96,
+            118,
+            182
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1031",
+      "category": "아이템",
+      "title": "신성한 오브·레거시 적용 범위",
+      "en": "Divine Orb / Existing versions / The Polar Eye",
+      "section": "s12",
+      "changes": [
+        "The Polar Eye: 정신력100→60은 신성한 오브로 기존품 수치 갱신 가능하나 늑대 무리 스킬 등 나머지 변경은 기존품에 적용되지 않는다고 명시.",
+        "Gloomform의 회피·보호막100–150% 증가는 기존품에도 적용. Birth of Fury·Blood Price·Corona of the Red Sun 등의 개편은 기존품 미적용 문장이 따로 있다.",
+        "Headhunter 힘·민첩20–40→10–20, Nightscale 치명타 확률30–50→30–40. 신성한 오브로 오히려 낮아질 수 있다. Quatl’s Molt의 카오스 저항17–31→17–31은 같은 범위로 적혀 상향으로 세지 않는다."
+      ],
+      "impact": "수치 재굴림과 새 속성·부여 스킬 획득은 다른 작업이다. 문서가 말하지 않은 기존품 적용을 보장하지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s12",
+          "ordinals": [
+            2,
+            3,
+            5,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            22,
+            27,
+            30,
+            35,
+            38,
+            39,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1032",
+      "category": "아이템",
+      "title": "고유 장비의 새 부여 스킬과 조건",
+      "en": "Gloomform / Idle Hands / Biting Gale / Valour",
+      "section": "s12",
+      "changes": [
+        "Gloomform은 질주 중 회피 두 배·구르기마다1생명력 Shade 생성, 적 적중으로 파괴되거나 질주 중 피격 시 폭발하는 Shadow Illusion을 부여.",
+        "The Wasted Hours는 Full Mana 공격 속도25%→스킬 속도12%, 첫 활성 무기 세트의 주문을 쓰는 Puppet 스킬 Idle Hands 부여. 직접 사용 가능한 피해 주문 중 비집중·비버프·쿨다운 없음 조건.",
+        "Kingsguard→Biting Gale: 인내 충전 보유 중 모든 적중 빗겨냄, 방지 피해량10% 감소·빗겨낸 적중에서 피해를 받으면 충전1소모. Knight-errant는 Iron Reflexes 제거·이동1m당 기백1, 최대40기백으로 방어도/회피 각각 최대40% 증폭."
+      ],
+      "impact": "아이템과 동명 부여 스킬의 종류를 구분한다. Shade 폭발·Puppet 무기 세트의 스냅샷 여부·유효 적중 빈도는 미확인이다.",
+      "related_ids": [
+        "U105",
+        "U128",
+        "U163",
+        "U185",
+        "CV03"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s12",
+          "ordinals": [
+            16,
+            19,
+            23,
+            24
+          ]
+        }
+      ],
+      "details": [
+        {
+          "label": "부여 스킬 본문 한계",
+          "text": "연결된 개별 고유 페이지에는 제작·타락·재배 표가 섞여 있고 새 핵심 효과를 독립 대조하지 못했다. 특히 Idle Hands URL은 고유 장갑 페이지다.",
+          "limit": "이름만으로 신규 스킬 ID·이미지·최종 젬 수치를 생성하지 않는다.",
+          "clause_refs": [
+            {
+              "section": "s12",
+              "ordinals": [
+                16,
+                19,
+                23,
+                24
+              ]
+            }
+          ],
+          "sources": [
+            "S285",
+            "S222",
+            "S308",
+            "S247"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1033",
+      "category": "아이템",
+      "title": "분열·정수·합금과 제작 제한",
+      "en": "Fracturing Orb / Flux / Aldur’s Legacies",
+      "section": "s13",
+      "changes": [
+        "분열의 오브는 분할 가능한 속성이4개 이상인 희귀 아이템에만 사용. 훼손 속성은 분할 불가임을 설명에 명시.",
+        "Chilling/Blazing/Crackling/Void Flux는 무작위 속성1개를 해당 종류로 전환하며 같은 종류 여러 속성을 만들 수 없음.",
+        "Aldur’s Legacies로 만든 룬은 원천인 동명 고유에 장착 불가·새 룬7개 추가. Sinistral/Dextral Crystallisation 징조의 합금 적용 문구는 설명만 정정."
+      ],
+      "impact": "기존 아이템 가격·재료 가치를 예측할 때 실제 제작 가능 조건을 먼저 확인한다. 설명 정정은 새 기능 추가로 세지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s13",
+          "ordinals": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1034",
+      "category": "아이템",
+      "title": "무기 기반·재장전·방패 분류",
+      "en": "Crossbow bases / Martial Weapons / Shields",
+      "section": "s13",
+      "changes": [
+        "양손 무예 무기 피해는 한손 대비 대략1.4→1.3배로 조정, 양손 무기의 추가 물리/원소 명시 속성 값도 대략9% 감소. 공격 속도 조정 무기의 기반 피해도 함께 조정되어 속도만으로 DPS를 비교할 수 없음.",
+        "Dyad/Gemini 석궁 재장전1.1→0.8초, Expert Dyad는0.75→0.5초·기본 치명타7→10%. Engraved/Painted/Varnished는0.8→0.6초. Twin Spirit은0.8→1.1초.",
+        "방패는 Tower/Crest/Round 세 분류와 Buckler로 나뉘나 모두 방패로 취급. Round Shields 부여 스킬은 Raise Shield→Parry. Tense 석궁 요구 레벨4→5."
+      ],
+      "impact": "기반의 재장전 시간과 탄약 재장전 보정·발사 속도를 분리한다. 패치가 생략한 전체 기반 피해표를0.5 수치로 채우지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s13",
+          "ordinals": [
+            32,
+            33,
+            34,
+            35,
+            42,
+            43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1035",
+      "category": "아이템",
+      "title": "주얼 반경·룬·참 슬롯",
+      "en": "Jewels / Runes / Charm Slots",
+      "section": "s7",
+      "changes": [
+        "최대 참 슬롯3→6이지만 허리띠 고정 속성은1–3→1–2. Liberation Rune(구 Acrobatics Rune)을 무기에 장착하면 참 슬롯+1.",
+        "모든 반경 주얼은 반경30% 감소, 고유·기존품 포함. Ancient Potent Liquid Sorrow는 큰 반경으로 만들면서 범위 내 소형 패시브 효과25% 감소.",
+        "참조 룬의 지팡이/마법봉 추가 화염·냉기·번개는6/8/10/12→12/14/16/18%. Potent Liquid Contempt 등의 주얼 접두/접미 허용+1은 분열 속성으로 간주."
+      ],
+      "impact": "슬롯 상한6이 곧 기본6슬롯은 아니다. 주얼의 반경 감소는 면적30% 감소와 다르며 실제 노드 포함 여부는1.0 좌표가 필요하다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s7",
+          "ordinals": [
+            4
+          ]
+        },
+        {
+          "section": "s13",
+          "ordinals": [
+            19,
+            22,
+            23,
+            28,
+            58,
+            59,
+            66,
+            67,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1036",
+      "category": "캠페인·시스템",
+      "title": "아틀라스 조각 드롭·실패 지도·영혼",
+      "en": "Atlas / Fragments / Failed Maps",
+      "section": "s4",
+      "changes": [
+        "보스 조각5종은 서판의 경로석 개수 증가 효과를 더는 받지 않지만 경로석 자체의 경로석 드롭 확률 보정은 여전히 적용 가능.",
+        "Jade Isles·Sacred Reservoir·Derelict Mansion·Sealed Vault·Patriarch Halls·Matriarch Halls는 사망 시 실패·재시도 불가.",
+        "Damming the River는 영혼 영향 몬스터 아이템 희귀도15% 증가 추가. Aged Corruption은 정수 추가 타락13% 추가. Head of the Serpent는 보스 부활이 아니라 플레이어 부활 불가로 설명만 정정."
+      ],
+      "impact": "서판과 경로석의 같은 이름 보정도 공급원별 적용을 구분한다. 사망 실패 지도에서 첫 진입 성공률은 처치 속도와 별도 가치다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s4",
+          "ordinals": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1037",
+      "category": "캠페인·시스템",
+      "title": "기존 리그 보상·자급 드롭 변화",
+      "en": "Runes / Delirium / Amanamu",
+      "section": "s5",
+      "changes": [
+        "룬 속성이 일반 몬스터에 주는 아이템 희귀도 증가는 종전의1/3, 마법 몬스터는1/2. 희귀 몬스터 전체 드롭률을 같은 비율로 줄였다는 문장은 아님.",
+        "Grand Mirror와 영구 환영 지도는 환영 서판 드롭 감소. 서판 없이 해당 지역에서 자급하기 쉬웠던 점을 조정.",
+        "Amanamu’s Void 징조 드롭은100% 보장에서 확률로 변경. 새 확률 값은 기재되지 않음."
+      ],
+      "impact": "확정 수급이 필요한 스타터 재료 계획을 새 리그 보장 보상으로 혼동하지 않는다. 미기재 확률을 임의 추정하지 않는다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s5",
+          "ordinals": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1038",
+      "category": "스킬",
+      "title": "비용·판정 버그 수정과 성능 재검수",
+      "en": "Bug Fixes / Channelling / Skill Speed",
+      "section": "s18",
+      "changes": [
+        "Gathering Storm·Perfect Strike·Shield Charge·Oil Barrage의 집중 유지 비용에 공격 속도가 적용되지 않던 문제, 집중 유지 초당 마나 비용에 기반 공격 속도가 잘못 적용되던 문제 수정.",
+        "공격도 주문도 아닌 일부 스킬의 스킬 속도 적용, Void Illusion의 범위 피해 적용, Magma Barrier·Fortifying Cry의 방패 스킬 분류 수정.",
+        "Shockburst Shards 파편 병합 미작동과 Sorcery Ward 최대 수용량 갱신 실패 수정. Voltaic Barrier 적중 회피 불가 문제도 수정."
+      ],
+      "impact": "버그 수정은 이전 영상·PoB와의 차이를 만들 수 있다. 여러 수정 전후를 같은 장비 조건으로 재검수하고 병합 버그 수정만으로 보스 샷건 배수를 확정하지 않는다.",
+      "related_ids": [
+        "GK0071",
+        "GK0074",
+        "GK0078",
+        "GK0087",
+        "GK0206",
+        "GK0227"
+      ],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s18",
+          "ordinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1039",
+      "category": "캠페인·시스템",
+      "title": "정복자 진행·리그 보상·캐릭터 이동",
+      "en": "Conquerors / Challenges / Early Access realm",
+      "section": "s2",
+      "changes": [
+        "캠페인 보급·병력 모집 뒤 엔드게임 진영3개 중 선택. 지휘관에게 병력·경로석을 배정해 보상을 가져오는 실시간 아틀라스 진행.",
+        "엔드게임 스토리 완료 후 서버 진영 성채 경쟁 참여. 도전과제2/4/6/8개에 방어구 세트 각 부위, 도전과제마다 은신처 토템 장식 진척.",
+        "정복자 Standard/Hardcore/SSF와 기반 비공개 리그 지원. 정복자 HC 사망 캐릭터는 대응 정복자 Standard로 이동 가능. 얼리 액세스 영역은 새 캐릭터 생성 중단, 기존 캐릭터·아이템 접근은 유지."
+      ],
+      "impact": "서버 성채 경쟁을 직접 캐릭터 PvP로 확정하지 않는다. 얼리 액세스 캐릭터 보존과 새 리그 경제 진입은 별개다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s2",
+          "ordinals": [
+            208
+          ]
+        },
+        {
+          "section": "s3",
+          "ordinals": [
+            6,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1040",
+      "category": "캠페인·시스템",
+      "title": "신규 목록의 분모·중복·미확인 이름",
+      "en": "New Content / Duplicate entries / Provisional names",
+      "section": "s2",
+      "changes": [
+        "신규 고유 추가 문장은67개지만 Fidelio가 중복되어 이름 기준66개. 신규 스킬51개·계보 보조12개·일반 보조68개는 추가 목록의 문장 수이지 드롭 젬 수가 아님.",
+        "신규 검 기반40종 초과·단검20종 초과·덫20종 초과·기타 기반120종 초과. 목록의 획득 방식·스킬 단계·전체 효과는 이 추가 목록만으로 확정할 수 없음.",
+        "전직 이름은 이번 재확인에서 Master-at-Arms·Infiltrator로 정정됨. 다른 신규 이름은 여전히 임시 영어 번역 안내가 있으므로 Worldsplitter 등을 기존 항목과 자동 병합하지 않음."
+      ],
+      "impact": "중복 문장과 신규 획득 가능 엔티티 수를 구분한다. Excise의 신규 추가/획득 중단 모순과 Quatl’s Molt의 동일 구·신값도 검수 기록에 남긴다.",
+      "related_ids": [],
+      "official_checks": [],
+      "evidence_kind": "translation",
+      "clause_refs": [
+        {
+          "section": "s2",
+          "ordinals": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165,
+            166,
+            167,
+            168,
+            169,
+            170,
+            171,
+            172,
+            173,
+            174,
+            175,
+            176,
+            177,
+            178,
+            179,
+            180,
+            181,
+            182,
+            183,
+            184,
+            185,
+            186,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207
+          ]
+        },
+        {
+          "section": "s11",
+          "ordinals": [
+            63
+          ]
+        },
+        {
+          "section": "s12",
+          "ordinals": [
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1004",
+      "clause_refs": [
+        {
+          "section": "s11",
+          "ordinals": [
+            1,
+            2,
+            15,
+            26,
+            27,
+            40,
+            118
+          ]
+        }
+      ]
+    }
+  ],
+  "claim_updates": [
+    {
+      "id": "C22",
+      "category": "출시",
+      "status": "1.0 공식 기준 · 사용자 지정 자료",
+      "title": "전체 1.0 패치 문서 · 텐센트 번역 확보",
+      "detail": "사용자가 지정한 PoE2DB 텐센트 패치 번역을 프로젝트1.0 기준 문서로 채택하고 명시된 기존 항목 효과를 갱신했다. 원출처와 국제판 직접 검수 범위는 별도로 표시한다.",
+      "sources": [
+        "S787",
+        "S780",
+        "S10",
+        "S792",
+        "S793",
+        "S794"
+      ],
+      "check": "GGG·카카오 공식 공지와 공식 소개 콘텐츠를 직접 대조했다. 전체 국제판·중국어 패치 원문은 여전히 미확보이며 세부 밸런스 수치를 공식 확정으로 승격하지 않았다.",
+      "impact": "패치·공개 정보 탭 상단의 1.0 패치 핵심 변경과 액트 계획의 패치 영향을 함께 확인. 신규 영문명 자동 치환·0.5 데이터 덮어쓰기 금지.",
+      "timestamp": "",
+      "information_date": "2026-12-07",
+      "date_basis": "PoE2DB 최신 번역 전문 열람 스냅샷 · 원문 게시/수정일 미확인",
+      "checked_at": "2026-12-07 KST",
+      "creators": []
+    }
+  ]
+}

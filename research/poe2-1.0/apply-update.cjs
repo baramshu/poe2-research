@@ -8,6 +8,11 @@ const archive=path.join(root,'snapshots','data-'+oldDate.slice(0,10)+'.json');
 if(oldDate!==u.date&&!fs.existsSync(archive)){fs.mkdirSync(path.dirname(archive),{recursive:true});fs.copyFileSync(path.join(root,'data.json'),archive);}
 function upsert(key,rows){d[key]??=[];for(const row of rows||[]){const i=d[key].findIndex(x=>x.id===row.id);if(i<0)d[key].push(row);else d[key][i]={...d[key][i],...row};}}
 upsert('sources',u.sources);upsert('sources',u.source_updates);upsert('claims',u.claims);upsert('claims',u.claim_updates);upsert('glossary',u.glossary);upsert('glossary',u.glossary_updates);upsert('catalog',u.catalog);
+if(u.patch_review_update)d.patch_review={...d.patch_review,...u.patch_review_update};
+for(const row of u.patch_topic_updates||[]){
+ const i=d.patch_review.topics.findIndex(x=>x.id===row.id);
+ if(i<0)d.patch_review.topics.push(row);else d.patch_review.topics[i]={...d.patch_review.topics[i],...row};
+}
 for(const audit of u.audits||[]){const i=d.audits.findIndex(a=>a.topic===audit.topic);if(i<0)d.audits.push(audit);else d.audits[i]=audit;}
 d.created_at??='2026-12-02 KST';d.checked_at=u.date;if(u.scope)d.scope=u.scope;if(u.combos)d.combos=u.combos;
 if(u.collection_review)d.collection_review=u.collection_review;
