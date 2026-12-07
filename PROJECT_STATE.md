@@ -2,6 +2,8 @@
 
 기준: 2026-12-07 KST. 세션별 결과는 `WORKSTATE.md`, 작업 순서는 `ROADMAP.md`.
 
+국내 제작자: 기존13명+0.5 계열7명, 출처 S812–818. 재현·검수 범위는 [KOREAN_CREATORS.md](docs/KOREAN_CREATORS.md). 16종 검사.
+
 ## 구조와 실행
 
 Node.js 24 권장(22 이상), Git. 외부 패키지 의존성이나 설치 단계는 없다. 저장소 루트에서 `node scripts/run.cjs check` → `node scripts/run.cjs preview`로 재개한다. npm이 있으면 `npm run check`, `npm run preview`도 동일하다. Codex 내장 환경에는 Node만 있고 npm이 PATH에 없을 수 있다.
