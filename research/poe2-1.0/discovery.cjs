@@ -1,5 +1,6 @@
 const fs=require('fs'),path=require('path'),imageState=require('./image-state.cjs');
 function buildIndex(d){
+ if(!d._effect_projected)d=require('./effect-view.cjs').project(d);
  const sourceMap=new Map(d.sources.map(s=>[s.id,s]));
  const index=[];
  const add=(x,type,title,en,body,summary,status,extra='')=>index.push({id:x.id,type,title,en:en||'',summary:String(summary||body||'').slice(0,170),status:status||x.status||'확인 범위 참조',checked:x.checked_at||'',text:[title,en,body,extra].flat(Infinity).join(' ').toLocaleLowerCase(),image:d.media?.[x.id]?.url||'',sources:(x.sources||[]).map(id=>{const s=sourceMap.get(id);return {id,url:s.url,label:/poe2db/.test(s.url)?'poe2db':/youtube/.test(s.url)?'YouTube':/reddit/.test(s.url)?'reddit':/pathofexile|kakaogames/.test(s.url)?'공식':/mobalytics/.test(s.url)?'Mobalytics':new URL(s.url).hostname.replace(/^www\./,'')}})});

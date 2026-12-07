@@ -13,7 +13,7 @@ node scripts/run.cjs check
 node scripts/run.cjs preview
 ```
 
-`check`는 렌더 → 출처 범위/검색/태그/트리/전직/구조/이미지/동일 효과 병합/속성 검색/액트 분석 16개 검사 → 공개 패키징이다. 실패 시 파일명과 오류만 출력한다. 전체 결과 JSON은 연구 폴더의 무시된 생성물로 남는다. 외부 서비스·로컬 PoB 없이 실행되어야 한다. 이미지 재조사는 `IMAGE_AUDIT.md`, 버전별 속성 수집은 `MOD_SEARCH.md`의 절차를 확인한다.
+`check`는 렌더 → 출처 범위/검색/태그/트리/전직/구조/이미지/동일 효과 병합/속성 검색/액트 분석/현재 효과 등 17개 검사 → 공개 패키징이다. 실패 시 파일명과 오류만 출력한다. 전체 결과 JSON은 연구 폴더의 무시된 생성물로 남는다. 외부 서비스·로컬 PoB 없이 실행되어야 한다. 이미지 재조사는 `IMAGE_AUDIT.md`, 버전별 속성 수집은 `MOD_SEARCH.md`의 절차를 확인한다.
 
 실제 브라우저에서 `http://127.0.0.1:4173`을 연다. 기본 탐색, 한영 검색·태그 AND/OR·초기화·빈 결과·페이지 이동, 클래스 선택·공식/프리뷰 노드 클릭·확대·드래그·키보드, 출처 앵커와 두 독립 HTML을 확인한다. 데스크톱과 좁은 화면을 각각 기록한다. 자동 DOM 검사를 화면 검수로 적지 않는다.
 
@@ -36,3 +36,7 @@ node scripts/run.cjs preview
 ## 1.0 기준 이관 재적용
 
 일반 check 전에 원장을 수동 초기화할 필요가 없다. 새 체크아웃에서 연구 패치를 재현할 때는 `node research/poe2-1.0/apply-update.cjs updates/2026-12-07-patch-details.json` → `node research/poe2-1.0/apply-entity-migration.cjs updates/2026-12-07-entity-migration.json` 순서다. 별도 `updates/2026-12-07-mod-patch-values.json`은1.0 부분 속성 데이터의 영수증이며 현재 원장에 등록되어 있다. 이관 이후 항목을 수정했다면 before/after 검증 실패를 무시하거나 전체 기준을 다시 만들지 말고 새 승인 패치를 작성한다. 새 버전 JSON 추가 후 preview 서버를 다시 시작해야 자산 허용 목록이 갱신된다.
+
+## 현재 효과와 패치 이력
+
+공식 기준 지정은 철회되었다. [CURRENT_EFFECTS.md](CURRENT_EFFECTS.md)의 메타데이터 정정→효과 구성→일반 검사 절차를 사용한다. 과거 이관 영수증을 수정하거나 과거 공식 라벨을 현재 화면에 복구하지 않는다.

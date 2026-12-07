@@ -4,6 +4,7 @@
  const treeCatalogues=new WeakMap();
  function treeEffectKey(item){
   if(item.type!=='트리 패시브'||item.stage!=='tree'||!item.treeNode||item.treeNode.ascendancy)return '';
+  if(item.currentEffect&&item.currentEffect.coverage!=='reconstructed')return '';
   const stats=(item.treeNode.stats||[]).map(s=>String(s).normalize('NFKC').replace(/\s+/g,' ').trim()).filter(Boolean).sort();
   return stats.length?JSON.stringify([item.status||'',item.treeNode.kind||'',(item.sources||[]).map(s=>s.id).sort(),stats]):'';
  }
