@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:27:07Z",
-  "scope": "Complete ascendancy panels: retain0.5 nodes, apply explicit1.0 edits, click keyword definitions and granted skills; PoE2DB diagrams",
+  "updated_at": "2026-12-08T09:05:51.413Z",
+  "scope": "Touch scrolling isolated from bounded map panning; official central layouts for Assassin, Infiltrator and Knight share the clickable tree viewer",
   "superdesign_draft": "bc3245fa-18e6-4e0d-b457-6b0efc8b4c67",
-  "version": 11
+  "version": 12
 }

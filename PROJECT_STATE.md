@@ -8,6 +8,8 @@
 
 전직 전체 노드·클릭 정보창·키워드 설명: [ASCENDANCIES_1_0.md](docs/ASCENDANCIES_1_0.md).
 
+모바일 트리 기본 터치는 페이지 스크롤, 확대 후 명시적 이동 모드만 드래그 허용. 신규3전직 공식 중앙 배치도 공통 SVG 선택·확대·이동으로 표시하며 public_diagrams의 화면 좌표와 게임 트리 좌표를 구분한다.
+
 ## 구조와 실행
 
 현재 효과·패치 이력: [CURRENT_EFFECTS.md](docs/CURRENT_EFFECTS.md). 공식 post/683 항목별 대조 및 비공식 한국어 전문. 원장 effect_review와 표시 변환 분리. 검사22종. 전문 수집·번역·등록은 [OFFICIAL_PATCH_NOTES.md](docs/OFFICIAL_PATCH_NOTES.md).
