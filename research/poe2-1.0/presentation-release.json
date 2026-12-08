@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:02:36.549Z",
-  "scope": "Related build and guide resource cards with thumbnails, explicit entity relevance and version context",
+  "updated_at": "2026-12-08T03:14:15.381Z",
+  "scope": "Removed external site search controls from related resources",
   "superdesign_draft": "bc3245fa-18e6-4e0d-b457-6b0efc8b4c67",
-  "version": 7
+  "version": 8
 }
