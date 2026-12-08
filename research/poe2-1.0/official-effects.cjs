@@ -5,6 +5,7 @@ function apply(result,d,m,{clean,otherTier}){
  for(const e of m.entries){const r=result.entries[e.id],p=e.after.patch_1_0,b=e.before;let all=true,global=false;const ids=[];
   const base=p.clauses.filter(c=>!(c.section==='s10'&&c.ordinal===81));
   for(const c of base){const hit=map.get(c.section+':'+c.ordinal);if(!hit?.block_ids.length){all=false;continue;}global||=hit.scope.startsWith('일반');ids.push(...hit.block_ids);}
+  if(e.collection==='ascendancies')ids.push(...note.blocks.filter(x=>x.kind==='paragraph'&&x.section==='Ascendancy Changes'&&require('./ascendancy-release.cjs').key(x.subsection)===require('./ascendancy-release.cjs').key(e.after.en)&&x.en.trim()).map(x=>x.id));
   const quality=note.blocks.filter(x=>x.subsection==='Gemling Legionnaire'&&x.depth===2&&[b.en,e.after.en].some(name=>x.en?.toLowerCase().startsWith(name.toLowerCase()+':')));
   const unique=[...new Set(ids)],official=unique.map(id=>blocks.get(id)).filter(Boolean),own=official.filter(x=>!otherTier(x.en,b.en));
   if(!base.length){all=quality.length>0;r.quality=quality.length?quality.map(x=>x.ko):r.quality;}
@@ -17,6 +18,7 @@ function apply(result,d,m,{clean,otherTier}){
    // Explicitly retained old stats remain separate from unverified complete stat tables.
    if(!require('./effect-rules.cjs')[e.after.en]&&!require('./effect-rules.cjs')[b.en]&&r.coverage!=='removed')r.effects=own.map(x=>clean(x.en.replace(/\s*\(previously[^)]*\)/gi,'').replace(/\s*\(unchanged\)/gi,''))).filter(Boolean);
    if(!r.effects.length)r.effects=['해당 등급의 기본 효과는 공식 패치에 미기재'];
+   if(e.collection==='ascendancies')r.effects=own.map(x=>x.ko.replace(/\((?:기존|이전)[^)]*\)/g,'').trim());
    r.coverage_label=r.coverage==='reconstructed'?'기존 효과 + 공식 변경 · 전체 표 미확인':r.coverage==='removed'?'공식 패치: 제거 상태':'공식 패치에 명시된 효과 범위';
    r.note='공식 영문 패치의 변경 조항을 적용했습니다. 미기재 전체 효과표·단계별 값·실제 게임 재현은 별도입니다.';
   }else if(r.authority==='partial'){r.coverage_label='공식 일부 대조 · 미확인 범위 있음';r.note='공식에서 확인한 조항과 기존 번역에만 남은 조항을 구분합니다. 개별 노드 수치가 없는 공통 규칙을 해당 노드의 확정 값으로 승격하지 않습니다.';}

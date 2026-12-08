@@ -20,6 +20,7 @@ function project(input){
   else if(collection==='ascendancies')x.summary=r.effects.join('\n');
   else {x.description=r.effects.join('\n');if(x.fields)x.fields=r.effects;}
  }
+ if(d.ascendancy_release)for(const r of require('./ascendancy-release.cjs').build(d)){const a=d.ascendancies.find(a=>a.id===r.id);if(r.changes.length){a.status=`공식 1.0 변경 ${r.changes.length}항목 확인 · 전체 효과표 별도`;a.sources=[...new Set([...a.sources,d.ascendancy_release.source])];a.checked_at=d.ascendancy_release.checked_at;}}
  Object.defineProperty(d,'_effect_projected',{value:true});return d;
 }
 function history(r,{esc}){

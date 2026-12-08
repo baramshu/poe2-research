@@ -1,0 +1,917 @@
+{
+  "checked_at": "2026-12-08 KST",
+  "source": "S819",
+  "entries": [
+    {
+      "id": "ASC01",
+      "before": {
+        "id": "ASC01",
+        "class_en": "Shadow",
+        "class_ko": "쉐도우",
+        "en": "Assassin",
+        "ko": "어쌔신",
+        "translation": "공식",
+        "status": "발표 확인 · 수치 보류",
+        "summary": "쉐도우의 신규 전직으로 발표됐다. DB의 미사용 노드·외형 상품 데이터와 섞여 있어 최종 전직 효과는 확정하지 않았다.",
+        "limits": "PoE1 어쌔신의 효과를 PoE2에 복사하지 않는다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+        "information_date": "2026-12-03",
+        "checked_at": "2026-12-07 KST",
+        "sources": [
+          "S04",
+          "S691",
+          "S791"
+        ],
+        "class_url": "https://poe2db.tw/us/Shadow",
+        "poe2db_url": "https://poe2db.tw/us/Assassin",
+        "preview_note": "미확인 유출: PoE2DB는 가짜일 수 있다고 경고하며 vaal.tools도 공식 근거 없음을 명시. 효과·수치는 수록 보류.",
+        "preview_sources": [
+          "S721",
+          "S723"
+        ],
+        "preview_checked_at": "2026-12-04 KST"
+      },
+      "after_sha256": "4044dd2ed8992c5d470729b83423650e02ae49ce916100c0b5bc67a4adf60fcf"
+    },
+    {
+      "id": "ASC02",
+      "before": {
+        "id": "ASC02",
+        "class_en": "Shadow",
+        "class_ko": "쉐도우",
+        "en": "Infiltrator",
+        "ko": "인필트레이터",
+        "translation": "공식",
+        "status": "공식 소개 확인",
+        "summary": "훔친 유물·기계 장치를 활용하는 쉐도우 전직. 독·카오스, 다트 덫과 음영을 활용하는 방향의 공식 소개를 확보했다.",
+        "limits": "공식 한국어명은 인필트레이터. DB의 Longliner·Phantom 미사용 노드는 별도로 취급한다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+        "information_date": "2026-12-03",
+        "checked_at": "2026-12-07 KST",
+        "sources": [
+          "S35",
+          "S41",
+          "S692",
+          "S791"
+        ],
+        "class_url": "https://poe2db.tw/us/Shadow",
+        "poe2db_url": "https://poe2db.tw/us/Infiltrator",
+        "passives": [
+          {
+            "id": "ASC02-N01",
+            "en": "Expert Planning",
+            "ko": "치밀한 계획",
+            "kind": "주요",
+            "effect": "재사용 대기시간 회복 속도 30% 증가. 즉시 시전이 아닌 스킬의 재사용 횟수 +1.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "30% increased Cooldown Recovery Rate. Non-Instant Skills have +1 Cooldown Use.",
+            "effect_en_kind": "English summary",
+            "preview_position": null
+          },
+          {
+            "id": "ASC02-N02",
+            "en": "Stolen Sight",
+            "ko": "훔친 시야",
+            "kind": "주요",
+            "effect": "내가 실명시킨 적의 치명타 확률 30% 감소. 실명한 적이 접근 범위에 있으면 정확도·회피 20% 증폭, 치명타 확률 30% 증가 버프. 실명 강도 보정이 버프에도 적용.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Enemies Blinded by you have 30% reduced Critical Hit Chance. A Blinded enemy in your Presence grants 20% more Accuracy and Evasion, and 30% increased Critical Hit Chance. Blind Magnitude modifiers also affect this buff.",
+            "effect_en_kind": "English summary",
+            "preview_position": null
+          },
+          {
+            "id": "ASC02-N03",
+            "en": "Perfect Crime",
+            "ko": "완전범죄",
+            "kind": "주요",
+            "effect": "희생양(Scapegoat) 부여. 피격 시 음영(Shade)을 생성하는 방향. 피해 분담 정확한 수치·상시 유지 여부는 보류.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Grants Scapegoat, which creates a Shade when you are Hit. Exact damage sharing and uptime remain unverified in this record.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              23.333,
+              12.833,
+              5.5
+            ]
+          },
+          {
+            "id": "ASC02-N04",
+            "en": "Target: Maligaro's Workshop",
+            "ko": "목표: 말리가로의 작업장",
+            "kind": "강탈",
+            "effect": "검은 맹독(Black Venom): 꿰뚫기를 영체화하고 회수 시 카오스 폭발·신경독(Neurotoxin)을 활용.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Black Venom makes Impales Spectral. Extracting them uses Chaos area damage and Neurotoxin.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              58.5,
+              71.917,
+              5.5
+            ]
+          },
+          {
+            "id": "ASC02-N05",
+            "en": "Target: The Lord's Labyrinth",
+            "ko": "목표: 군주의 미궁",
+            "kind": "강탈",
+            "effect": "다트 덫(Dart Traps) 부여. 위해 요소(Hazard) 발동 시 독성 다트 방출.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Grants Dart Traps, releasing poisonous darts when your Hazards detonate.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              65.167,
+              76,
+              5.5
+            ]
+          },
+          {
+            "id": "ASC02-N06",
+            "en": "Target: Cadigan's Forge",
+            "ko": "목표: 캐디건의 대장간",
+            "kind": "강탈",
+            "effect": "룬 수호(Runic Ward) 및 칼구르 룬 주조·스킬 선택. 방어구 연동.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Runic Ward and a choice of Kalguuran runeforged skills; linked to Body Armour.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              72.25,
+              80.083,
+              5.5
+            ]
+          },
+          {
+            "id": "ASC02-N07",
+            "en": "The Grand Heist",
+            "ko": "대강탈",
+            "kind": "대강탈",
+            "effect": "말리가로의 완벽·이자로의 시제품·캐디건의 걸작 중 선택. 시연된 이자로 토템은 주변 위해 요소를 반복 발동. 다른 두 보상의 상세 효과는 보류.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S718",
+              "S719",
+              "S716",
+              "S41"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Choose Maligaro’s Perfection, Izaro’s Prototype or Cadigan’s Masterwork. The demonstrated Izaro totem repeatedly triggers nearby Hazards; the other rewards remain unverified here.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              14.333,
+              63.583,
+              5.5
+            ]
+          }
+        ],
+        "preview_note": "효과별 카드 지도이며 실제 트리 좌표·선행 조건·포인트 비용을 재현하지 않음. 출시 전 수치.",
+        "preview_sources": [
+          "S718",
+          "S719",
+          "S716",
+          "S41"
+        ],
+        "preview_checked_at": "2026-12-04 KST",
+        "preview_layout": {
+          "image": "https://vaal.tools/images/release-1-0/infiltrator/tree.webp",
+          "source": "S716",
+          "positions": {
+            "N03": [
+              23.333,
+              12.833,
+              5.5
+            ],
+            "N04": [
+              58.5,
+              71.917,
+              5.5
+            ],
+            "N05": [
+              65.167,
+              76,
+              5.5
+            ],
+            "N06": [
+              72.25,
+              80.083,
+              5.5
+            ],
+            "N07": [
+              14.333,
+              63.583,
+              5.5
+            ]
+          },
+          "checked_at": "2026-12-06T17:59:57.547Z",
+          "basis": "vaal.tools 공개 이미지와 DOM 버튼의 백분율 위치 대조. 연결·포인트 비용 검증 아님."
+        }
+      },
+      "after_sha256": "8dd4f9c863aec627a0726b313149b351d6b5b5b6137514e8b7db7a89648d66fd"
+    },
+    {
+      "id": "ASC04",
+      "before": {
+        "id": "ASC04",
+        "class_en": "Duelist",
+        "class_ko": "듀얼리스트",
+        "en": "Knight",
+        "ko": "나이트",
+        "translation": "공식",
+        "status": "공개 전사 · 잠정",
+        "summary": "깃발·종자·전차로 아군을 지원하는 듀얼리스트 전직. 군기 선택과 Summon Squire, Liberator’s Chariot가 관련 자료에 표시된다.",
+        "limits": "Glory와 Valour를 동의어로 쓰지 않는다. DB 상단의 Giller 미사용 노드와 본문 전사를 구분한다. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+        "information_date": "2026-12-03",
+        "checked_at": "2026-12-07 KST",
+        "sources": [
+          "S04",
+          "S693",
+          "S791"
+        ],
+        "class_url": "https://poe2db.tw/us/Duelist",
+        "poe2db_url": "https://poe2db.tw/us/Knight",
+        "passives": [
+          {
+            "id": "ASC04-N01",
+            "en": "Banner Duration",
+            "ko": "깃발 지속시간",
+            "kind": "소형",
+            "effect": "깃발 스킬 지속시간 25% 증가.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Banner Skills have 25% increased Duration.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              22.131,
+              66.885,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N02",
+            "en": "Bannerlord",
+            "ko": "군기 지휘관",
+            "kind": "주요",
+            "effect": "마라케스·카루이·바알·에조미어·칼구르 군기 중 하나를 선택해 부여.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Choose a Maraketh, Karui, Vaal, Ezomyte or Kalguuran Standard skill.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              21.148,
+              49.18,
+              5.41
+            ]
+          },
+          {
+            "id": "ASC04-N03",
+            "en": "Companion Damage",
+            "ko": "반려수 피해",
+            "kind": "소형",
+            "effect": "반려수(Companion) 피해 15% 증가.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Companions deal 15% increased Damage.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              37.869,
+              63.525,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N04",
+            "en": "Esteemed Mentor",
+            "ko": "존경받는 스승",
+            "kind": "주요",
+            "effect": "종자 소환(Summon Squire) 부여.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Grants Skill: Summon Squire.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              43.934,
+              59.344,
+              4.918
+            ]
+          },
+          {
+            "id": "ASC04-N05",
+            "en": "Glory Generation",
+            "ko": "영광 생성",
+            "kind": "소형",
+            "effect": "영광(Glory)이 필요한 스킬이 2초마다 영광 1 생성.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Skills requiring Glory generate 1 Glory every 2 seconds.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              13.443,
+              66.967,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N06",
+            "en": "Glorious Entrance",
+            "ko": "영광스러운 등장",
+            "kind": "주요",
+            "effect": "해방자의 전차(Liberator’s Chariot) 부여.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Grants Skill: Liberator’s Chariot.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              12.705,
+              49.18,
+              4.918
+            ]
+          },
+          {
+            "id": "ASC04-N07",
+            "en": "Empowered Attack Damage",
+            "ko": "강화 공격 피해",
+            "kind": "소형",
+            "effect": "강화된 공격 피해 20% 증가.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Empowered Attacks deal 20% increased Damage.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              43.033,
+              18.197,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N08",
+            "en": "Oathsworn",
+            "ko": "맹세한 자",
+            "kind": "주요",
+            "effect": "명예의 서약(Honourbound) 상태가 될 때 무작위 비피해 성소 버프를 20초간 획득.",
+            "translation": "임시 · 공개 툴팁 기준",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-06T17:59:57.547Z",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              54.672,
+              10.41,
+              4.918
+            ]
+          },
+          {
+            "id": "ASC04-N09",
+            "en": "Glory Generation (upper branch)",
+            "ko": "영광 생성 · 위쪽 계열",
+            "kind": "소형",
+            "effect": "영광이 필요한 스킬이 2초마다 영광 1 생성. 동명 소형 노드와 구분.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Skills requiring Glory generate 1 Glory every 2 seconds.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              17.377,
+              40.328,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N10",
+            "en": "Lead the Crusade",
+            "ko": "성전 지휘",
+            "kind": "주요",
+            "effect": "선택: 희귀·고유 적이 접근 범위에 있으면 피해 15% 증폭 / 포위 시 받는 피해 15% 감폭. 또는 두 조건을 서로 교환.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Choose: 15% more Damage with a Rare or Unique enemy in Presence and 15% less Damage taken while Surrounded; or swap the two conditions.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              16.393,
+              29.672,
+              5.41
+            ]
+          },
+          {
+            "id": "ASC04-N11",
+            "en": "Armour and Evasion",
+            "ko": "방어도 및 회피",
+            "kind": "소형",
+            "effect": "방어도·회피 15% 증가.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "15% increased Armour and Evasion Rating.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              30.246,
+              59.59,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N12",
+            "en": "Honourbound",
+            "ko": "명예의 서약",
+            "kind": "주요",
+            "effect": "명예의 칼날(Honourbound Blade) 부여. 접근 범위 내 희귀·고유 적이 있으면 2초마다 기백 5, 영광 10 소비당 기백 5 획득.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Grants Honourbound Blade. Gain 5 Valour every 2 seconds with a Rare or Unique enemy in Presence, and per 10 Glory consumed.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              29.426,
+              24.426,
+              4.918
+            ]
+          },
+          {
+            "id": "ASC04-N13",
+            "en": "Block",
+            "ko": "막기",
+            "kind": "소형",
+            "effect": "막기 확률 8% 증가.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "8% increased Block chance.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              58.607,
+              63.525,
+              3.443
+            ]
+          },
+          {
+            "id": "ASC04-N14",
+            "en": "Righteous Bastion",
+            "ko": "정의의 보루",
+            "kind": "주요",
+            "effect": "막은 피해의 25%에 해당하는 가호(Guard)를 4초간 획득.",
+            "translation": "임시",
+            "status": "공개 전사 · 출시 전 잠정",
+            "information_date": "2026-12-04",
+            "checked_at": "2026-12-04 KST",
+            "date_basis": "확인일 스냅샷. 원문 게시·수정일은 출처별 표시.",
+            "sources": [
+              "S722",
+              "S717"
+            ],
+            "terminology_sources": [
+              "S725",
+              "S726",
+              "S727",
+              "S728",
+              "S729",
+              "S730",
+              "S731"
+            ],
+            "effect_en": "Gain Guard for 4 seconds equal to 25% of Damage Blocked.",
+            "effect_en_kind": "English summary",
+            "preview_position": [
+              51.148,
+              59.18,
+              4.918
+            ]
+          }
+        ],
+        "preview_note": "효과별 카드 지도이며 실제 트리 좌표·선행 조건·포인트 비용을 재현하지 않음. 출시 전 수치.",
+        "preview_sources": [
+          "S722",
+          "S717"
+        ],
+        "preview_checked_at": "2026-12-04 KST",
+        "preview_layout": {
+          "image": "https://vaal.tools/images/release-1-0/knight-ascendancy-tree.webp",
+          "source": "S717",
+          "positions": {
+            "N01": [
+              22.131,
+              66.885,
+              3.443
+            ],
+            "N02": [
+              21.148,
+              49.18,
+              5.41
+            ],
+            "N03": [
+              37.869,
+              63.525,
+              3.443
+            ],
+            "N04": [
+              43.934,
+              59.344,
+              4.918
+            ],
+            "N05": [
+              13.443,
+              66.967,
+              3.443
+            ],
+            "N06": [
+              12.705,
+              49.18,
+              4.918
+            ],
+            "N07": [
+              43.033,
+              18.197,
+              3.443
+            ],
+            "N08": [
+              54.672,
+              10.41,
+              4.918
+            ],
+            "N09": [
+              17.377,
+              40.328,
+              3.443
+            ],
+            "N10": [
+              16.393,
+              29.672,
+              5.41
+            ],
+            "N11": [
+              30.246,
+              59.59,
+              3.443
+            ],
+            "N12": [
+              29.426,
+              24.426,
+              4.918
+            ],
+            "N13": [
+              58.607,
+              63.525,
+              3.443
+            ],
+            "N14": [
+              51.148,
+              59.18,
+              4.918
+            ]
+          },
+          "checked_at": "2026-12-06T17:59:57.547Z",
+          "basis": "vaal.tools 공개 이미지와 DOM 버튼의 백분율 위치 대조. 연결·포인트 비용 검증 아님."
+        }
+      },
+      "after_sha256": "7e67226187344adf4a30eff8444f374413f235f860173da6c2d848e16922c3dc"
+    },
+    {
+      "id": "ASC03",
+      "before": {
+        "id": "ASC03",
+        "class_en": "Duelist",
+        "class_ko": "듀얼리스트",
+        "en": "Master-at-Arms",
+        "ko": "마스터 앳 암즈",
+        "translation": "공식",
+        "status": "발표 확인 · 수치 보류",
+        "summary": "듀얼리스트의 신규 전직명은 확인했다. 상세 노드 표를 확보하지 못해 능력·수치를 임의로 채우지 않았다.",
+        "limits": "공식 소개의 한국어명은 마스터 앳 암즈. 기존 무기의 달인은 검색 별칭. 듀얼리스트 공통 자세를 전직 전용 효과로 귀속하지 않으며 상세 노드는 공식 미확보. 12/7은 공식 명칭 확인일이며 상세 효과·패시브 재검수일이 아니다.",
+        "information_date": "2026-12-03",
+        "checked_at": "2026-12-07 KST",
+        "sources": [
+          "S04",
+          "S694",
+          "S791"
+        ],
+        "class_url": "https://poe2db.tw/us/Duelist",
+        "poe2db_url": "https://poe2db.tw/us/Ascendancy_class",
+        "preview_note": "개별 페이지 접근 실패로 PoE2DB 전직 목록에 연결합니다. 신규 상세 노드는 미확보 상태입니다."
+      },
+      "after_sha256": "92b435e9edc3e9a88db003772289ee6438419194b6dcfcafdca49454d7a36732"
+    }
+  ]
+}

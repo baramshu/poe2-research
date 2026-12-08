@@ -8,6 +8,7 @@ const corrections=require('./fixtures/official-corrections-2026-12-07.json');
 const migration=require('./updates/2026-12-07-entity-migration.json');
 for(const [key,digest]of Object.entries(baseline.fields)){
  const restored=structuredClone(d[key]);
+ if(key==='ascendancies')for(const e of require('./fixtures/ascendancy-revision-2026-12-08.json').entries){const i=restored.findIndex(x=>x.id===e.id);a.equal(hash(restored[i]),e.after_sha256,'reviewed official class revision '+e.id);restored[i]=structuredClone(e.before);}
  if(key==='creators')for(const approved of require('./updates/2026-12-07-korean-creators.json').creators){
   const i=restored.findIndex(x=>x.name===approved.name);a(i>=0,approved.name);a.deepEqual(restored[i],approved,'reviewed creator addition');restored.splice(i,1);
  }
@@ -25,12 +26,14 @@ for(const [key,digest]of Object.entries(baseline.fields)){
 a.equal(hash(d.claims.filter(c=>!baseline.updated_claim_ids.includes(c.id))),baseline.unchanged_claims,'unreviewed claims must remain intact');
 a.equal(hash(Object.fromEntries(d.image_review.original_media.ids.map(id=>[id,d.media[id]]))),d.image_review.original_media.sha256,'existing media evidence must remain intact');
 const index=require('./discovery.cjs').buildIndex(d),http=new Map(audit.http_checks.map(x=>[x.url,x]));
-a.equal(index.length,audit.summary.search_items);
+const addedPassives=require('./fixtures/ascendancy-revision-2026-12-08.json').entries.reduce((sum,e)=>sum+(d.ascendancies.find(a=>a.id===e.id).passives?.length||0)-(e.before.passives?.length||0),0);
+a.equal(addedPassives,10);a.equal(index.length,audit.summary.search_items+addedPassives);
 a.equal(audit.records.length,audit.summary.initial_missing+audit.summary.existing_broken_images);
 a.equal(new Set(audit.records.map(x=>x.id)).size,audit.records.length);
 a.equal(audit.records.filter(x=>x.result==='filled').length,d.image_review.added_media_ids.length);
 for(const id of d.image_review.added_media_ids){const m=d.media[id],item=index.find(x=>x.id===id);a.equal(m.game,'poe2');a(http.get(m.url)?.ok,'unverified asset '+id);a.equal(item.image,m.url);a(m.checked_at&&m.http_checked_at);}
-for(const [id,r]of Object.entries(d.image_review.unresolved)){const item=index.find(x=>x.id===id);a(item,id);a(!item.image&&!item.sprite,id+' must stay explicitly unresolved');a.equal(item.imageStatus,state.label(r.status));}
+const officialImageIds=new Set(d.ascendancies.flatMap(a=>a.passives||[]).filter(n=>n.source_kind==='official-image').map(n=>n.id));
+for(const [id,r]of Object.entries(d.image_review.unresolved)){const item=index.find(x=>x.id===id);a(item,id);a(!item.image&&!item.sprite,id+' must stay explicitly unresolved');a.equal(item.imageStatus,officialImageIds.has(id)?'개별 아이콘 미확인':state.label(r.status));if(officialImageIds.has(id))a(item.previewImage.url.startsWith('https://web.poecdn.com/'));}
 for(const entry of audit.http_checks.filter(x=>x.ok))a(entry.status===200&&entry.type.startsWith('image/')&&entry.bytes>0);
 const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');
 const cfg=JSON.parse(html.match(/id="asc-tree-config">([\s\S]*?)<\/script>/)[1]);

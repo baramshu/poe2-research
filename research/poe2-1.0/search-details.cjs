@@ -13,6 +13,15 @@ function enrich(index,d){
   }
   if(d.passive_icons?.[n.id])n.sprite=d.passive_icons[n.id].sprite;
   if(d.passive_preview_images?.[n.id])n.previewImage=d.passive_preview_images[n.id];
+  if(x?.source_kind==='official-image'){
+   n.status='1.0 공식 공개 이미지';n.imageStatus='개별 아이콘 미확인';
+   const source=d.sources.find(s=>x.sources.includes(s.id)&&s.url.startsWith('https://web.poecdn.com/public/news/2026-12-08/'));
+   if(source)n.previewImage={url:source.url,label:'GGG 공식 공개 효과 이미지 · 표시 레벨 기준'};
+   n.detailFields.push({label:'영문 효과',text:x.effect_en});
+   if(x.notes?.length)n.detailFields.push({label:'추가 조건',text:x.notes.join('\n')});
+   if(x.granted_skills?.length)n.detailFields.push({label:'부여 스킬 · 공개 표시 레벨',text:x.granted_skills.map(s=>[s.ko+' / '+s.en,'표시 스킬 레벨 '+s.display_level,...s.stats].join('\n')).join('\n\n')});
+   n.text+=' '+[x.effect_en,x.notes,(x.granted_skills||[]).map(s=>[s.en,s.ko,s.stats])].flat(Infinity).filter(Boolean).join(' ').toLocaleLowerCase();
+  }
  }
  return index;
 }

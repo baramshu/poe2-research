@@ -26,7 +26,7 @@ a.equal(alias.en,'Beta');a.equal(alias.treeGroup.count,2);a.equal(alias.treeGrou
 const exact=search(sample,'2','',{stage:'tree'}).matches;
 a.equal(exact.length,1);a.equal(exact[0].item.treeNode.hash,2);a(!exact[0].item.treeGroup);
 const all=search(items),tree=search(items,'','트리 패시브'),official=search(items,'','',{stage:'tree'});
-a.equal(items.length,7521);a.equal(all.total,tree.matches.length+items.filter(x=>x.type!=='트리 패시브').length);
+a.equal(items.length,7531);a.equal(all.total,tree.matches.length+items.filter(x=>x.type!=='트리 패시브').length);
 a(tree.matches.length>=2400,'version-separated updates must not merge unverified replacement effects');
 a(official.matches.every(x=>x.item.stage==='tree'));
 const originals=items.filter(n=>n.type==='트리 패시브'),covered=tree.matches.flatMap(r=>r.item.treeGroup?r.item.treeGroup.nodes.map(n=>n.resultId):[r.item.id]);
