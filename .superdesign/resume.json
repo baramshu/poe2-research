@@ -53,7 +53,7 @@
       "updatedAt": "2026-12-08T03:02:36.551Z",
       "baselineVersion": 2,
       "implementation": {
-        "status": "implemented_pending_release",
+        "status": "deployed_and_publicly_verified",
         "scope": [
           "desktop",
           "mobile"
@@ -71,7 +71,10 @@
           "research/poe2-1.0/discovery-ui.js",
           "research/poe2-1.0/explorer-theme.css"
         ],
-        "note": "v7 is a component-layout reference. Preserve actual production shell, filters and data. Read implementation files for targeted context expansion before next design."
+        "note": "v7 is a component-layout reference. Preserve actual production shell, filters and data. Read implementation files for targeted context expansion before next design.",
+        "commit": "3731595",
+        "merge": "d261a2b",
+        "verification": "19 checks; PC/390px actual thumbnails, keyboard more, image failure, no overflow; Pages47976197163 success"
       }
     }
   }
