@@ -15,5 +15,5 @@ assert(html.includes('id="patch-review"'));assert(html.includes('data-feature="p
 const cfg=JSON.parse(html.match(/id="discovery-config">([\s\S]*?)<\/script>/)[1]);
 assert(cfg.patchTopics.some(t=>t.related_ids.includes('GK0039')));
 assert(fs.readFileSync(require('node:path').join(__dirname,'uniques.html'),'utf8').includes('href="index.html#P1013"'));
-assert.equal(cfg.items.length,require('./image-audit.json').summary.search_items+10);
+assert.equal(cfg.items.length,require('./image-audit.json').summary.search_items+10+d.official_search.entities.length+d.official_search.contexts.length);
 console.log('Patch review: translation provenance, topic/skill links, version separation, preserved search/image scope OK');

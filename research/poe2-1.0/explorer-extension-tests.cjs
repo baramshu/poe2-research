@@ -6,11 +6,11 @@ a.equal(d.passive_tree.nodes.length,Object.keys(raw.nodes).length);a.equal(d.pas
 for(const n of d.passive_tree.nodes){a(raw.nodes[n.hash]);a.equal(n.connections.length,new Set(n.connections).size);for(const hash of n.connections)a(raw.nodes[hash],`missing connected node ${hash}`);}
 a.equal(search('4',{stage:'tree'}).matches.length,1);a.equal(search('4',{stage:'tree'}).matches[0].item.treeNode.hash,4);
 a(search('중독',{stage:'tree'}).matches.length>0);a(search('Blood Mage',{stage:'tree'}).matches.some(x=>x.item.type==='전직 패시브'));
-a(search('Shroud',{stage:'preview'}).matches.some(x=>x.item.id==='G001'));
-a(search('공격',{stage:'preview',mode:'tags'}).matches.some(x=>x.item.id==='G001'));
-a(!search('주문',{stage:'preview',mode:'tags'}).matches.some(x=>x.item.id==='G001'),'preview must not inherit legacy spell tags');
-a(search('',{stage:'preview',mode:'tags'}).matches.some(x=>!x.item.tags.length),'unconfirmed tags still browsable');
-a.equal(index.find(x=>x.en==='Fireball'&&x.stage==='db').image,'https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressGreaterFireball.webp');
+a(search('Shroud',{stage:'release'}).matches.some(x=>x.item.id==='G001'));
+a(search('공격',{stage:'release',mode:'tags'}).matches.some(x=>x.item.id==='G001'));
+a(!search('주문',{stage:'release',mode:'tags'}).matches.some(x=>x.item.id==='G001'),'preview must not inherit legacy spell tags');
+a(search('',{stage:'release',mode:'tags'}).matches.some(x=>!x.item.tags.length),'unconfirmed tags still browsable');
+a.equal(index.find(x=>x.en==='Fireball'&&x.stage==='release').image,'https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SorceressGreaterFireball.webp');
 a(index.find(x=>x.id==='U001').image);a(index.filter(x=>x.sprite).length>4500);
 const sorted=[...d.gem_tags].sort((x,y)=>x.ko.localeCompare(y.ko,'ko'));a.deepEqual(d.gem_tags.map(x=>x.id),sorted.map(x=>x.id));
 const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');

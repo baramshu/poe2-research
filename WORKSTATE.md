@@ -1,11 +1,12 @@
 # 현재 작업 · 2026-12-09 KST
 
-- 배포 완료: PR#21, 구현33a197b/병합99be71d, main 동기화. 사용자 POE2WAY/patch-notes/1.0.0 읽기 흐름 반영. 참고 사이트 UI만 직접 확인했고 요약/수치/분류를 공식 원장으로 수입하지 않음. Superdesign 금지.
-- 화면: 고정 검색·유형·PC목차/모바일분류,1374의미항목/22분류(안내포함) 기본전개,한글아래영문. 명시 previous 값만 보조비교. 확인된buff/nerf외는 보수적으로변경분류. 기존 주제별/주장원장은 접힌보조영역 보존·직접링크유지.
-- 클릭: discovery/asc config 재사용,엔티티·206키워드·부여효과·출처·명시관련자료 dialog. 공식전체이미지6장 노드/설명상자/키워드/스킬 클릭·크게보기·설명선택메뉴·이전다음/닫기/Escape/초점복귀. 기존 직업트리와 모바일밀림수정 보존.
-- 파일: patch-reader-data.cjs/patch-reading.js/patch-note-details.js/patch-reading.css,patch-notes cjs/js·presentation·builder-view. docs/PATCH_READER.md 상세. data.json 효과/번역/ID/검수·과거영수증 변경 없음. presentation-release v13 UI시각 별도.
-- 검증: check23 PASS. 원문/문장부호·JSliteral·명시수치비교·6이미지참조·현재중독4초·modal순회/초점·크게보기/선택 회귀. builder HTML replace $&가 JS정규식을 바꾸던 잠재오류를 콜백삽입으로 수정·실제번들회귀추가.
-- 실제PC/390: 텍스트1750문단 한영 각각 원문일치·불일치0/이미지6.30→40+기절면역전체모달,유형+검색교집합/빈결과/초기화/언어,필터중전직→O0684직접이동복구.모바일선택11/13→12/13·크게보기→노드·Escape/초점복귀·가로넘침없음. 물리iPhone/Safari 미수행.
-- 원격: PR CI48090621294/병합CI48090854883/Pages48090852430 모두success. 공개fresh PC1750문단 불일치0/6이미지·질주30→40현재효과,390px선택11/13→괴사중독·Escape닫기/가로넘침없음·콘솔오류0. URL https://baramshu.github.io/poe2-research/?v=20261209-reader-33a197b#patch-fulltext . 공개탭4 deliverable,viewport복구,preview종료.
-- 다음: 새 사용자 요청 또는 공식1.0 전체 export/Master-at-Arms 개별 노드 공개시 대조. 공식 수집 docs/OFFICIAL_PATCH_NOTES.md,읽기UI docs/PATCH_READER.md,전직 docs/ASCENDANCIES_1_0.md. 일반 재개에 과거 이관 재실행 불필요. 실제 게임/PoB 검증과 문헌확인을 구분.
-- 조사만 완료: 쉐도우 시작부/주변 일반 패시브 후보15개·원출처5묶음. research/poe2-1.0/captures/shadow-start-2026-12-07.research.json에 효과·링크·영상시각·배치초안 저장(비공개). 사용자 지시로 패치/원장/HTML/배포 미적용. 원영상 프레임·정확한 위치/연결/비용·공식1.0 대조 미완료. 후속은 이 파일부터 읽고 일반 패시브 블록으로 검토; ASC01/ASC02 전직에 합치지 않음.
+- 구현 완료/배포 준비: feat/official-1-0-search-refresh. 공식 post/683 재수집 해시4a48608b…10c61 동일. 사용자 요청한 스킬·보조·고유 통합검색 갱신 및 패치·공개 정보 탭을 직업·어센던시 바로 뒤로 이동. Superdesign 금지.
+- official_search: 공식 스킬/보조/고유·아이템 변경, 신규직업 스킬, 관련 버그수정1,244문단/986묶음. 785색인 연결(복수 수집본 포함), 신규132/공통규칙300. 원문·기존594이관·0.5원장·전직465·206키워드·관련빌드 보존. 전체 효과표 미기재는 추정 안 함.
+- 재현: node research/poe2-1.0/official-search.cjs → node scripts/run.cjs check. data.json.official_search와 official-search.cjs/tests, effect-view/discovery/search-details. docs/CURRENT_EFFECTS.md 참조. 원시 capture는 비공개.
+- 정확성: 명시 제목/수동 철자/구명칭-새명칭 연결, 등급별 분리, 공통 언급은 관련 이력에만 연결. Blind I의 잠정 Ambush와 실제 Ambush Support를 구분(공식 Surprise Attack/Find Weakness). 조련 제거된 다중지대 문구 제거, 용골쓸기/약점찾기 현재 한글 교정. 신규이미지에0.5상태를 붙이지 않음. 구수집본은 상세로 보존.
+- 검증: 검사24종 PASS, diff-check PASS. 기존23검사의 고정 색인수/범위 기대를 실제 추가분에 맞추고 과거 이관 검사에는 역사 입력을 명시. 공식문단 전체·중복·ID/등급·재명명충돌·미공개수치·원장불변·탭순서 회귀 추가.
+- 실제UI 로컬PC/390px: 폭풍볼트267–632/단계11·한영이력/원문O0880 이동, 조련25–50확률·구효과제거·관련빌드, 용골쓸기1–2충전/50감소와구수집본, 재명명구별, Aegis미기재/1.0아이콘상태, 화염관통획득불가, 빈결과/초기화, 새탭순서·클릭. 가로넘침없음/콘솔오류0. 물리iPhone/Safari 미수행. viewport복구. preview세션24054.
+- 다음: 브랜치commit/push→PR/CI→main병합/Pages→공개fresh URL에서 변경/모바일 확인→이 문서를 원격상태로 갱신. 공개검수 전 배포완료로 말하지 않음.
+- 미완료: 전체 젬레벨별 최종표·신규고유 미공개속성·게임/PoB실측·Master-at-Arms개별노드·공식1.0전체treeexport. 과거17미대응조항을 공식확정으로 옮기지 않음. 메타데이터/부분수치는 범위표시.
+- 이전PR21 패치읽기(33a197b/99be71d),PR20 모바일트리밀림/신규전직배치 보존. 재개시 과거이관 재실행 불필요.
+- 조사만 완료: 쉐도우 일반패시브 후보15개/원출처5묶음은 research/poe2-1.0/captures/shadow-start-2026-12-07.research.json에만 보관. 사용자 지시로 미적용. 프레임/정확배치·연결·비용·공식1.0 대조 대기. ASC01/ASC02에 합치지 않음.

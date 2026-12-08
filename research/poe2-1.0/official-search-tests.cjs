@@ -1,0 +1,23 @@
+const a=require('node:assert/strict'),d=require('./data.json'),api=require('./official-search.cjs'),view=require('./effect-view.cjs');
+const s=d.official_search,n=d.patch_notes.notes.find(n=>n.id===s.note_id),before=JSON.stringify(d);
+a.deepEqual(api.compile(d),s,'rebuild exact official coverage');a.equal(s.content_sha256,n.content_sha256);
+const covered=s.coverage.flatMap(r=>r.block_ids);a.equal(covered.length,1244);a.equal(new Set(covered).size,covered.length,'no clause consumed twice');
+for(const g of api.groups(n))for(const b of g.blocks)a(covered.includes(b.id),'missing official block '+b.id);
+const p=view.project(d),index=require('./discovery.cjs').buildIndex(d);a.equal(JSON.stringify(d),before,'preserve original receipts');
+const idSet=new Set(index.map(x=>x.id));for(const row of s.entries){a(idSet.has(row.id));const item=index.find(x=>x.id===row.id);a.equal(item.patchVersion,'1.0');for(const id of [...row.blocks,...row.context]){a(n.blocks.some(b=>b.id===id));a(item.currentEffect.changes.some(c=>c.block_id===id));}}
+const find=en=>index.find(x=>x.en===en),effects=en=>find(en).currentEffect.effects.join(' ');
+a.deepEqual(api.names('Alignment I, II, and III: Changed.').names,['Alignment I','Alignment II','Alignment III']);a.equal(api.names('New Skill: Shock and Awe.').names[0],'Shock and Awe');a.equal(api.names('Pustules, created by Toxic Domain and Poison Spores Support: Changed.'),null);
+a(!s.entities.some(x=>/[:,]|^III$|^IV$|New Ascendancy/.test(x.en)),'no fabricated list-fragment entities');
+a(/획득/.test(effects('Fire Penetration I')));a(find('Acute Affliction').text.includes('swift affliction iii'));
+a(find('Aegis Aurora').currentEffect.effects[0].includes('미기재'));a(!find('Aegis Aurora').currentEffect.effects.some(t=>/Armour|Energy Shield/.test(t)),'no PoE1 stats inferred');
+a(find('Galvanic Rounds').text.includes('shockburst rounds'));a(effects('Stormblast Bolts').includes('267–632%'));
+a(find('Surprise Attack').text.includes('ambush'));a(!effects('The Taming').includes('다수의 원소 지대'));
+a.equal(find('Surprise Attack').id,'GK0468');a(!find('Surprise Attack').currentEffect.changes.some(c=>c.block_id==='O1115'),'Blind I provisional Ambush must not absorb real Ambush Support');a(find('Find Weakness').currentEffect.changes.some(c=>c.block_id==='O1115'));
+a(find('The Taming').currentEffect.changes.some(c=>c.block_id==='O1705'&&c.context));
+a(!effects('Pursuit I').includes('35%'));a(effects('Pursuit III').includes('35%'));
+a(find('Poison Spores').currentEffect.changes.some(c=>c.block_id==='O0850'&&c.context));
+a.equal(find('Wardbound Minions').type,'스킬');a(!s.entities.some(x=>x.en==='The Belly of the Beast'));a(find('Belly of the Beast').currentEffect.changes.length);
+a(s.contexts.every(x=>idSet.has(x.id)&&index.find(n=>n.id===x.id).patchHistoryHtml.includes('community/post/683')));
+a.equal(s.entities.length,132);a.equal(index.length,7531+s.entities.length+s.contexts.length);
+const html=require('node:fs').readFileSync(__dirname+'/report.html','utf8');a(html.indexOf('id="tab-classes"')<html.indexOf('id="tab-claims"'));a(html.indexOf('id="tab-claims"')<html.indexOf('id="tab-acts"'),'patch tab directly after classes');
+console.log(JSON.stringify({official_blocks:covered.length,entity_connections:s.entries.length,new_entities:s.entities.length,common_rules:s.contexts.length,immutable_source:true,tier_and_alias_guards:true}));
