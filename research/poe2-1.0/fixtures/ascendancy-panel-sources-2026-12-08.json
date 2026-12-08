@@ -1,0 +1,1416 @@
+{
+  "checked_at": "2026-12-08T08:01:10.894Z",
+  "reference": "https://poe2db.tw/kr/Pathfinder",
+  "pages": [
+    {
+      "id": "ASC05",
+      "en": "Infernalist",
+      "url": "https://poe2db.tw/kr/Infernalist",
+      "sha256": "4a1d5debfae385b61ad20fb7a3074e7799c5c6c4e736e43021a53e55769817b4"
+    },
+    {
+      "id": "ASC06",
+      "en": "Blood Mage",
+      "url": "https://poe2db.tw/kr/Blood_Mage",
+      "sha256": "57c35f6ff7351e92eaa60bcf1bbc1f5d09639052e7128e17efb6a5766ea5a4db"
+    },
+    {
+      "id": "ASC07",
+      "en": "Lich",
+      "url": "https://poe2db.tw/kr/Lich",
+      "sha256": "571e4ebbec32dc2417ba915842488f67eae298811750450883defc1140928248"
+    },
+    {
+      "id": "ASC09",
+      "en": "Acolyte of Chayula",
+      "url": "https://poe2db.tw/kr/Acolyte_of_Chayula",
+      "sha256": "d2c6645b05951cdbc80cf3592dd284e1d0c24b6420c1a716b755c9078f11c7bb"
+    },
+    {
+      "id": "ASC10",
+      "en": "Invoker",
+      "url": "https://poe2db.tw/kr/Invoker",
+      "sha256": "5c5ab025f7ce4a1c15f5cb8b519e2a3e80dfc6b6fb6291a569de4b91cfe2a7cf"
+    },
+    {
+      "id": "ASC11",
+      "en": "Martial Artist",
+      "url": "https://poe2db.tw/kr/Martial_Artist",
+      "sha256": "09e221f997bcf4ed56e86aeab082164c60c7ca2345b98f9f8744fb32afc99b3c"
+    },
+    {
+      "id": "ASC12",
+      "en": "Deadeye",
+      "url": "https://poe2db.tw/kr/Deadeye",
+      "sha256": "c13f7253f861cf8d4682b883387b33983fb1347fd9a131c6f346e2ef5abce0a3"
+    },
+    {
+      "id": "ASC13",
+      "en": "Pathfinder",
+      "url": "https://poe2db.tw/kr/Pathfinder",
+      "sha256": "12184dca440e079fc51b6b4dd85063b3345d9549e51b655f1f107d7255dae754"
+    },
+    {
+      "id": "ASC14",
+      "en": "Amazon",
+      "url": "https://poe2db.tw/kr/Amazon",
+      "sha256": "adb1546d43ab83e56269b53e4586927af97d10061b97ff8c9df8a3cd30b0e0c1"
+    },
+    {
+      "id": "ASC15",
+      "en": "Spirit Walker",
+      "url": "https://poe2db.tw/kr/Spirit_Walker",
+      "sha256": "31f82da1e2d7a3e7583291b503df6069837ae1d3603412a35f11386a5c9315f3"
+    },
+    {
+      "id": "ASC16",
+      "en": "Ritualist",
+      "url": "https://poe2db.tw/kr/Ritualist",
+      "sha256": "b220375b24ac87a3aa2d642fbb8c4b21e65b097d98da7a356b9714034e031bec"
+    },
+    {
+      "id": "ASC17",
+      "en": "Stormweaver",
+      "url": "https://poe2db.tw/kr/Stormweaver",
+      "sha256": "630afc16b8dcbac02597333926e80c353079f2aafab316624ffbfbf997f9ca25"
+    },
+    {
+      "id": "ASC18",
+      "en": "Chronomancer",
+      "url": "https://poe2db.tw/kr/Chronomancer",
+      "sha256": "c6d6033b2b4bb65852b5206f11f8ac18d690eda5a626d0c45da9795b2710fcdc"
+    },
+    {
+      "id": "ASC19",
+      "en": "Disciple of Varashta",
+      "url": "https://poe2db.tw/kr/Disciple_of_Varashta",
+      "sha256": "64b6ce679cda312996b4cd1faf0f7a60a6a244c018c35068e1c2916bbfe8081a"
+    },
+    {
+      "id": "ASC20",
+      "en": "Titan",
+      "url": "https://poe2db.tw/kr/Titan",
+      "sha256": "757b9cfb13fa550a00fa0b345873b4ae71fe39bf5d6111b3ace6446bdd3594d0"
+    },
+    {
+      "id": "ASC21",
+      "en": "Warbringer",
+      "url": "https://poe2db.tw/kr/Warbringer",
+      "sha256": "6d1b3c37fef7cc6145fa8609960222166678bf6d342df8a867b547ac73c7cfd1"
+    },
+    {
+      "id": "ASC22",
+      "en": "Smith of Kitava",
+      "url": "https://poe2db.tw/kr/Smith_of_Kitava",
+      "sha256": "6e35a0e30a0c3f2fc914f29d94ce4bddf25b53524d24d15209c925f04a6d983f"
+    },
+    {
+      "id": "ASC23",
+      "en": "Tactician",
+      "url": "https://poe2db.tw/kr/Tactician",
+      "sha256": "bedcc603ff501918b58be595b66a6e8ab3eeeb9a7ce843dae02238af735c0bf4"
+    },
+    {
+      "id": "ASC24",
+      "en": "Witchhunter",
+      "url": "https://poe2db.tw/kr/Witchhunter",
+      "sha256": "68e54334fd0257790dd1da1b87d9f21540065a42a766df3e40d1ffbc020868bc"
+    },
+    {
+      "id": "ASC25",
+      "en": "Gemling Legionnaire",
+      "url": "https://poe2db.tw/kr/Gemling_Legionnaire",
+      "sha256": "94d5b087309627242ce88d25f0e95b534fb0016563ebf11e1e015a33be67a1f3"
+    },
+    {
+      "id": "ASC26",
+      "en": "Oracle",
+      "url": "https://poe2db.tw/kr/Oracle",
+      "sha256": "c4b18ea678031f2628c2cb323c2a8b566834e45ecc510d45968504f084ee41e4"
+    },
+    {
+      "id": "ASC27",
+      "en": "Shaman",
+      "url": "https://poe2db.tw/kr/Shaman",
+      "sha256": "dc1ac961f3c999e6380ee124b02fe142595eea078205b3be07c750a06a0293de"
+    }
+  ],
+  "keywords": [
+    {
+      "ko": "주문",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydG0DfwU",
+      "sha256": "70923ce20a0e8b7c0c4fd0770c9ad420c6df36326c025b2565959603f1cf6b57"
+    },
+    {
+      "ko": "인화성",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycSoCf0VF5ocN66cFQ%3D%3D",
+      "sha256": "a71f611a975f4903b3d7f622770c5f5a7a51d5005cd0b843350af5accac7e1ee"
+    },
+    {
+      "ko": "강도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycCxDvY1F58bMrOdCJk%3D",
+      "sha256": "6a049d5ccb3558096ff23d2310d12ff80e90336780f7f05c2487c35f571bbb39"
+    },
+    {
+      "ko": "치명타 명중 확률",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycG2AeQRFZkZ",
+      "sha256": "e600f69231c9ebba76ff588f8b68330ec6ec5a53e9ebe8a9998a8252dcac8178"
+    },
+    {
+      "ko": "소환수",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BtBvkXGA%3D%3D",
+      "sha256": "8f44953abf7ce6f4069d1fe141f46fe7432ec9e08aa7fb81e9548240a27dee22"
+    },
+    {
+      "ko": "점유",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChG%2FUKAJkBMqiG",
+      "sha256": "35f535e4f597191328fc4a7d8f59ad5078162b8b565d8bbc150ecd8edc80454a"
+    },
+    {
+      "ko": "에너지 보호막",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceqDeIfD6sdMqKECA%3D%3D",
+      "sha256": "17e542a75022192718bebf3ba2425a119cad440f229d410a82adf498042a44cf"
+    },
+    {
+      "ko": "정신력",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydG0AeIRAg%3D%3D",
+      "sha256": "00268ec6a1723a376f6e7f9902be71d99a7bc07f078b1899960792c042fa48b8"
+    },
+    {
+      "ko": "물리 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydKsEeMRFZkZ",
+      "sha256": "0217528fe23c9fb1bbb746604cadd016288991a86b7f405d3ac64724f82a2859"
+    },
+    {
+      "ko": "카오스 피해",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/18fa5d02792619e8b040e5894c1bbd7980e48d80137acb4e985b4a8c38b13615",
+      "sha256": "18fa5d02792619e8b040e5894c1bbd7980e48d80137acb4e985b4a8c38b13615"
+    },
+    {
+      "ko": "번개 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6tD%2FgMGJEbPA%3D%3D",
+      "sha256": "17f588fc6a44dc34d053aa06d86922728010e1711e4a16040fb773178cb47972"
+    },
+    {
+      "ko": "화염 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycStGvU%3D",
+      "sha256": "3d4ea4d880d7e5c11e50a797dd832816893d7496035eb9fe4e3b0208d866c8f6"
+    },
+    {
+      "ko": "냉기 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGrBPQ%3D",
+      "sha256": "c281c123c9070399c93cd13be4030fc64c475b9d271266c422c151ef1b178024"
+    },
+    {
+      "ko": "화염",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycStGvU%3D",
+      "sha256": "3d4ea4d880d7e5c11e50a797dd832816893d7496035eb9fe4e3b0208d866c8f6"
+    },
+    {
+      "ko": "접근",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydK2DeMdGJsQ",
+      "sha256": "4d5da58cb9e81509f167382d15f94b38a2c28c86e7be6e3ebd21dd3c0d80f36b"
+    },
+    {
+      "ko": "동료들",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2e58a0a3d23a50f5191d5f7517c075973ff766796a7c7032286dc7b59b53e991",
+      "sha256": "2e58a0a3d23a50f5191d5f7517c075973ff766796a7c7032286dc7b59b53e991"
+    },
+    {
+      "ko": "점화",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycujBvkMEw%3D%3D",
+      "sha256": "e0447ad2627076ff0bba6535a2d04982d4429bef653bef6eda4bf24ba906091d"
+    },
+    {
+      "ko": "반영",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGrBuQKH5oAL6Kb",
+      "sha256": "b05e0510801db4bc4a51e1ce89449b109317acb0c159d105fd5119b719f0ab27"
+    },
+    {
+      "ko": "치명타 명중",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycG2AeQRFZkZ",
+      "sha256": "e600f69231c9ebba76ff588f8b68330ec6ec5a53e9ebe8a9998a8252dcac8178"
+    },
+    {
+      "ko": "치명타 피해 보너스",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycG2AeQRFZkZH6aFDZuZmZGZpPc%3D",
+      "sha256": "91e6708fe287b5beb92955f9de3d2b7734f0207033a76a936739cdba35ed7bf3"
+    },
+    {
+      "ko": "높은 지옥불 화염",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/9d6a424e344fdd1328a8ff19c5b9050ea81cec69cbce81ef12630341ef7e7752",
+      "sha256": "9d6a424e344fdd1328a8ff19c5b9050ea81cec69cbce81ef12630341ef7e7752"
+    },
+    {
+      "ko": "원소 집정관",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceoDf0dGIwUN4aaD5STtQ%3D%3D",
+      "sha256": "5eea46ff0cdb73cddd12a260a4045018a748185e92b8df322821fa3307625966"
+    },
+    {
+      "ko": "출혈",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycCoDfUcH5YS",
+      "sha256": "7f2fb264a7029dcedc368ed61fb0f4ee246003a4a176f853b5c0c4ba46696bfd"
+    },
+    {
+      "ko": "저주",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGxGuMd",
+      "sha256": "997e33d85ef4a45cc0939a546384405352bfb3533aaec1a264861baa8e5d3ea5"
+    },
+    {
+      "ko": "흡수량",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6tDvU0E50WMw%3D%3D",
+      "sha256": "094da5558c028cafa5b022040af4398fece704e0c6d10cf4674f8b73be44b69a"
+    },
+    {
+      "ko": "플라스크",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycSoCeMT",
+      "sha256": "384eec13ba38758f6cf21e6daa71a3cbfbb086c7f2b69301be3457787db821ed"
+    },
+    {
+      "ko": "원소 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceoDf0dGIwUN4OJAZ2bvg%3D%3D",
+      "sha256": "27a155944ebb2e1115de43d151908b5ce6787426348902ae64b2f8e28b948d75"
+    },
+    {
+      "ko": "가중",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e4040446b3df33d7442d10eca5b7c06cf3f37ca839b8d7172b18390699440c6f",
+      "sha256": "e4040446b3df33d7442d10eca5b7c06cf3f37ca839b8d7172b18390699440c6f"
+    },
+    {
+      "ko": "생명력으로 흡수",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6tDvU0E50WMw%3D%3D",
+      "sha256": "094da5558c028cafa5b022040af4398fece704e0c6d10cf4674f8b73be44b69a"
+    },
+    {
+      "ko": "명중",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycqtHA%3D%3D",
+      "sha256": "076b26f9e5b76b286302d5683837957246056064e4493c3a93794a19d4014bfa"
+    },
+    {
+      "ko": "장착",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyce1HfkIBp0R",
+      "sha256": "d027a2a0425340e9685677f620deca6b6ceed79de8eafc8ed772adfd01838589"
+    },
+    {
+      "ko": "아이템 에너지 보호막",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycuwDf09GJ0HPL67BJWZt5o%3D",
+      "sha256": "cfcb1798b6aa4df4ff4d546173627e3a48342bc691660e04ac8db2b4e44ae9a2"
+    },
+    {
+      "ko": "물리",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydKsEeMRFZkZ",
+      "sha256": "0217528fe23c9fb1bbb746604cadd016288991a86b7f405d3ac64724f82a2859"
+    },
+    {
+      "ko": "획득",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycWlAf4%3D",
+      "sha256": "024d8c57cd09801823a58d19ae9b24af7870d3ef93578c4c363efcb66b89f0fb"
+    },
+    {
+      "ko": "최근 4초 이내",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChC%2FUWApQM",
+      "sha256": "ef65f3e626f4964545d668a79d973ed38437211cea7aacd09e82b2ceedf33376"
+    },
+    {
+      "ko": "권능 충전",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGsCeIfE4s%3D",
+      "sha256": "bf53a28f9a6c5c7b577a72d2f3e291edf46f17e5cc21055678a00313d2a50f45"
+    },
+    {
+      "ko": "비-고유",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycuwDf0qF4ocL74%3D",
+      "sha256": "546fe149afa705f56aaaa952d03392b15f2c3cf2d369b5222978926261ae3d7a"
+    },
+    {
+      "ko": "기본 주얼",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/98109bc0886a240aa29de91f87295926988eea4ad5d1c52d7b72d6376c7fcf75",
+      "sha256": "98109bc0886a240aa29de91f87295926988eea4ad5d1c52d7b72d6376c7fcf75"
+    },
+    {
+      "ko": "주얼",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycihH%2FUU",
+      "sha256": "bfd003248689ee5fda498ded1650b8312a36cdba2e3d8528b1bc207b8e0de71b"
+    },
+    {
+      "ko": "카오스",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/18fa5d02792619e8b040e5894c1bbd7980e48d80137acb4e985b4a8c38b13615",
+      "sha256": "18fa5d02792619e8b040e5894c1bbd7980e48d80137acb4e985b4a8c38b13615"
+    },
+    {
+      "ko": "낮은 마나",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6rH90ZGJk%3D",
+      "sha256": "98225655d3e611257883b706043328447f8ffb93c8dfcf44073b11d02dd9c8e7"
+    },
+    {
+      "ko": "불경한 힘",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c8c245d049ddcc70c89b1acd164cac90513c94ec83bd9b9c51dcef612256f869",
+      "sha256": "c8c245d049ddcc70c89b1acd164cac90513c94ec83bd9b9c51dcef612256f869"
+    },
+    {
+      "ko": "희생",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGlC%2BIREJEWPg%3D%3D",
+      "sha256": "04505e8122dad4207b15ad7965c43685216c8f4a1f2c93c37707fdb25ee0c269"
+    },
+    {
+      "ko": "재충전",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceXOvUbHpkHPKI%3D",
+      "sha256": "9dcd15c609f4f0dd59ed4e096e866b063dd5019f9886df72c8548f4f79fa0d72"
+    },
+    {
+      "ko": "일촉즉발",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e616cd64d5a3ac4adabdc4e52285172de5859fe297636d5ad25880ce7dd2971b",
+      "sha256": "e616cd64d5a3ac4adabdc4e52285172de5859fe297636d5ad25880ce7dd2971b"
+    },
+    {
+      "ko": "스킬 속도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGvAfwUJYgQPqM%3D",
+      "sha256": "66d33bcc63ac3580b22b77ea0be2d57bea7242657257c89298a6b5fc678d8328"
+    },
+    {
+      "ko": "원소 상태 이상",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4e964562c4abd293ca3ff0ca4d5c6dfb82002c6b68c9bb197a09b56411164bb7",
+      "sha256": "4e964562c4abd293ca3ff0ca4d5c6dfb82002c6b68c9bb197a09b56411164bb7"
+    },
+    {
+      "ko": "해결",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/32416e8fa3b9edff2f3473012a19da17efdb18924473b737b9d076fa8f7479d4",
+      "sha256": "32416e8fa3b9edff2f3473012a19da17efdb18924473b737b9d076fa8f7479d4"
+    },
+    {
+      "ko": "흡수",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7177c4a1b7773f0b56b7a242d7b5e8f094252df9d355cda16edae39466d23c60",
+      "sha256": "7177c4a1b7773f0b56b7a242d7b5e8f094252df9d355cda16edae39466d23c60"
+    },
+    {
+      "ko": "카오스 저항 최대치",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BlEPkVA5UnPrSBH4idtZ2Sog%3D%3D",
+      "sha256": "b7ab9155fbf58d726ff9c852b049e1b96f7a484b2e80cd22dedade9c5b042cca"
+    },
+    {
+      "ko": "잔류물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChBf4ZGIw%3D",
+      "sha256": "38455a95eeab5cd983a6478c271449d721afaf6815f5818333bcfda13fbb815f"
+    },
+    {
+      "ko": "차율라의 화염",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/889c48a2dc1ddd566e9889f83fe0d4130f9e4d77d2a02137f28f5d9aa50a7cb2",
+      "sha256": "889c48a2dc1ddd566e9889f83fe0d4130f9e4d77d2a02137f28f5d9aa50a7cb2"
+    },
+    {
+      "ko": "보라색 화염",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/82fbc62baa7deee220cb0c48ed71249cdb1fcbee80824d35c9dcd1fd523f8dec",
+      "sha256": "82fbc62baa7deee220cb0c48ed71249cdb1fcbee80824d35c9dcd1fd523f8dec"
+    },
+    {
+      "ko": "카오스 저항",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/18fa5d02792619e8b040e5894c1bbd7980e48d80137acb4e985b4a8c38b13615",
+      "sha256": "18fa5d02792619e8b040e5894c1bbd7980e48d80137acb4e985b4a8c38b13615"
+    },
+    {
+      "ko": "파란 화염",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a280fd39daa48fb3997cb58ab73d24a0b7194d6fc0cf4d0126d7fc59966309ea",
+      "sha256": "a280fd39daa48fb3997cb58ab73d24a0b7194d6fc0cf4d0126d7fc59966309ea"
+    },
+    {
+      "ko": "붉은 화염",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2c841b93c58a87e92cf78d4469300ff646e7692c1d09cb5ec34ca91ff0369488",
+      "sha256": "2c841b93c58a87e92cf78d4469300ff646e7692c1d09cb5ec34ca91ff0369488"
+    },
+    {
+      "ko": "회피",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceyCeMRGZY%3D",
+      "sha256": "37378486cb681cc174087df741dc862fbc4c117d9fb7161ae55ac9bd2a69e533"
+    },
+    {
+      "ko": "감전",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGsB%2FMT",
+      "sha256": "248f97f96b11c0523012aaab94f4eb20b95f5a2de46808967940209ff4e0c48f"
+    },
+    {
+      "ko": "냉각",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGsAfwU",
+      "sha256": "e3555f4070a069ee38190681d5ec916ae00a59d5d2629c3ac458a8784e5357eb"
+    },
+    {
+      "ko": "에너지 보호막 재충전 속도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceXOvUbHpkHPKI%3D",
+      "sha256": "9dcd15c609f4f0dd59ed4e096e866b063dd5019f9886df72c8548f4f79fa0d72"
+    },
+    {
+      "ko": "발동형",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyda2AfcfE4o%3D",
+      "sha256": "983c93101640e2f5ed63638c96f99223a4966680f5a2bc4b8acd286c742b2108"
+    },
+    {
+      "ko": "장비",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyce1HfkIG50bLw%3D%3D",
+      "sha256": "a4a651e8015f20a9ac8c36791a054e0815f57cbe2b046a7855bd0cb12efc1a43"
+    },
+    {
+      "ko": "방어도",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a25d31db39dd02cdfe21c0b9b5bfc7fe8eb5a55ef557beb9a0f0092ff3d0ee6b",
+      "sha256": "a25d31db39dd02cdfe21c0b9b5bfc7fe8eb5a55ef557beb9a0f0092ff3d0ee6b"
+    },
+    {
+      "ko": "번개",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6tD%2FgMGJEbPA%3D%3D",
+      "sha256": "17f588fc6a44dc34d053aa06d86922728010e1711e4a16040fb773178cb47972"
+    },
+    {
+      "ko": "감전 지대",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGsB%2FMTE5wyKaidApg%3D",
+      "sha256": "97d8f1b9fb44da069b0524104591d38d81e85392d3f749f0b1aba94d70b4cf45"
+    },
+    {
+      "ko": "냉기",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGrBPQ%3D",
+      "sha256": "c281c123c9070399c93cd13be4030fc64c475b9d271266c422c151ef1b178024"
+    },
+    {
+      "ko": "동결",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycS2DfUCEw%3D%3D",
+      "sha256": "55177ab7a9b613e7a1938061c83627305d717f2ee85ef96577cd8086423b7edb"
+    },
+    {
+      "ko": "얼음 지대",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2ce7dfa4e44e4c2625c9e168038e62fb2f60c356cd68e743584db97b92d56949",
+      "sha256": "2ce7dfa4e44e4c2625c9e168038e62fb2f60c356cd68e743584db97b92d56949"
+    },
+    {
+      "ko": "치명타",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycG2AeQRFZkZ",
+      "sha256": "e600f69231c9ebba76ff588f8b68330ec6ec5a53e9ebe8a9998a8252dcac8178"
+    },
+    {
+      "ko": "원소",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceoDf0dGIwUN4OJAZ2bvg%3D%3D",
+      "sha256": "27a155944ebb2e1115de43d151908b5ce6787426348902ae64b2f8e28b948d75"
+    },
+    {
+      "ko": "저항",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChG%2FkLApkbOKKb",
+      "sha256": "ed052fadf011bfa6e6acbac95ab200e04d9fe80c351c00b541301bc2631f82a1"
+    },
+    {
+      "ko": "근접",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BhBPUd",
+      "sha256": "f3982d35e1e29aa1c90f2901c315c00aaa7aad1ff3f1ccaef9236c0944014f57"
+    },
+    {
+      "ko": "메타",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BhHPE%3D",
+      "sha256": "5a4c58377b11596ed452566242ccf1278c0093d9e5bf1d9ad4a5f261c2963129"
+    },
+    {
+      "ko": "에너지",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/d4bc4ae4900f12d50c7556805353e41495a509287a1a8ae21115e8bef13eee68",
+      "sha256": "d4bc4ae4900f12d50c7556805353e41495a509287a1a8ae21115e8bef13eee68"
+    },
+    {
+      "ko": "효율",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2e47b8ebcd019c2b58a1f18e27ffa2d03bb791a7b711cc8ba57ae5d257a83f9c",
+      "sha256": "2e47b8ebcd019c2b58a1f18e27ffa2d03bb791a7b711cc8ba57ae5d257a83f9c"
+    },
+    {
+      "ko": "공격",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycOwHPEbHQ%3D%3D",
+      "sha256": "1c69e3e97258186f6f24d207aa2db1c7e8fac1a1f066f72d2bf31d1066d1c2b4"
+    },
+    {
+      "ko": "능력치",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycOwHOIRFI0BPrQ%3D",
+      "sha256": "cfd4fae9519ffa57e68caa698cb1af83c33c6269eb97b45733c264baa7550507"
+    },
+    {
+      "ko": "이동 불가",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycupBf8aH5QcKKKM",
+      "sha256": "fb105685da9cb680b97f4ae384fd5fdee2080032c0b724a32107492d81187fea"
+    },
+    {
+      "ko": "연계",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0f02347eb7230b0a82fe1b24809baf389e68e5063a6e0324490c6fde945d00a2",
+      "sha256": "0f02347eb7230b0a82fe1b24809baf389e68e5063a6e0324490c6fde945d00a2"
+    },
+    {
+      "ko": "에너지 보호막 재충전",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceXOvUbHpkHPKI%3D",
+      "sha256": "9dcd15c609f4f0dd59ed4e096e866b063dd5019f9886df72c8548f4f79fa0d72"
+    },
+    {
+      "ko": "무기 세트",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydWhCeAXGKsQL7Q%3D",
+      "sha256": "a781adc9ba4ea7cf03c990856f74771f0b92f2dc788b05eb4798bfcc742f9a78"
+    },
+    {
+      "ko": "룬",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydCxBvU%3D",
+      "sha256": "3007882716b004bcb92332aaac2eff4d957c488a2423a501e0edf201604a9e57"
+    },
+    {
+      "ko": "위세",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydKrH%2FUK",
+      "sha256": "452988b633ae02035087650e907c55f4f2585e41528f84849235e68955971b7a"
+    },
+    {
+      "ko": "초과",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGxGuAZBYs2M6aGD5k%3D",
+      "sha256": "208a1d49d234464cc9394b462b820d7b2748f45f20c8ce18cb476676bc2c8cb0"
+    },
+    {
+      "ko": "산의 가르침",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/de3c3253951649d7e06cab257b7241fd340f9ea3a04bdb0937ea51f37ffe5516",
+      "sha256": "de3c3253951649d7e06cab257b7241fd340f9ea3a04bdb0937ea51f37ffe5516"
+    },
+    {
+      "ko": "지속",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGxG%2BQZH5YQPw%3D%3D",
+      "sha256": "54e2e41bf0800a6caa7a87e42bcca6a145138d22ac033d4d642416658ffd4dda"
+    },
+    {
+      "ko": "기본 유형",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/3c6b85ccaa8b4f8e9024a9573dbcd239880192c0dc7b03ef6b85a99aed2a441c",
+      "sha256": "3c6b85ccaa8b4f8e9024a9573dbcd239880192c0dc7b03ef6b85a99aed2a441c"
+    },
+    {
+      "ko": "돌 주먹",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ba7d0efca88c659a7ae5bdd37afa4f828b985a1c1755dee9f38fcb28b63bace3",
+      "sha256": "ba7d0efca88c659a7ae5bdd37afa4f828b985a1c1755dee9f38fcb28b63bace3"
+    },
+    {
+      "ko": "투사체",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydK2B%2FodFYwcN6I%3D",
+      "sha256": "bd086f4f78756126164c0464aa96dfe2dbdecc3323eb534e18d1f70058638c47"
+    },
+    {
+      "ko": "징표",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/41862482dcaa5a129fb8cec9dc69d8a02f911f8f14467e5a3e0119e2a68c0f5d",
+      "sha256": "41862482dcaa5a129fb8cec9dc69d8a02f911f8f14467e5a3e0119e2a68c0f5d"
+    },
+    {
+      "ko": "격분 충전",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGsCeIfE4s%3D",
+      "sha256": "bf53a28f9a6c5c7b577a72d2f3e291edf46f17e5cc21055678a00313d2a50f45"
+    },
+    {
+      "ko": "순풍",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/39edafd9340fd9e70625318896a8b2e1df44186a69cef801e659f85678ccacd1",
+      "sha256": "39edafd9340fd9e70625318896a8b2e1df44186a69cef801e659f85678ccacd1"
+    },
+    {
+      "ko": "소모",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/baf2d9d5fecaec8c0341e5db45d0adfc885a01dadf305dc2cb9840f9e8a17072",
+      "sha256": "baf2d9d5fecaec8c0341e5db45d0adfc885a01dadf305dc2cb9840f9e8a17072"
+    },
+    {
+      "ko": "치명타 약화",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4b74d1adbca0e4b163565cb7e9fe08a4df64ec63d591071754694e073bedaf5c",
+      "sha256": "4b74d1adbca0e4b163565cb7e9fe08a4df64ec63d591071754694e073bedaf5c"
+    },
+    {
+      "ko": "중독",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydKrAeMXGA%3D%3D",
+      "sha256": "bac6f277a67fca2cc9a81c5b6cfb21bef2872950a0eefb12d43a1ba4265cb451"
+    },
+    {
+      "ko": "강력 기절",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycqhCeYBJYwANQ%3D%3D",
+      "sha256": "a2de2e950c7405f6dd8f21d7244da119e7ca9381d759ec82fd3ae1e07dbdb53c"
+    },
+    {
+      "ko": "감속",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGoB%2Bc%3D",
+      "sha256": "e71c98daf80be3b76ad5b1f589f6964e99a23a7adce371fef526737e546adec0"
+    },
+    {
+      "ko": "정확도",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c1e4c06469f241278db6f1b1ff59f1195ff5645b4b9b7a4f45c769267720a68e",
+      "sha256": "c1e4c06469f241278db6f1b1ff59f1195ff5645b4b9b7a4f45c769267720a68e"
+    },
+    {
+      "ko": "100% 초과",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2360bd6eef68f39a260fd182f2d4d0eb6b4a1e7f60c3b26a43ef023859b8e2c3",
+      "sha256": "2360bd6eef68f39a260fd182f2d4d0eb6b4a1e7f60c3b26a43ef023859b8e2c3"
+    },
+    {
+      "ko": "희귀 및 고유",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydClGvkMDw%3D%3D",
+      "sha256": "817893df41101c1d4a860b5f153fa952f118d420f06d85adbe453e9d173a4934"
+    },
+    {
+      "ko": "약점을 드러냄",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b1b95e54362628adc6720593b2dee60bbf753a68871900ef369f4ef7a436bd29",
+      "sha256": "b1b95e54362628adc6720593b2dee60bbf753a68871900ef369f4ef7a436bd29"
+    },
+    {
+      "ko": "드러난 약점",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/b1b95e54362628adc6720593b2dee60bbf753a68871900ef369f4ef7a436bd29",
+      "sha256": "b1b95e54362628adc6720593b2dee60bbf753a68871900ef369f4ef7a436bd29"
+    },
+    {
+      "ko": "충전",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGsCeIfE4s%3D",
+      "sha256": "bf53a28f9a6c5c7b577a72d2f3e291edf46f17e5cc21055678a00313d2a50f45"
+    },
+    {
+      "ko": "발동",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyda2AfcfE4o%3D",
+      "sha256": "983c93101640e2f5ed63638c96f99223a4966680f5a2bc4b8acd286c742b2108"
+    },
+    {
+      "ko": "화염 쇄도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGxGvcd",
+      "sha256": "81ae740c6ac5b8c65a29557478bcd3b7ebf8f31841e8899c6c05d57adcddcc18"
+    },
+    {
+      "ko": "냉기 쇄도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGxGvcd",
+      "sha256": "81ae740c6ac5b8c65a29557478bcd3b7ebf8f31841e8899c6c05d57adcddcc18"
+    },
+    {
+      "ko": "번개 쇄도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGxGvcd",
+      "sha256": "81ae740c6ac5b8c65a29557478bcd3b7ebf8f31841e8899c6c05d57adcddcc18"
+    },
+    {
+      "ko": "생명력 흡수",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6tDvU0E50WMw%3D%3D",
+      "sha256": "094da5558c028cafa5b022040af4398fece704e0c6d10cf4674f8b73be44b69a"
+    },
+    {
+      "ko": "반려수",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0dea000a55aac1a1c350b3c247363694597f64b7c7f8bedc63491bc191c58d33",
+      "sha256": "0dea000a55aac1a1c350b3c247363694597f64b7c7f8bedc63491bc191c58d33"
+    },
+    {
+      "ko": "강화",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycepGP8PE4oQPw%3D%3D",
+      "sha256": "87b04dd796f17dd1cf58d47b10f0fb9b6caa736f1847779cea09dc0955811d49"
+    },
+    {
+      "ko": "고유",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydClGvkMDw%3D%3D",
+      "sha256": "817893df41101c1d4a860b5f153fa952f118d420f06d85adbe453e9d173a4934"
+    },
+    {
+      "ko": "아즈메리 혼백",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4d69bfaf9e9927fbd39f6b00ef08473cc11ebfd78f7081a1a4ef3647d9e96f68",
+      "sha256": "4d69bfaf9e9927fbd39f6b00ef08473cc11ebfd78f7081a1a4ef3647d9e96f68"
+    },
+    {
+      "ko": "사로잡힘",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydG0AeIRAqgaKLSNH4%2BZvw%3D%3D",
+      "sha256": "92fd1bb5c18c79378ccbb9fbf479e199a01f3628b6ff55cc4a4a6f5d2ee5583e"
+    },
+    {
+      "ko": "우상",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/3ba72af1f09e105363e80a74f1c617a0cf6a57af92235e2ff0b0844473847f66",
+      "sha256": "3ba72af1f09e105363e80a74f1c617a0cf6a57af92235e2ff0b0844473847f66"
+    },
+    {
+      "ko": "증강물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycOxD%2F0dGIw%3D",
+      "sha256": "d7e76a76564c6d1a454ee128ea1ba4f6c5627a89f030e65c815adc93638d7b24"
+    },
+    {
+      "ko": "야생의 품",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/aea446d1c52c4601ca876ab7672adcc0690a7ba8a57d4e104fd3fce0340b274f",
+      "sha256": "aea446d1c52c4601ca876ab7672adcc0690a7ba8a57d4e104fd3fce0340b274f"
+    },
+    {
+      "ko": "솟구치는 지대",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/ded57805bb26ccb06d7e4007905168fa789f51d179f961968f6cba09fd173ca0",
+      "sha256": "ded57805bb26ccb06d7e4007905168fa789f51d179f961968f6cba09fd173ca0"
+    },
+    {
+      "ko": "호신부",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGsCeIV",
+      "sha256": "9fafa7f53c43884f92fd32f9e1b657136da1b63805067e972dc26f7a3bf24f45"
+    },
+    {
+      "ko": "비전 쇄도",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/12abf453ed980f5a241fbf08d94e526a0b4547f0399afbd5a557d3c8ede2b325",
+      "sha256": "12abf453ed980f5a241fbf08d94e526a0b4547f0399afbd5a557d3c8ede2b325"
+    },
+    {
+      "ko": "효과",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2d6e71f8d106c0fe62517ede9c95d6beb693640d65946cd3b69639cc9c338de9",
+      "sha256": "2d6e71f8d106c0fe62517ede9c95d6beb693640d65946cd3b69639cc9c338de9"
+    },
+    {
+      "ko": "제한",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc6tBfkM",
+      "sha256": "e5fda5429e45a59cc13d5c32437134d173141a1aa7b14e3447f7fc867035e974"
+    },
+    {
+      "ko": "모든 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycalBfEfE6wMK6Kb",
+      "sha256": "86c4854dde34827f5de158b6cac5130e6052a9bdb0422c959e4fc25a513b6045"
+    },
+    {
+      "ko": "원소 주입",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceoDf0dGIwUN46GComPspGZ",
+      "sha256": "58c287c4cbe32738ed1e821d4809450a80d1adae09bf9b884594bb4e90c762be"
+    },
+    {
+      "ko": "버프",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycCxDvY%3D",
+      "sha256": "c245f4e0a77dee43c0f9cd46c4c08831444e90fe9a8ef44180e2617afac61adb"
+    },
+    {
+      "ko": "재사용 대기시간 회복 속도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycGrB%2FwcGY8bCaKLA4qZqYc%3D",
+      "sha256": "1ac9ab4bf397148a96c99f442b8ab4be09a387d9a280af8ace45b668aefc4ac3"
+    },
+    {
+      "ko": "디버프",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycahCuUeEA%3D%3D",
+      "sha256": "9e464b39b2b2cb78e34a7373d1967277f2f87866008aef9ddd2773ec16d550a5"
+    },
+    {
+      "ko": "감속 강도",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/2eadd7c25a029cb545b82077f69ca62fa3d57ded54c306757021bd5a0c903997",
+      "sha256": "2eadd7c25a029cb545b82077f69ca62fa3d57ded54c306757021bd5a0c903997"
+    },
+    {
+      "ko": "연속 가능",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e2cc5ab76308e6d227d8ccf417d55194e9927ed8cd11d3086d6fedb65d4522f6",
+      "sha256": "e2cc5ab76308e6d227d8ccf417d55194e9927ed8cd11d3086d6fedb65d4522f6"
+    },
+    {
+      "ko": "메아리",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e2cc5ab76308e6d227d8ccf417d55194e9927ed8cd11d3086d6fedb65d4522f6",
+      "sha256": "e2cc5ab76308e6d227d8ccf417d55194e9927ed8cd11d3086d6fedb65d4522f6"
+    },
+    {
+      "ko": "반복 가능",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChGPUZAg%3D%3D",
+      "sha256": "f1288f53c5cb2520a91955c19ace9934976cef91a2cb286669e20e4deda446f8"
+    },
+    {
+      "ko": "반복",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChGPUZAg%3D%3D",
+      "sha256": "f1288f53c5cb2520a91955c19ace9934976cef91a2cb286669e20e4deda446f8"
+    },
+    {
+      "ko": "시간의 모래",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/39a509350d7ec88acac0090ca5f3799498ce57024c8303d66751036a4c6adee1",
+      "sha256": "39a509350d7ec88acac0090ca5f3799498ce57024c8303d66751036a4c6adee1"
+    },
+    {
+      "ko": "낮은 에너지 보호막",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a9f06bd8949e966ab1a55271783004245eca4ab359284921514b4d8ef61e59a9",
+      "sha256": "a9f06bd8949e966ab1a55271783004245eca4ab359284921514b4d8ef61e59a9"
+    },
+    {
+      "ko": "지팡이",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGwCfYe",
+      "sha256": "29a18bb7321eed2ae3e8f2f1fa674c9830631e3b27be2f86da0ecdfffe9dcdf4"
+    },
+    {
+      "ko": "집중구",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycSrC%2BUL",
+      "sha256": "5a3c803ef22487a25b521a652a84a01d628cc68d9085a704f954ffe497790fbe"
+    },
+    {
+      "ko": "강타",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGoCf0%3D",
+      "sha256": "a271b32431d2502249679398a794459e1742ccb1ef8862c7507f2fbd78c02eee"
+    },
+    {
+      "ko": "기절",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGwHf4%3D",
+      "sha256": "742a6efb2a9d00fef0f950be7c8587fbfe64700a002464c45460aaa22584ff30"
+    },
+    {
+      "ko": "힘",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGwGvUWEYwd",
+      "sha256": "e0d186e9c203d4a49f77d8c7454a97306fc34bdbcd8d7fdd21c714dd0f311b48"
+    },
+    {
+      "ko": "여진",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8a5da0cba2755ba0ecc04a9cc7d6296119aba0c2365acde9520c099c52c775fa",
+      "sha256": "8a5da0cba2755ba0ecc04a9cc7d6296119aba0c2365acde9520c099c52c775fa"
+    },
+    {
+      "ko": "선대의 힘으로 증폭",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/4c33a770f460372069817b121783cf0bfb72e25aa2b672fedd896ab2fd96758e",
+      "sha256": "4c33a770f460372069817b121783cf0bfb72e25aa2b672fedd896ab2fd96758e"
+    },
+    {
+      "ko": "타쇄하는 일격",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/c4b33898cbbdadc649ce301172b9d5e649798c5b999674092c16f1ebc20ea01a",
+      "sha256": "c4b33898cbbdadc649ce301172b9d5e649798c5b999674092c16f1ebc20ea01a"
+    },
+    {
+      "ko": "소형 패시브",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/e639a06cefa6eaf6a6cc14640a12567e989109a61291cdb75e1bafae74cdaee0",
+      "sha256": "e639a06cefa6eaf6a6cc14640a12567e989109a61291cdb75e1bafae74cdaee0"
+    },
+    {
+      "ko": "파괴",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/93c194001372fd36079cd4163cd7e186af488a9b638769f0f67b418f23975a3f",
+      "sha256": "93c194001372fd36079cd4163cd7e186af488a9b638769f0f67b418f23975a3f"
+    },
+    {
+      "ko": "방어구",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/a25d31db39dd02cdfe21c0b9b5bfc7fe8eb5a55ef557beb9a0f0092ff3d0ee6b",
+      "sha256": "a25d31db39dd02cdfe21c0b9b5bfc7fe8eb5a55ef557beb9a0f0092ff3d0ee6b"
+    },
+    {
+      "ko": "함성",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydWlGvMKDw%3D%3D",
+      "sha256": "ecb6c457089349e3b0534c966dca284897f293c5c177922bed4d9cfb02bca77e"
+    },
+    {
+      "ko": "토템",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydarHPUV",
+      "sha256": "d70b17259276e5b885432149673146516070014a74079c6a50b427be9df68bee"
+    },
+    {
+      "ko": "막기",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6a08b1fff2c7a30cee872b1e63bc2a4a5b410d6185f66da1ec564ad4a3d1f15f",
+      "sha256": "6a08b1fff2c7a30cee872b1e63bc2a4a5b410d6185f66da1ec564ad4a3d1f15f"
+    },
+    {
+      "ko": "명중 피해",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycqtHA%3D%3D",
+      "sha256": "076b26f9e5b76b286302d5683837957246056064e4493c3a93794a19d4014bfa"
+    },
+    {
+      "ko": "방어구 파괴",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/93c194001372fd36079cd4163cd7e186af488a9b638769f0f67b418f23975a3f",
+      "sha256": "93c194001372fd36079cd4163cd7e186af488a9b638769f0f67b418f23975a3f"
+    },
+    {
+      "ko": "완전히 파괴된 방어구",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/93c194001372fd36079cd4163cd7e186af488a9b638769f0f67b418f23975a3f",
+      "sha256": "93c194001372fd36079cd4163cd7e186af488a9b638769f0f67b418f23975a3f"
+    },
+    {
+      "ko": "방어도 0 미만까지 적의 방어구를 파괴",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/60b82817e46be0b2293a65036275350134565978b9f2b87c6e96a61378b269f8",
+      "sha256": "60b82817e46be0b2293a65036275350134565978b9f2b87c6e96a61378b269f8"
+    },
+    {
+      "ko": "비취",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/96a58b0ccaf9d628eff8260814dccac32efd55c2308c07d33b431e509e1660f6",
+      "sha256": "96a58b0ccaf9d628eff8260814dccac32efd55c2308c07d33b431e509e1660f6"
+    },
+    {
+      "ko": "시신",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/8663f751ec4af1be423ee5bcd3e8d3cd0ce039f263d8ec40888ef7b1b0c89e42",
+      "sha256": "8663f751ec4af1be423ee5bcd3e8d3cd0ce039f263d8ec40888ef7b1b0c89e42"
+    },
+    {
+      "ko": "피격",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycqtHA%3D%3D",
+      "sha256": "076b26f9e5b76b286302d5683837957246056064e4493c3a93794a19d4014bfa"
+    },
+    {
+      "ko": "방패",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGsAfUUEg%3D%3D",
+      "sha256": "a7329e11a73b7b8f7c4a1317ef49864d19edba8d4ee484ee1decc4bbb4a3e990"
+    },
+    {
+      "ko": "막아낼",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6a08b1fff2c7a30cee872b1e63bc2a4a5b410d6185f66da1ec564ad4a3d1f15f",
+      "sha256": "6a08b1fff2c7a30cee872b1e63bc2a4a5b410d6185f66da1ec564ad4a3d1f15f"
+    },
+    {
+      "ko": "화염 저항",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChG%2FkLApkbOKKb",
+      "sha256": "ed052fadf011bfa6e6acbac95ab200e04d9fe80c351c00b541301bc2631f82a1"
+    },
+    {
+      "ko": "냉기 및 번개 저항",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydChG%2FkLApkbOKKb",
+      "sha256": "ed052fadf011bfa6e6acbac95ab200e04d9fe80c351c00b541301bc2631f82a1"
+    },
+    {
+      "ko": "화염 저항 최대치",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BlEPkVA5UnPrSBH4idtZ2Sog%3D%3D",
+      "sha256": "b7ab9155fbf58d726ff9c852b049e1b96f7a484b2e80cd22dedade9c5b042cca"
+    },
+    {
+      "ko": "일반",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycuwDf0qF4ocL74%3D",
+      "sha256": "546fe149afa705f56aaaa952d03392b15f2c3cf2d369b5222978926261ae3d7a"
+    },
+    {
+      "ko": "영광",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycWoB%2BIB",
+      "sha256": "1859a742bd490cfbdc798e1a47bb41b6930b4891f1c32b888c3192b6416e257a"
+    },
+    {
+      "ko": "가시",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydasB%2BIWBQ%3D%3D",
+      "sha256": "7673e5ff04cfdf62331506263b47496a16355e62e216c60b10c5a92f10abbc17"
+    },
+    {
+      "ko": "피해를 주는 상태 이상",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1c7731e68779fd8b54d1717e4586b60843b6d840e043bb899adf107327b09537",
+      "sha256": "1c7731e68779fd8b54d1717e4586b60843b6d840e043bb899adf107327b09537"
+    },
+    {
+      "ko": "영향을 받지 않음",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydeqCfYeE5sBPqM%3D",
+      "sha256": "81c5a5fa7a906026575f810eb0dae29673c6729bf8de96f3dbf76fb5c8eb16d2"
+    },
+    {
+      "ko": "깃발",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/abef0e5711f2bd982267f1129efa4898146492b7f6c8f510705e7b00484afbc0",
+      "sha256": "abef0e5711f2bd982267f1129efa4898146492b7f6c8f510705e7b00484afbc0"
+    },
+    {
+      "ko": "고정",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydKtBv4dEg%3D%3D",
+      "sha256": "8d31f467b5c4b851c58ab72647cc43141e6723e2ba0a605cc9bf9c1a65f1bc05"
+    },
+    {
+      "ko": "유지형",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydKhGuMRBYwQNbM%3D",
+      "sha256": "a7ee84ff752d348a034b0696982dd0d16aeb2531fe01b0db3f8dc9142e33b7ae"
+    },
+    {
+      "ko": "튕겨내기",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/770e8668753b08ff993f858a785dfc501ba61390ac0a001268048679ad73949c",
+      "sha256": "770e8668753b08ff993f858a785dfc501ba61390ac0a001268048679ad73949c"
+    },
+    {
+      "ko": "상태 이상 한계치",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/6d5fa434fad4a1890ffe1ae86517aa90909b61d8bb93243308e93cc7d0c44da5",
+      "sha256": "6d5fa434fad4a1890ffe1ae86517aa90909b61d8bb93243308e93cc7d0c44da5"
+    },
+    {
+      "ko": "제방 오라",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7a449fbe0c8f79fbedfdcf4503533dea1d9f269dee79805592b589ad2e58fe60",
+      "sha256": "7a449fbe0c8f79fbedfdcf4503533dea1d9f269dee79805592b589ad2e58fe60"
+    },
+    {
+      "ko": "낮은 생명력",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/0f8adcd3595cb2f568de9eda927e49221fe41e3389efe0ab126e4dd3f037e8ab",
+      "sha256": "0f8adcd3595cb2f568de9eda927e49221fe41e3389efe0ab126e4dd3f037e8ab"
+    },
+    {
+      "ko": "마무리 타격",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/9ebed9220396f012e9b79f6f8175c295ec66a9842688bc512899416d3d5423b5",
+      "sha256": "9ebed9220396f012e9b79f6f8175c295ec66a9842688bc512899416d3d5423b5"
+    },
+    {
+      "ko": "대량 학살 타격",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/604ba2e4f39487f5ff59c7e46b49255cafe84f47d50bead1e693a649ceb99ffc",
+      "sha256": "604ba2e4f39487f5ff59c7e46b49255cafe84f47d50bead1e693a649ceb99ffc"
+    },
+    {
+      "ko": "집중",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7efe185048171a17ca0cef1b8710d9b81609f0ef6be7b05f596feab58e0ac783",
+      "sha256": "7efe185048171a17ca0cef1b8710d9b81609f0ef6be7b05f596feab58e0ac783"
+    },
+    {
+      "ko": "무기 세트 패시브 스킬 포인트",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydWhCeAXGKsQL5eJH4%2BVrZukuu2iL4AcQoj8Aw%3D%3D",
+      "sha256": "58491c742eb61fcdec3cd4b71d0114726426a629fea61d1298707ee2e020fac3"
+    },
+    {
+      "ko": "퀄리티",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydOxCfwRAoE%3D",
+      "sha256": "7dc00c93fbd1200ab9b88c59b649d9a5f9349cf91c5b28e1002c1160f8522ab3"
+    },
+    {
+      "ko": "민첩",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycahEOQdBJEBIg%3D%3D",
+      "sha256": "18785286002826babdcaf97c2ba7845918c145ae8da9ee60d437e2d1bb08b5c4"
+    },
+    {
+      "ko": "지능",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnycuqHPUUGpESPqmLCQ%3D%3D",
+      "sha256": "d41380a528e3fc7ef2e6f9fb811da2b7bbac84d4e1921a7d5f05a2018cecaf85"
+    },
+    {
+      "ko": "연결",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/1a2746e122935796fdb227ca456c4a2f893a7398a53b5ba1480f61bbdeb7c7c1",
+      "sha256": "1a2746e122935796fdb227ca456c4a2f893a7398a53b5ba1480f61bbdeb7c7c1"
+    },
+    {
+      "ko": "보조 젬",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGxGOAXBIwyPqo%3D",
+      "sha256": "2039bf9b3c2d145fbaf633bcf52313811c6ec6b933f9515cb1798c51cb3ef7a8"
+    },
+    {
+      "ko": "냉기 저항 최대치",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BlEPkVA5UnPrSBH4idtZ2Sog%3D%3D",
+      "sha256": "b7ab9155fbf58d726ff9c852b049e1b96f7a484b2e80cd22dedade9c5b042cca"
+    },
+    {
+      "ko": "번개 저항 최대치",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BlEPkVA5UnPrSBH4idtZ2Sog%3D%3D",
+      "sha256": "b7ab9155fbf58d726ff9c852b049e1b96f7a484b2e80cd22dedade9c5b042cca"
+    },
+    {
+      "ko": "가지 않은 길",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/29b8ff19207a04f95d7bf14a2cff9b98774b5785c271a01081d0bc6f889007ea",
+      "sha256": "29b8ff19207a04f95d7bf14a2cff9b98774b5785c271a01081d0bc6f889007ea"
+    },
+    {
+      "ko": "불운",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydeqBOUbHYE%3D",
+      "sha256": "e94968719e061096656f347b222b9b51be50dae50c5508da1d68c7d49eae968c"
+    },
+    {
+      "ko": "피할 수 없는 치명타 명중",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/7af2066813751e23a9d2234ced143ea22cd7032fcf75a18a904af16dc1ced59e",
+      "sha256": "7af2066813751e23a9d2234ced143ea22cd7032fcf75a18a904af16dc1ced59e"
+    },
+    {
+      "ko": "격노",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydClD%2FU%3D",
+      "sha256": "5e8a9f93525a8d2c29b41c4f088f75bb7266fc86e07924b5a5a6c810a7cd5398"
+    },
+    {
+      "ko": "노출",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyce8GP8LA4oQ",
+      "sha256": "5ed5e16b36ddd12826737032493ee76780ed42d1baab5beb342253f2a2aaefb4"
+    },
+    {
+      "ko": "원소 피해 유형",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyceoDf0dGIwUN4OJAZ2bvg%3D%3D",
+      "sha256": "27a155944ebb2e1115de43d151908b5ce6787426348902ae64b2f8e28b948d75"
+    },
+    {
+      "ko": "적응",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_KeywordPopups_hover/78ab83151f378f98d509498406d9a17e4a9a47f2699669afdf3d1eaf86cc8e06",
+      "sha256": "78ab83151f378f98d509498406d9a17e4a9a47f2699669afdf3d1eaf86cc8e06"
+    },
+    {
+      "ko": "결속",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnydGsCf0ZGLcbN76lA5iP",
+      "sha256": "6bbbc594ff9327c99f156961bd273ffc5c161a439df65e766a09fe1ee4c9fc34"
+    }
+  ],
+  "grants": [
+    {
+      "owner": "ASC05",
+      "ko": "악마 형상",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwAGxi%2B2qLv8KGw%3D%3D",
+      "sha256": "5691b310762af7389e0298dbe8ae6dd79dadd944bf046b2630d6268980a977ba"
+    },
+    {
+      "owner": "ASC05",
+      "ko": "지옥불 사냥개 소환",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/7d153121a74bf3986039f31e221170729262a98ba350e94d21154329ef582ce8",
+      "sha256": "7d153121a74bf3986039f31e221170729262a98ba350e94d21154329ef582ce8"
+    },
+    {
+      "owner": "ASC06",
+      "ko": "생명 잔류물",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/4467f0fa80d6bf444762bd23a42e2f66247a2c11002ca0ee786c2babc7ffb037",
+      "sha256": "4467f0fa80d6bf444762bd23a42e2f66247a2c11002ca0ee786c2babc7ffb037"
+    },
+    {
+      "owner": "ASC09",
+      "ko": "균열 속으로",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwAy6ku2QAPU6BJ0UOK8%3D",
+      "sha256": "da85f2d76270289fd107049ea3ab14f17668ecd8a7fbc01bdacd704176911988"
+    },
+    {
+      "owner": "ASC09",
+      "ko": "공허 환상",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBO7j%2BaNBPwNBZEaNQ%3D%3D",
+      "sha256": "994d0b03251c0d91307f2870710501bd754ef7b91307fd87f2beccb6a963d1b5"
+    },
+    {
+      "owner": "ASC09",
+      "ko": "아콘 오브 차율라",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/b9061d6725b3bcda0eb57d46867ed2fe2bb1b5c4f3c5113496e7d26fe20e8792",
+      "sha256": "b9061d6725b3bcda0eb57d46867ed2fe2bb1b5c4f3c5113496e7d26fe20e8792"
+    },
+    {
+      "owner": "ASC10",
+      "ko": "족쇄 풀린 화신",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/03c14d65c4b226decf15d2d80e557047e340f8a3cfbe36077f85ba01e72e8f10",
+      "sha256": "03c14d65c4b226decf15d2d80e557047e340f8a3cfbe36077f85ba01e72e8f10"
+    },
+    {
+      "owner": "ASC10",
+      "ko": "원소 표현",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/bad09fda4c180ce41e6b6d3e7936880a239d3d1d058c9dfb74e55a346f6aea63",
+      "sha256": "bad09fda4c180ce41e6b6d3e7936880a239d3d1d058c9dfb74e55a346f6aea63"
+    },
+    {
+      "owner": "ASC10",
+      "ko": "명상",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/e5cb605ebc1120234ce237ed78355f1c7b94d668512d1bc7b708d232601185e4",
+      "sha256": "e5cb605ebc1120234ce237ed78355f1c7b94d668512d1bc7b708d232601185e4"
+    },
+    {
+      "owner": "ASC11",
+      "ko": "공허의 집중",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwA27iu6rH9YXFY0G",
+      "sha256": "e53d629d5e698121dd350b69e13b23d516a585e208d2d1419d11e686cfaea650"
+    },
+    {
+      "owner": "ASC11",
+      "ko": "공허의 공명",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwA27iu6rH8IdBZcbOqmLCQ%3D%3D",
+      "sha256": "8701938c1db558fc6f591379df970811bd4657505fd67f9cfe5f039c83cbf77e"
+    },
+    {
+      "owner": "ASC11",
+      "ko": "공허의 형상",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwA27iu6rH9YXBJU%3D",
+      "sha256": "8fe47e2c989ecbd39f118fae3afa3199206e1714c3ebbf5fa1a768afae420ca9"
+    },
+    {
+      "owner": "ASC12",
+      "ko": "신기루 명사수",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwAi9lOOjDdQdF5wQIqI%3D",
+      "sha256": "7a494609dbab9b58330b70f663c6d8c8cb063975f1889a371baa5937d8232162"
+    },
+    {
+      "owner": "ASC12",
+      "ko": "지정 사격",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwAixkuOADfEcE4EQFqaaB48%3D",
+      "sha256": "f69b3fd8b955eb98697eed4bfad0573b02440369dc71679ed110d0bedfd7a751"
+    },
+    {
+      "owner": "ASC13",
+      "ko": "폭발성 혼합물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwASnheeqDPEWFYEwI7eEA4%2BVrZu0vuqtLLMHQonm",
+      "sha256": "9ab6fad0fa67c0e6e9640e89255fdfb01449a3b76ce088fabe689a0144d0b722"
+    },
+    {
+      "owner": "ASC13",
+      "ko": "산산조각의 혼합물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwASnheeqDPEWFYEmM6acGJmOspCQkuugIL8QX4%2FnHg%3D%3D",
+      "sha256": "5d09f59d0dca162ebdefbcb22691764b497a3d3cb02138bbf28c3207ae438df0"
+    },
+    {
+      "owner": "ASC13",
+      "ko": "전격의 혼합물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwASnheeqDPEWFYEzLquFBZKdr5eZtsehLbMcSJLhHyY%3D",
+      "sha256": "5f5bb2128641b162a190d3a8168e0c1f51644d1311614a57477a001a3f48fb76"
+    },
+    {
+      "owner": "ASC13",
+      "ko": "산성 혼합물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwASnheeqDPEWFYElNK6bA5KTro20vuqtLLMHQonm",
+      "sha256": "9940b9736141e0d0433c7831ec5383476ed048b4db1af183b3b619d9055c34a8"
+    },
+    {
+      "owner": "ASC13",
+      "ko": "출혈의 혼합물",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwASnheeqDPEWFYE3N6KNCJWSvL2Yv%2BehIKQaRIg%3D",
+      "sha256": "3d524df1ca8bee8c323daa21c050df7466424204cb257f20a84e4d9446680e48"
+    },
+    {
+      "owner": "ASC14",
+      "ko": "원소 쇄도",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/d25c7b0113ed47547e1a427f9dc358c6e87fe2eb41490217328be4b9077720bd",
+      "sha256": "d25c7b0113ed47547e1a427f9dc358c6e87fe2eb41490217328be4b9077720bd"
+    },
+    {
+      "owner": "ASC15",
+      "ko": "혈기 쇄도",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBO9kOugO%2BQZG4gQP6I%3D",
+      "sha256": "6be06abf8d95b2e6a0e41edd8963407e7e691b0a1f15dc6def7a6cf03b626b7d"
+    },
+    {
+      "owner": "ASC15",
+      "ko": "야생 보호자",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBK9iuaUGv8ME5sBNLU%3D",
+      "sha256": "65a9c5a536e7e91ab894576e4c6187ff38bb1e037aaef083e4e2abbea5d0b64b"
+    },
+    {
+      "owner": "ASC15",
+      "ko": "원시 하사품",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBWmj%2B%2BlBNIXA5YBIg%3D%3D",
+      "sha256": "da45420ab951e420a5cb7d8cb2c809d2cd843a7a160b06621526bd0bbddbfbb5"
+    },
+    {
+      "owner": "ASC16",
+      "ko": "피 종기",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/8c8ecd58dc3778764c4d8b03a02ad47531ca8f93800018a31548305e2cb958cd",
+      "sha256": "8c8ecd58dc3778764c4d8b03a02ad47531ca8f93800018a31548305e2cb958cd"
+    },
+    {
+      "owner": "ASC16",
+      "ko": "의식 희생",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBe9kvelBMMZFYocPa6LCQ%3D%3D",
+      "sha256": "6743e22f32c0aa49af25dfd44f863faacaa3a1fdc6f4a003188b72c1a279f3ac"
+    },
+    {
+      "owner": "ASC16",
+      "ko": "여왕의 행진",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBShg%2BeqG8AKGZsQKLSBA5Kuvo2So%2FKvN7kcRQ%3D%3D",
+      "sha256": "3a15028b483828a0355de799926ab5954d980a3d9553f7c7860bc6ee15fc7b0f"
+    },
+    {
+      "owner": "ASC17",
+      "ko": "원소 폭풍",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/4c21fb72639ec326ee3c7a9870028fe83bc415d154db363720d3b187eaae6ae8",
+      "sha256": "4c21fb72639ec326ee3c7a9870028fe83bc415d154db363720d3b187eaae6ae8"
+    },
+    {
+      "owner": "ASC18",
+      "ko": "시간의 균열",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBGxi%2FKrGvEUJJETLw%3D%3D",
+      "sha256": "710d0cb8ff56e63c6fa5472c634a1789b36b9b705d1ef18922a16b4c23b1a83e"
+    },
+    {
+      "owner": "ASC18",
+      "ko": "시간 동결",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBG9i%2BeCGvUdDJ0%3D",
+      "sha256": "befce9f2437bfe0ad3ff86c2bb9987d940bd6d8b9ae4dcca47d2a036eed08a31"
+    },
+    {
+      "owner": "ASC18",
+      "ko": "피할 수 없는 고뇌",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwAy6g%2FStHPEaGp00PKiGFQ%3D%3D",
+      "sha256": "cc2db8ef00719a5a152e533aecb54e0f4d08a8a17ac4a20e44d891cfbfb288c3"
+    },
+    {
+      "owner": "ASC18",
+      "ko": "시간 단절",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBG9i%2BeXBvEI",
+      "sha256": "23ece032959a3d0958b4932deaaa7d7f162ba723442edd8db17115945118eba8"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "최후의 신기루 나비라",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/90591b0728b3e0459f27f941892980633dbe57f422df9c3e8cb66bcd3a85e031",
+      "sha256": "90591b0728b3e0459f27f941892980633dbe57f422df9c3e8cb66bcd3a85e031"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "더럽혀진 사막 켈라리",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/f5b750858a550876e4f52191757e3c9c33143679c06ff31d0ed5c7e1f25d6218",
+      "sha256": "f5b750858a550876e4f52191757e3c9c33143679c06ff31d0ed5c7e1f25d6218"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "불타는 검 루잔",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/c65160a29c9d43c498fda8b9f50120f7061f2e42770a8d0ae1c676db8f55a4d6",
+      "sha256": "c65160a29c9d43c498fda8b9f50120f7061f2e42770a8d0ae1c676db8f55a4d6"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "나비라의 파열",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/b7c6b56ad47b398df61a4f4f72b1ae10c654be608da99b31677f133b32de66c8",
+      "sha256": "b7c6b56ad47b398df61a4f4f72b1ae10c654be608da99b31677f133b32de66c8"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "나비라의 우물",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/98fecffb21f5d1946ea22312d331ad4ad374689fe0cfb3112b32d1cd14b9779d",
+      "sha256": "98fecffb21f5d1946ea22312d331ad4ad374689fe0cfb3112b32d1cd14b9779d"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "나비라의 오아시스",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/084c0194f428b2bd2d44f097ddc6df82ce79c8aca199da7ca5d1b7dcf8110bc6",
+      "sha256": "084c0194f428b2bd2d44f097ddc6df82ce79c8aca199da7ca5d1b7dcf8110bc6"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "켈라리의 기만",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/9404ef308f024fc60a356b492eb934d125252b29114aa83a88dbfab186deed8c",
+      "sha256": "9404ef308f024fc60a356b492eb934d125252b29114aa83a88dbfab186deed8c"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "켈라리의 심판",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/9db2b93d7387048c5cc6f8c9058ecc5ebf86fc5fd834827beca412e8277a1525",
+      "sha256": "9db2b93d7387048c5cc6f8c9058ecc5ebf86fc5fd834827beca412e8277a1525"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "켈라리의 악담",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/ba2dab3fa83c13a729876e8703199692e8b895116b2212d124098a98a9685bb6",
+      "sha256": "ba2dab3fa83c13a729876e8703199692e8b895116b2212d124098a98a9685bb6"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "루잔의 덫",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/0fc5e6100f3b27dcf34171b3628ed4a171211bc40539d89684fd6edf68ee6789",
+      "sha256": "0fc5e6100f3b27dcf34171b3628ed4a171211bc40539d89684fd6edf68ee6789"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "루잔의 선고",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/d7329e7f9f82a47e969cdeb1d74418ed3a2afef5b1480116768d636034912471",
+      "sha256": "d7329e7f9f82a47e969cdeb1d74418ed3a2afef5b1480116768d636034912471"
+    },
+    {
+      "owner": "ASC19",
+      "ko": "루잔의 광분",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/16f27f3abcf745696a6a6216cf1a97f71d9f5104a578953882eff2c708ff7a5a",
+      "sha256": "16f27f3abcf745696a6a6216cf1a97f71d9f5104a578953882eff2c708ff7a5a"
+    },
+    {
+      "owner": "ASC21",
+      "ko": "비취에 갇힘",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/74bb9cb57808bc9a513adde1305b983d66845b1850b35bd8709852641347bff0",
+      "sha256": "74bb9cb57808bc9a513adde1305b983d66845b1850b35bd8709852641347bff0"
+    },
+    {
+      "owner": "ASC21",
+      "ko": "선대의 혼백",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/9863aed33d305687879f9bd0e75cb3d15df141fe479ae61e39f21e38297dfbec",
+      "sha256": "9863aed33d305687879f9bd0e75cb3d15df141fe479ae61e39f21e38297dfbec"
+    },
+    {
+      "owner": "ASC22",
+      "ko": "명중 시 화염 주문",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/0177fadc0cb73bb510e4d98194134f7e418a1b1c4afb4caa867ff174d56b88bf",
+      "sha256": "0177fadc0cb73bb510e4d98194134f7e418a1b1c4afb4caa867ff174d56b88bf"
+    },
+    {
+      "owner": "ASC22",
+      "ko": "무기 현현",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwAi1iOuiDeMMIZ0UK6iG",
+      "sha256": "d53aeacec49a5061810cd82b17a02d313807dcd67245dd5a94ed37839cb5535e"
+    },
+    {
+      "owner": "ASC22",
+      "ko": "무기 담금질",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBGxi%2FKhGscdF4gaNQ%3D%3D",
+      "sha256": "8d5a7fccf4a9ff4e73b01dc79ec2ddc57a66518ce001315c9e818341d266fc77"
+    },
+    {
+      "owner": "ASC23",
+      "ko": "지원 사격",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBahlvKrGuQRGJ8zMrWN",
+      "sha256": "9e41c6501aca8eced0a17aeea46f437d76c135f9693e20e7711f8ea0d5f7c30f"
+    },
+    {
+      "owner": "ASC24",
+      "ko": "마술의 수호",
+      "url": "https://poe2db.tw/kr/hover?s=LZ4ujEwczHwfJNxCqLuvvOSwBa7lOGhGukvF4oR",
+      "sha256": "7689a9c4d22bfcdda13ffe66517c46dc902263b3c5167de0ce2a0b74cbbbf90c"
+    },
+    {
+      "owner": "ASC25",
+      "ko": "고결한 방어막",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/8fdca509bbce36dba06fcc5e16b59d67634c4efa0c21221e013d8ae377dcffdb",
+      "sha256": "8fdca509bbce36dba06fcc5e16b59d67634c4efa0c21221e013d8ae377dcffdb"
+    },
+    {
+      "owner": "ASC26",
+      "ko": "취약성의 순간",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/d77c7beeb2f15e5355cba49bf151c730593c4ed45759cd2e77a794e98bf3e7ea",
+      "sha256": "d77c7beeb2f15e5355cba49bf151c730593c4ed45759cd2e77a794e98bf3e7ea"
+    },
+    {
+      "owner": "ASC26",
+      "ko": "운명 정렬",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/7922628c52a60e5c8fb75815e90c686d200c9db1d702eaee1e37145ecc2208dc",
+      "sha256": "7922628c52a60e5c8fb75815e90c686d200c9db1d702eaee1e37145ecc2208dc"
+    },
+    {
+      "owner": "ASC27",
+      "ko": "종말",
+      "url": "https://cdn.poe2db.tw/cache2/kr/Poe_Data_GemEffects_hover/92753157e1a5f08ce1908c97d811a5dfa9c359ac38b383a1eb453996acc734b4",
+      "sha256": "92753157e1a5f08ce1908c97d811a5dfa9c359ac38b383a1eb453996acc734b4"
+    }
+  ]
+}

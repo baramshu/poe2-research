@@ -19,7 +19,8 @@ function buildIndex(d){
  const mediaByName=new Map([...d.catalog,...d.db_catalog,...d.uniques,...d.cultivated].filter(x=>imageState.imageUrl(d,x.id)).map(x=>[x.en,imageState.imageUrl(d,x.id)]));
  for(const n of index)if(n.external){n.stage='db';n.image=n.image||mediaByName.get(n.en)||'';}
  if(d.passive_tree)for(const x of d.passive_tree.nodes){
-  add({id:x.id,sources:[d.passive_tree.source],checked_at:d.passive_tree.checked_at},x.ascendancy?'전직 패시브':'트리 패시브',x.ko,x.en,[x.stats,x.keywords,x.kind,x.ascendancy,x.class,x.node_id,x.hash],x.stats.join(' · ')||x.kind,'공식 트리 '+d.passive_tree.version);
+  const current=x.ascendancy_current,label=current?(current.removed?'공식 1.0 삭제':current.basis==='changed'?'공식 1.0 변경 적용':'1.0 적용 · 0.5 기본 효과 유지'):'공식 트리 '+d.passive_tree.version;
+  add({id:x.id,sources:current?.sources||[d.passive_tree.source],checked_at:current?.checked_at||d.passive_tree.checked_at},x.ascendancy?'전직 패시브':'트리 패시브',x.ko,x.en,[x.stats,x.stats_ko,x.keywords,x.kind,x.ascendancy,x.class,x.node_id,x.hash],current?.removed?'공식 1.0에서 삭제된 전직 노드':(current?x.stats_ko:x.stats).join(' · ')||x.kind,label);
   Object.assign(index.at(-1),{external:true,url:'https://poe2db.tw/us/passive-skill-tree/',stage:'tree',sprite:x.sprite,treeNode:{hash:x.hash,id:x.node_id,kind:x.kind,ascendancy:x.ascendancy,class:x.class,stats:x.stats,connections:x.connections,x:x.x,y:x.y}});
  }
  for(const n of index){if(d.image_review?.failed_urls?.some(f=>f.url===n.image))n.image='';const label=d.media?.[n.id]?.representation;if(label)n.imageLabel=label;if(!n.image&&!n.sprite)n.imageStatus=imageState.label(imageState.unavailable(d,n.id));}
