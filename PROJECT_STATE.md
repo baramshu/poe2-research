@@ -12,7 +12,7 @@
 
 ## 구조와 실행
 
-현재 효과·패치 이력: [CURRENT_EFFECTS.md](docs/CURRENT_EFFECTS.md). 공식 post/683 항목별 대조 및 비공식 한국어 전문. 원장 effect_review와 표시 변환 분리. 검사22종. 전문 수집·번역·등록은 [OFFICIAL_PATCH_NOTES.md](docs/OFFICIAL_PATCH_NOTES.md).
+현재 효과·패치 이력: [CURRENT_EFFECTS.md](docs/CURRENT_EFFECTS.md). 공식 post/683 항목별 대조 및 비공식 한국어 전문. 원장 effect_review와 표시 변환 분리. 검사23종. 전문 수집·번역·등록은 [OFFICIAL_PATCH_NOTES.md](docs/OFFICIAL_PATCH_NOTES.md). 읽기 UI·클릭 설명창은 [PATCH_READER.md](docs/PATCH_READER.md).
 
 Node.js 24 권장(22 이상), Git. 외부 패키지 의존성이나 설치 단계는 없다. 저장소 루트에서 `node scripts/run.cjs check` → `node scripts/run.cjs preview`로 재개한다. npm이 있으면 `npm run check`, `npm run preview`도 동일하다. Codex 내장 환경에는 Node만 있고 npm이 PATH에 없을 수 있다.
 

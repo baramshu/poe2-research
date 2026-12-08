@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T09:05:51.413Z",
-  "scope": "Touch scrolling isolated from bounded map panning; official central layouts for Assassin, Infiltrator and Knight share the clickable tree viewer",
+  "updated_at": "2026-12-08T15:03:13.681Z",
+  "scope": "Reference-led patch reading: sticky TOC and type filters, explicit before/after values, click entity/keyword details and full official-image hotspots",
   "superdesign_draft": "bc3245fa-18e6-4e0d-b457-6b0efc8b4c67",
-  "version": 12
+  "version": 13
 }
