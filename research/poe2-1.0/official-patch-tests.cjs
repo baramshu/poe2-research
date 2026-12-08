@@ -1,6 +1,6 @@
 const a=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path');
 const d=require('./data.json'),r=require('./fixtures/official-patch-2026-12-08.json'),n=d.patch_notes.notes.find(n=>n.id===r.note_id),hash=x=>crypto.createHash('sha256').update(x).digest('hex');
-a(n);a.equal(n.source,'S819');a.equal(n.url,'https://pathofexile2.com/community/post/683');a.equal(n.published_at,'2026-12-08T01:14:23+00:00');a.equal(n.content_sha256,r.content_sha256);a.equal(n.blocks.filter(b=>b.level===2).length,21);a.equal(n.blocks.filter(b=>b.kind==='paragraph').length,1732);
+a(n);a.equal(n.source,'S819');a.equal(n.url,'https://pathofexile2.com/community/post/683');a.equal(n.published_at,'2026-12-08T01:14:23+00:00');a.equal(n.content_sha256,r.content_sha256);a.equal(n.blocks.filter(b=>b.level===2).length,21);a.equal(n.blocks.filter(b=>b.kind==='paragraph').length,1757);
 a.equal(hash(n.blocks.map(b=>b.en||'').join('')),r.source_text_sha256,'complete official English text');a.equal(new Set(n.blocks.map(b=>b.id)).size,n.blocks.length);
 const nums=s=>(s.match(/[-+]?\d+(?:[,.]\d+)*(?:[–—-]\d+(?:[,.]\d+)*)?%?/g)||[]).sort();
 for(const b of n.blocks){if(b.en?.trim()){a(b.ko?.trim(),b.id);a.deepEqual(nums(b.ko),nums(b.en),'number retention '+b.id);a(!/⟦[TO]\d+⟧/.test(b.ko),b.id);if(b.en.length>60)a(b.ko.length>8,b.id);}a(b.translation_review||!b.en);}
@@ -12,4 +12,4 @@ const importer=require('../../scripts/import-patch-note.cjs');for(const [key,val
 const register=require('../../scripts/register-patch-note.cjs');register.validate(n);const wrong=structuredClone(n);wrong.blocks.find(b=>b.id==='O0542').ko+=' 999%';a.throws(()=>register.validate(wrong));
 const hotfix=importer.normalize({id:999,title:'1.0.0b Hotfix',type:'patch_notes',locale:'en_US',author:{staff:true,name:'GGG'},createTime:n.published_at,content:{type:'doc',content:[]}});a.equal(hotfix.version,'1.0.0b');
 const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');a(html.includes('id="patch-fulltext"'));a(html.includes('id="patch-note-config"'));a(html.includes('한국어 + English'));a(html.includes('전문 검색'));a(html.includes('공식 한국어 번역이 아닙니다'));a(!html.includes('translate.googleapis.com'));
-console.log('Official full notes: 21 sections/1732 paragraphs, all Korean text and numeric tokens, source identity, 315 matches/17 unresolved, current-effect corrections and importer rejection OK');
+console.log('Official full notes: 21 sections/1757 paragraphs, all Korean text and numeric tokens, source identity, 315 matches/17 unresolved, current-effect corrections and importer rejection OK');
