@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T15:03:13.681Z",
-  "scope": "Reference-led patch reading: sticky TOC and type filters, explicit before/after values, click entity/keyword details and full official-image hotspots",
+  "updated_at": "2026-12-08T15:43:00.565Z",
+  "scope": "Official 1.0 skill/support/unique search coverage, aliases, acquisition removals and common-rule histories",
   "superdesign_draft": "bc3245fa-18e6-4e0d-b457-6b0efc8b4c67",
-  "version": 13
+  "version": 14
 }

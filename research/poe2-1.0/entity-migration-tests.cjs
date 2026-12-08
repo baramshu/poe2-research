@@ -12,7 +12,7 @@ a(gem('Shockburst Shards').aliases.includes('Galvanic Shards'));a(gem('Galvanic 
 a(node("Beidat's Hand").stats.join(' ').includes('33%'));a(!node("Beidat's Hand").stats.join(' ').includes('25%'));
 a(node('Gore Spike').stats.join(' ').includes('Removed'));
 a(d.uniques.find(x=>x.en==='The Taming').effects_en.join(' ').includes('25–50%'));
-const index=require('./discovery.cjs').buildIndex(d);a.equal(index.filter(x=>x.patchVersion==='1.0').length,594);
+const index=require('./discovery.cjs').buildIndex({...d,official_search:undefined});a.equal(index.filter(x=>x.patchVersion==='1.0').length,594);
 a.equal(index.find(x=>x.id===gem('Stormblast Bolts').id).stage,'release');
 a(index.find(x=>x.id===gem('Stormblast Bolts').id).currentEffect.effects.some(x=>x.includes('267–632%')));
 // Historic MCP asset is independently preserved; patch-only rows have their own provenance.

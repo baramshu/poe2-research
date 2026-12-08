@@ -47,7 +47,7 @@
    if(q&&item.treeNode&&/^\d+$/.test(q)&&String(item.treeNode.hash)!==q)return null;
    if((mode==='tags'||mode==='text')&&!isGem(item))return null;
    if(options.stage&&item.stage!==options.stage)return null;
-   if(mode==='tags'&&!item.tags?.length&&item.stage!=='preview')return null;
+   if(mode==='tags'&&!item.tags?.length&&!['preview','release'].includes(item.stage))return null;
    if(selected.length&&(!isGem(item)||!(options.match==='any'?selected.some(t=>item.tags?.includes(t)):selected.every(t=>item.tags?.includes(t)))))return null;
    if(mode==='tags'&&tagGroups.some(g=>!g.some(t=>item.tags?.includes(t))))return null;
    const hay=normalize(mode==='text'?(item.keywordText??item.text):item.text),title=normalize(item.title+' '+item.en);

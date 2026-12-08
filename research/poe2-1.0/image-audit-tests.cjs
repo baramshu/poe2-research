@@ -27,7 +27,7 @@ a.equal(hash(d.claims.filter(c=>!baseline.updated_claim_ids.includes(c.id))),bas
 a.equal(hash(Object.fromEntries(d.image_review.original_media.ids.map(id=>[id,d.media[id]]))),d.image_review.original_media.sha256,'existing media evidence must remain intact');
 const index=require('./discovery.cjs').buildIndex(d),http=new Map(audit.http_checks.map(x=>[x.url,x]));
 const addedPassives=require('./fixtures/ascendancy-revision-2026-12-08.json').entries.reduce((sum,e)=>sum+(d.ascendancies.find(a=>a.id===e.id).passives?.length||0)-(e.before.passives?.length||0),0);
-a.equal(addedPassives,10);a.equal(index.length,audit.summary.search_items+addedPassives);
+a.equal(addedPassives,10);a.equal(index.length,audit.summary.search_items+addedPassives+d.official_search.entities.length+d.official_search.contexts.length);
 a.equal(audit.records.length,audit.summary.initial_missing+audit.summary.existing_broken_images);
 a.equal(new Set(audit.records.map(x=>x.id)).size,audit.records.length);
 a.equal(audit.records.filter(x=>x.result==='filled').length,d.image_review.added_media_ids.length);

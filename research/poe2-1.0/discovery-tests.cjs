@@ -16,7 +16,7 @@ const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');
 for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g))if(!m[1].includes('application/json'))new vm.Script(m[2]);
 const rendered=JSON.parse(html.match(/id="discovery-config">([\s\S]*?)<\/script>/)[1]);a.equal(rendered.items.length,index.length);a.equal(rendered.aliases.length,d.discovery_aliases.length);
 const ids=new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]));
-for(const item of index){a(item.external?item.url.startsWith('https://poe2db.tw/'):ids.has(item.id),'missing result target '+item.id);a(item.sources.every(s=>s.url.startsWith('https://')));}
+for(const item of index){a(item.external?item.url.startsWith('https://poe2db.tw/'):ids.has(item.id)||[...d.official_search.entities,...d.official_search.contexts].some(x=>x.id===item.id),'missing result target '+item.id);a(item.sources.every(s=>s.url.startsWith('https://')));}
 a.equal(index.length,new Set(index.map(x=>x.id)).size,'duplicate search targets');
 const markup=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'');
 const visualCount=(markup.match(/<img\b/g)||[]).length;a(visualCount>=569,'published image coverage must not decrease when adding images');

@@ -5,17 +5,18 @@ function project(input){
  const d=structuredClone(input);
  if(d.ascendancy_panels)Object.defineProperty(d,'_ascendancy_baseline',{value:require('./ascendancy-panels.cjs').baseline(input)});
  function walk(x){if(!x||typeof x!=='object')return;for(const k of Object.keys(x)){if(typeof x[k]==='string')x[k]=provisional(x[k]);else walk(x[k]);}}walk(d);
+ require('./official-search.cjs').apply(d);
  const entries=d.effect_review?.entries||{};
- for(const collection of ['catalog','db_catalog','gem_index','uniques','glossary','ascendancies','tree_nodes'])for(const x of collection==='tree_nodes'?d.passive_tree.nodes:d[collection]){
+ for(const collection of ['catalog','db_catalog','gem_index','uniques','glossary','ascendancies','tree_nodes','official_search'])for(const x of collection==='tree_nodes'?d.passive_tree.nodes:collection==='official_search'?(d.official_search?.entities||[]):d[collection]){
   const r=entries[x.id];if(!r)continue;x.current_effect=r;
-  if(r.authority){x.patch_1_0.label=r.authority==='official'?'1.0 공식 패치 확인 · 부분 효과':r.authority==='partial'?'1.0 공식 일부 대조':'1.0 번역 자료 · 공식 대응 미확인';x.patch_1_0.source=r.source;x.status=x.patch_1_0.label;}
+  if(r.authority){x.patch_1_0.label=r.coverage==='official-scope'?r.coverage_label:r.authority==='official'?'1.0 공식 패치 확인 · 부분 효과':r.authority==='partial'?'1.0 공식 일부 대조':'1.0 번역 자료 · 공식 대응 미확인';x.patch_1_0.source=r.source;x.status=x.patch_1_0.label;}
   if(r.current_name&&r.current_name!==x.en){x.aliases=[...new Set([...(x.aliases||[]),x.en,x.patch_1_0.legacy_name])];x.en=r.current_name;x.ko=r.current_name+' · 한국어 명칭 미확인';}
   if(collection==='uniques'&&x.en==='Killjoy'){x.requirements='요구 레벨: 45';x.base='Buckled Wraps';}
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   x.current_effect_html=effect(r,{esc});x.patch_history_html=history(r,{esc});
   if(!x.patch_1_0?.current_changes.length)continue;
   if(collection==='tree_nodes'){x.stats=r.effects;x.stats_ko=r.effects;}
-  else if(collection==='uniques'){x.effects_en=r.effects;x.effects_ko=r.effects;x.description='1.0 효과 · '+r.coverage_label;}
+  else if(collection==='uniques'){x.effects_en=r.effects_en?.length?r.effects_en:r.effects;x.effects_ko=r.effects;x.description='1.0 효과 · '+r.coverage_label;}
   else if(collection==='gem_index'){x.description=r.effects.join('\n');x.effects_en=r.effects;}
   else if(collection==='glossary'){x.definition=r.effects.join('\n');x.note=r.coverage_label;}
   else if(collection==='ascendancies')x.summary=r.effects.join('\n');
