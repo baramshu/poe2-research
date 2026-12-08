@@ -19,13 +19,13 @@
         ".superdesign/home-content.json"
       ],
       "fingerprints": {
-        ".superdesign/design-system.md": "cf9c227414a159347e7cad98483a243d9cfa27ddad091e50a7ef9e7fc8a87e3e",
+        ".superdesign/design-system.md": "a0dc5209fe63045f031bcc6bbbc2342270e309cc59df6aa307ba7e45c8f13fde",
         "research/poe2-1.0/builder-theme.css": "7562c8b938c187945106da27bdb0ea17e681e09f7815addb57346711dc056ed8",
-        "research/poe2-1.0/builder-view.cjs": "05f54832ad24c3b1e46478b4d88ba33e95e91dcd972498f9184a43c837c958a0",
-        "research/poe2-1.0/presentation.cjs": "6783f0e58c0458ee7f1444ad9a2f3caaa4eb800c45198cd2e628daefea9209d0",
-        "research/poe2-1.0/discovery.cjs": "2721c538899149d97867a2ea08f690884f602797199a3876d5a13981f8e0a450",
-        "research/poe2-1.0/search-result.js": "13e9dc5cabadd9ec0b3dd9c46e597130798a1d950676bdfdf6cee747786a0926",
-        "research/poe2-1.0/gem-keywords.cjs": "bef1eca80ffd20ce583daaf2f5fc189ef39d3e371eb3db6ad8245487e6dd719d",
+        "research/poe2-1.0/builder-view.cjs": "0fa3e5b0410fea623d94c9a19339bddd9513ab24fdaa8909fb5a39fc0d63f9e0",
+        "research/poe2-1.0/presentation.cjs": "065cac1448f7534852cb7c0e8e242fc95e808ccf3ba156253032ade551c4f6ad",
+        "research/poe2-1.0/discovery.cjs": "e196a54d6db1db528a0e478de3b15a0b92d96fc78c51f405f22a3f146a93d068",
+        "research/poe2-1.0/search-result.js": "a198ba384460f39c95ea6867dbf6aaf3a87abfee33824aec066a3fbeace919a2",
+        "research/poe2-1.0/gem-keywords.cjs": "580ab0d36fff1af1ea58e2f2058b86342db67c9f64eccae36895ef9d17ebb87b",
         "research/poe2-1.0/reading-guide.cjs": "4132574a63cb7b156f1d31afa727b747502189f1318db245845d99398f52120e",
         ".superdesign/home-content.json": "a83573f829f09bc2e91b7b66ea176303e79cff57525664ef9f7dad9bd914fb27"
       },
@@ -45,24 +45,33 @@
       ],
       "drafts": {
         "bc3245fa-18e6-4e0d-b457-6b0efc8b4c67": {
-          "title": "PoE2 Research Archive - Polished Interface",
-          "visualDirection": "compact PoE2 research archive, grouped filters and responsive cards",
-          "currentVersion": 5
+          "title": "PoE2 Research Archive - Enhanced Search with Related Builds",
+          "visualDirection": "approved compact related-resource thumbnail rows; production remains authoritative outside this component",
+          "currentVersion": 7
         }
       },
-      "updatedAt": "2026-12-06T19:30:17.175Z",
+      "updatedAt": "2026-12-08T03:02:36.551Z",
       "baselineVersion": 2,
       "implementation": {
-        "status": "deployed_and_publicly_verified",
+        "status": "implemented_pending_release",
         "scope": [
           "desktop",
-          "tablet",
           "mobile"
         ],
         "reviewDoc": "docs/DESIGN_REVIEW.md",
         "stylePath": "research/poe2-1.0/explorer-theme.css",
         "nextDesignRouting": "incremental refresh: implementation changed source fingerprints; add explorer-theme.css as targeted context",
-        "releaseCommit": "e21071e77fc883f1078c3e641fce7b20ccf988972b4bcbe28b7191daab294e19"
+        "releaseCommit": "e21071e77fc883f1078c3e641fce7b20ccf988972b4bcbe28b7191daab294e19",
+        "approvedAt": "2026-12-08 KST",
+        "files": [
+          "research/poe2-1.0/related-resources.cjs",
+          "research/poe2-1.0/related-resource-view.js",
+          "research/poe2-1.0/search-result.js",
+          "research/poe2-1.0/discovery.cjs",
+          "research/poe2-1.0/discovery-ui.js",
+          "research/poe2-1.0/explorer-theme.css"
+        ],
+        "note": "v7 is a component-layout reference. Preserve actual production shell, filters and data. Read implementation files for targeted context expansion before next design."
       }
     }
   }

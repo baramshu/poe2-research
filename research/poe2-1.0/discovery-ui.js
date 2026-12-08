@@ -27,7 +27,7 @@ function run(reset=true){if(reset)page=0;
  window.reportPageButtons('discovery',page,pages,p=>{page=p;run(false);},['discovery-top-numbers','discovery-numbers']);
  for(const b of $('discovery-results').querySelectorAll('[data-tree-node]'))b.addEventListener('click',()=>{mode='all';selected=[];kind='';$('discovery-stage').value='tree';q.value=b.dataset.treeNode;run();});
  for(const b of $('discovery-results').querySelectorAll('[data-result-tag]'))b.addEventListener('click',()=>{q.value='';mode='tags';selected=[b.dataset.resultTag];kind='';run();$('gem-tag-browser').open=true;tagButtons.find(t=>t.dataset.gemTag===b.dataset.resultTag)?.focus();});
- for(const img of $('discovery-results').querySelectorAll('img'))img.addEventListener('error',()=>{img.outerHTML='<span class="search-image-placeholder">이미지 연결 오류</span>';});
+ for(const img of $('discovery-results').querySelectorAll('img'))img.addEventListener('error',()=>{img.outerHTML=img.closest('.related-resource-thumb')?'<span class="resource-image-error">미리보기 없음</span>':'<span class="search-image-placeholder">이미지 연결 오류</span>';});
 }
 q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>run(),90);});
 expand.addEventListener('change',()=>run());

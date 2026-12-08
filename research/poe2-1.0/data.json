@@ -10515,6 +10515,76 @@
       "note": "Stacey_GGG 직원 작성. 게시 2026-12-08 10:14:23 KST. 영문 본문 전체 보존 및 한국어 비공식 자동 번역 제공. 핵심 문장20개와 숫자 누락/중복 교정. 기존 번역 관련332조항 중315개 대응 확보,17개 미확인. 전수 게임/PoB 실측·전체 젬 단계별 효과표 확보가 아님.",
       "game": "poe2",
       "version": "1.0.0"
+    },
+    {
+      "id": "S820",
+      "title": "aer0 · Ice Shot Deadeye Build Guide",
+      "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
+      "game": "poe2",
+      "version": "0.5.5",
+      "published": null,
+      "source_date": "2026-09-04",
+      "date_kind": "원문 수정일 · 최초 게시일 미확인",
+      "checked": "2026-12-08 KST",
+      "origin": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
+      "access": "PoE2 본문·버전·작성자·스킬/장비 구성 확인",
+      "note": "관련 자료 연결 근거. 빌드 성능을 독립 검증하거나 1.0 최적 빌드로 인증한 자료가 아님."
+    },
+    {
+      "id": "S821",
+      "title": "kazukitalonx · 스피릿 워커 트위스터",
+      "url": "https://poe2.infinitybuilds.gg/ko/builds/yNyA21NR-5",
+      "game": "poe2",
+      "version": "0.5",
+      "published": null,
+      "source_date": "2026-09-17",
+      "date_kind": "원문 수정일 · 최초 게시일 미확인",
+      "checked": "2026-12-08 KST",
+      "origin": "https://poe2.infinitybuilds.gg/ko/builds/yNyA21NR-5",
+      "access": "PoE2 본문·버전·작성자·스킬/장비 구성 확인",
+      "note": "관련 자료 연결 근거. 빌드 성능을 독립 검증하거나 1.0 최적 빌드로 인증한 자료가 아님."
+    },
+    {
+      "id": "S822",
+      "title": "venusonic · 코일링 볼트 젬링",
+      "url": "https://poe2.infinitybuilds.gg/ko/builds/I0DyxEvFfY",
+      "game": "poe2",
+      "version": "0.5.5",
+      "published": null,
+      "source_date": "2026-10-07",
+      "date_kind": "원문 수정일 · 최초 게시일 미확인",
+      "checked": "2026-12-08 KST",
+      "origin": "https://poe2.infinitybuilds.gg/ko/builds/I0DyxEvFfY",
+      "access": "PoE2 본문·버전·작성자·스킬/장비 구성 확인",
+      "note": "관련 자료 연결 근거. 빌드 성능을 독립 검증하거나 1.0 최적 빌드로 인증한 자료가 아님."
+    },
+    {
+      "id": "S823",
+      "title": "RHYME · 피나클 오브 파워 얼음 폭발",
+      "url": "https://poe2.infinitybuilds.gg/ko/builds/eA7GDr5wQS",
+      "game": "poe2",
+      "version": "0.5.5",
+      "published": null,
+      "source_date": "2026-09-19",
+      "date_kind": "원문 수정일 · 최초 게시일 미확인",
+      "checked": "2026-12-08 KST",
+      "origin": "https://poe2.infinitybuilds.gg/ko/builds/eA7GDr5wQS",
+      "access": "PoE2 본문·버전·작성자·스킬/장비 구성 확인",
+      "note": "관련 자료 연결 근거. 빌드 성능을 독립 검증하거나 1.0 최적 빌드로 인증한 자료가 아님."
+    },
+    {
+      "id": "S824",
+      "title": "Fubgun · Ice Shot Deadeye 엔드게임",
+      "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+      "game": "poe2",
+      "version": "1.0",
+      "published": null,
+      "source_date": "2026-12-05",
+      "date_kind": "원문 수정일 · 최초 게시일 미확인",
+      "checked": "2026-12-08 KST",
+      "origin": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+      "access": "PoE2 본문·버전·작성자·스킬/장비 구성 확인",
+      "note": "관련 자료 연결 근거. 빌드 성능을 독립 검증하거나 1.0 최적 빌드로 인증한 자료가 아님."
     }
   ],
   "claims": [
@@ -21781,6 +21851,10 @@
     {
       "date": "2026-12-08 KST",
       "summary": "GGG 공식 영문1.0 전문 반영. 비공식 한국어 전문·영문 대조·절 이동·검색·향후 버전 보관 기능 추가. 기존332조항315대응/17미확인 구분."
+    },
+    {
+      "date": "2026-12-08 KST",
+      "summary": "통합 탐색에 엔티티별 관련 빌드·공략 썸네일과 외부 검색 연결 추가. 원문 관계·버전·검수 범위 구분."
     }
   ],
   "catalog": [
@@ -371761,5 +371835,711 @@
     ],
     "limits": "대응 미확인 조항은 기존 번역 근거로 남기며 공식 확인으로 승격하지 않음. 전체 전문은 별도 제공. 공식 패치 전문은 완전한 엔티티 효과표·트리 좌표·자체 실측이 아님.",
     "source_text_sha256": "aa8a80660fb25de86b02bebcb88e415e96d781f8d32928bbeceb985c1d7a6f5d"
+  },
+  "related_resources": {
+    "schema_version": 1,
+    "checked_at": "2026-12-08 KST",
+    "limits": "관계 확인 자료이며 최고 성능 인증이 아님. 1.0 자료는 출시 전 계획, 0.5 계열은 구버전 참고. 외부 페이지는 이후 변경될 수 있음.",
+    "entries": [
+      {
+        "id": "RB001",
+        "title": "쉐도우 독 단검 · 액트 레벨링",
+        "source_id": "S786",
+        "url": "https://mobalytics.gg/poe-2/builds/shadow-daggers-league-starter",
+        "platform": "Mobalytics",
+        "creator": "GuyThatDies",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": "2026-12-07",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ViperStrike.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Viper_Strike"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "G002",
+              "DB023",
+              "gem-viper-strike"
+            ],
+            "role": "주력 스킬",
+            "reason": "독사 타격으로 중독을 공급하고 꿰뚫기를 추출하는 단검 계획",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "G001",
+              "DB035",
+              "GK0407",
+              "shroud"
+            ],
+            "role": "운용 설명",
+            "reason": "은신 진입·이탈 순서와 사용 위치를 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "DB036",
+              "db-db036"
+            ],
+            "role": "연계 스킬",
+            "reason": "단독 대상에서 영체 칼날 사용 후 독사 타격으로 연결",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "DB034",
+              "db-db034"
+            ],
+            "role": "연계 스킬",
+            "reason": "밤의 칼날을 이용한 사냥·보스 순서를 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0001"
+            ],
+            "role": "연계 스킬",
+            "reason": "초반 일반 무리 진행에 사용",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0550"
+            ],
+            "role": "보조 젬",
+            "reason": "영체 칼날의 초반 보조 선택에 포함",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB002",
+        "title": "얼음 화살 데드아이 · 액트 가이드",
+        "source_id": "S788",
+        "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide",
+        "platform": "Mobalytics",
+        "creator": "Fubgun",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": "2026-12-05",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://i.ytimg.com/vi/1etGRaQGGjM/hqdefault.jpg",
+          "kind": "video",
+          "label": "관련 영상 썸네일",
+          "source_url": "https://www.youtube.com/watch?v=1etGRaQGGjM"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0057",
+              "ice-shot"
+            ],
+            "role": "주력 스킬",
+            "reason": "얼음 화살로 전환하는 레벨 구간과 캠페인 구성을 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0035",
+              "lightning-arrow"
+            ],
+            "role": "전환 전 스킬",
+            "reason": "얼음 화살 확보 전 번개 화살로 시작",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0036"
+            ],
+            "role": "연계 스킬",
+            "reason": "초반 번개 화살과 함께 사용하는 피뢰침 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0039",
+              "snipe"
+            ],
+            "role": "연계 스킬",
+            "reason": "얼음 화살 구간의 보스용 저격 연결",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB003",
+        "title": "얼음 화살 데드아이 · 엔드게임 가이드",
+        "source_id": "S820",
+        "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
+        "platform": "Maxroll",
+        "creator": "aer0",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "0.5.5",
+        "version_note": "구버전 참고 · 1.0 적용 재검토",
+        "published_at": "2025-09-06",
+        "updated_at": "2026-09-04",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://assets-ng.maxroll.gg/wordpress/Ranger_Deadeye.webp",
+          "kind": "page",
+          "label": "원문 대표 이미지",
+          "source_url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0057",
+              "ice-shot"
+            ],
+            "role": "주력 스킬",
+            "reason": "얼음 화살 사냥 구성과 냉기 전환 운용을 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0039",
+              "snipe"
+            ],
+            "role": "연계 스킬",
+            "reason": "두 번째 무기 세트의 저격을 단일 대상에 활용",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB004",
+        "title": "석궁 액트 · 영구 결빙에서 폭발성 사격",
+        "source_id": "S789",
+        "url": "https://mobalytics.gg/poe-2/profile/bigdaddygaming/builds/0-4-bigdaddy-merc-xbow-leveling-full-guide-league-starter-to-endgame",
+        "platform": "Mobalytics",
+        "creator": "BigDaddy Gaming",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": "2026-12-07",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/BurstShotPermafrost.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Permafrost_Bolts"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0157"
+            ],
+            "role": "주력 스킬",
+            "reason": "초반 동결 공급용 주력 탄약",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0156"
+            ],
+            "role": "연계 스킬",
+            "reason": "동결된 대상에 파편 탄환으로 연결",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0175"
+            ],
+            "role": "전환 스킬",
+            "reason": "이후 탄약 전환 구성을 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0179"
+            ],
+            "role": "전환 스킬",
+            "reason": "가이드의 구명칭 Shockburst Rounds는 공식에서 Galvanic Rounds로 재명명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0168"
+            ],
+            "role": "전환 스킬",
+            "reason": "3막 이후 폭발성 사격 전환 조건을 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ],
+        "warning": "원문 일부 탄약은 구명칭 유지 · 현재 공식 명칭과 대조 필요"
+      },
+      {
+        "id": "RB005",
+        "title": "회오리바람·세계 절단 듀얼리스트 계획",
+        "source_id": "S790",
+        "url": "https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip",
+        "platform": "Mobalytics",
+        "creator": "FGKorbyn21",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": "2026-12-07",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/cyclone.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Cyclone"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "G024",
+              "DB061",
+              "gem-cyclone"
+            ],
+            "role": "주력 스킬",
+            "reason": "듀얼리스트의 회오리바람 중심 레벨링 계획",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "G027",
+              "DB065",
+              "gem-worldcutter"
+            ],
+            "role": "연계 스킬",
+            "reason": "세계 절단과의 연계·전환 계획",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U339",
+              "unique-u339"
+            ],
+            "role": "장비 후보",
+            "reason": "원문의 조건부 엔드게임 장비 후보 · 조련의 공식 확률 변경으로 재검토 필요",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U090",
+              "unique-u090"
+            ],
+            "role": "장비 후보",
+            "reason": "원소 피해 균형을 위한 장비 후보로 언급",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ],
+        "warning": "작성 중 계획 · 조련 확정 강화 전제는 공식 1.0 변경과 충돌"
+      },
+      {
+        "id": "RB006",
+        "title": "스피릿 워커 트위스터 · 장비·스킬 구성",
+        "source_id": "S821",
+        "url": "https://poe2.infinitybuilds.gg/ko/builds/yNyA21NR-5",
+        "platform": "InfinityBuilds",
+        "creator": "kazukitalonx",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "0.5",
+        "version_note": "구버전 참고 · 1.0 적용 재검토",
+        "published_at": null,
+        "updated_at": "2026-09-17",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwisterSkillIcon.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Twister"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0132"
+            ],
+            "role": "주력 스킬",
+            "reason": "트위스터 중심 엔드게임 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0133"
+            ],
+            "role": "연계 스킬",
+            "reason": "회피 후 회오리 베기 3회와 트위스터로 이어지는 순서를 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U339",
+              "unique-u339"
+            ],
+            "role": "장비 채택",
+            "reason": "장비 목록에 조련을 실제 장착한 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB007",
+        "title": "코일링 볼트 · 젬링 엔드게임",
+        "source_id": "S822",
+        "url": "https://poe2.infinitybuilds.gg/ko/builds/I0DyxEvFfY",
+        "platform": "InfinityBuilds",
+        "creator": "venusonic",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "0.5.5",
+        "version_note": "구버전 참고 · 1.0 적용 재검토",
+        "published_at": null,
+        "updated_at": "2026-10-07",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CoilOfUndoingSkill.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Coiling_Bolts"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0255"
+            ],
+            "role": "주력 스킬",
+            "reason": "코일링 볼트 중심 젬링 구성과 장비 목록",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB008",
+        "title": "피나클 오브 파워·얼음 폭발 스톰위버",
+        "source_id": "S823",
+        "url": "https://poe2.infinitybuilds.gg/ko/builds/eA7GDr5wQS",
+        "platform": "InfinityBuilds",
+        "creator": "RHYME",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "0.5.5",
+        "version_note": "구버전 참고 · 1.0 적용 재검토",
+        "published_at": null,
+        "updated_at": "2026-09-19",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://i.ytimg.com/vi/tKp-TscOUmg/hqdefault.jpg",
+          "kind": "video",
+          "label": "관련 영상 썸네일",
+          "source_url": "https://www.youtube.com/watch?v=tKp-TscOUmg"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0099"
+            ],
+            "role": "주력 스킬",
+            "reason": "얼음 폭발을 사용하는 스톰위버 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0128"
+            ],
+            "role": "연계 스킬",
+            "reason": "원소 상태 이상 시 시전 기반의 빌드 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0392"
+            ],
+            "role": "연계 스킬",
+            "reason": "힘의 정점 운용을 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U004",
+              "unique-u004"
+            ],
+            "role": "장비 채택",
+            "reason": "힘의 정점 부여 무기를 장비 목록에 채택",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U206",
+              "unique-u206"
+            ],
+            "role": "장비 채택",
+            "reason": "0.5.5 방어 구성에 황동 철갑을 채택",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB009",
+        "title": "마셜 아티스트 냉기 기름포화 빌드 후기",
+        "source_id": "S818",
+        "url": "https://reims.tistory.com/1173",
+        "platform": "블로그",
+        "creator": "레임",
+        "kind": "블로그 후기",
+        "game": "poe2",
+        "version": "0.5",
+        "version_note": "구버전 참고 · 1.0 적용 재검토",
+        "published_at": "2026-06-07",
+        "updated_at": "2026-06-07",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://i.ytimg.com/vi/__P7sAt2AO4/hqdefault.jpg",
+          "kind": "video",
+          "label": "관련 영상 썸네일",
+          "source_url": "https://www.youtube.com/watch?v=__P7sAt2AO4"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0227"
+            ],
+            "role": "주력 스킬",
+            "reason": "마셜 아티스트에서 냉기 기름포화를 사용한 후기",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "ASC11"
+            ],
+            "role": "직업 선택",
+            "reason": "스피릿 워커와 마셜 아티스트의 체감 차이를 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB010",
+        "title": "번개 화살 데드아이 · 액트 가이드",
+        "source_id": "S17",
+        "url": "https://mobalytics.gg/poe-2/builds/fubgun-deadeye-leveling",
+        "platform": "Mobalytics",
+        "creator": "Fubgun",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": "2026-12-07",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerLightningArrow.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Lightning_Arrow"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0035",
+              "lightning-arrow"
+            ],
+            "role": "주력 스킬",
+            "reason": "레인저·헌트리스 캠페인의 번개 화살 레벨링 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB011",
+        "title": "스피릿 워커 비스트 마스터 · 전환 가이드",
+        "source_id": "S23",
+        "url": "https://mobalytics.gg/poe-2/builds/spirit-walker-beast-master",
+        "platform": "Mobalytics",
+        "creator": "CaptainLance9",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "0.5.5",
+        "version_note": "구버전 참고 · 1.0 적용 재검토",
+        "published_at": null,
+        "updated_at": "2026-09-15",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TwisterSkillIcon.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Twister"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0132"
+            ],
+            "role": "전환 전 스킬",
+            "reason": "초반 트위스터 육성 후 반려수 빌드로 전환",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0133"
+            ],
+            "role": "연계 스킬",
+            "reason": "트위스터 초반 육성에 함께 사용",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U054",
+              "unique-u054"
+            ],
+            "role": "장비 채택",
+            "reason": "후반 반려수 구성에 채택하는 무기",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "ASC15"
+            ],
+            "role": "직업 선택",
+            "reason": "고유 야수 길들이기와 반려수 중심 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ]
+      },
+      {
+        "id": "RB012",
+        "title": "쉐도우 액트 전략 · 원영상",
+        "source_id": "S785",
+        "url": "https://www.youtube.com/watch?v=LB-zHwVCCEk",
+        "platform": "YouTube",
+        "creator": "GuyThatDies",
+        "kind": "영상",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": null,
+        "checked_at": "2026-12-08 KST",
+        "access": "기존 액트 분석의 영상 검수 범위 참조",
+        "thumbnail": {
+          "url": "https://i.ytimg.com/vi/LB-zHwVCCEk/hqdefault.jpg",
+          "kind": "video",
+          "label": "관련 영상 썸네일",
+          "source_url": "https://www.youtube.com/watch?v=LB-zHwVCCEk"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "G002",
+              "DB023",
+              "gem-viper-strike"
+            ],
+            "role": "영상 해설",
+            "reason": "기존 액트 분석에서 검수한 독 단검 시작 전략",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "G001",
+              "DB035",
+              "GK0407",
+              "shroud"
+            ],
+            "role": "영상 해설",
+            "reason": "은신과 단검 액트 운용의 원영상",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ],
+        "warning": "출시 전 영상 · 최신 공식 패치 적용 여부 별도 확인"
+      },
+      {
+        "id": "RB013",
+        "title": "얼음 화살 데드아이 · 엔드게임 전환",
+        "source_id": "S824",
+        "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye",
+        "platform": "Mobalytics",
+        "creator": "Fubgun",
+        "kind": "빌드 가이드",
+        "game": "poe2",
+        "version": "1.0",
+        "version_note": "출시 전 계획 · 실측 미확인",
+        "published_at": null,
+        "updated_at": "2026-12-05",
+        "checked_at": "2026-12-08 KST",
+        "access": "본문·스킬 또는 장비 구성 확인",
+        "thumbnail": {
+          "url": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RangerIceShot.webp",
+          "kind": "entity",
+          "label": "스킬·아이템 이미지",
+          "source_url": "https://poe2db.tw/us/Ice_Shot"
+        },
+        "relations": [
+          {
+            "entity_ids": [
+              "GK0057",
+              "ice-shot"
+            ],
+            "role": "주력 스킬",
+            "reason": "얼음 화살 중심의 초반 지도부터 엔드게임 전환 구성",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0039",
+              "snipe"
+            ],
+            "role": "연계 스킬",
+            "reason": "보스용 저격과 충분한 장비 확보 후 전환을 설명",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "U367",
+              "unique-u367"
+            ],
+            "role": "장비 후보",
+            "reason": "후반 벨트 선택지로 헤드헌터를 명시",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0060"
+            ],
+            "role": "연계 스킬",
+            "reason": "장착 스킬 목록에 회오리 사격을 포함",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          },
+          {
+            "entity_ids": [
+              "GK0046"
+            ],
+            "role": "연계 스킬",
+            "reason": "장착 스킬 목록에 얼음 화살촉을 포함",
+            "evidence": "원문 본문·스킬 구성 또는 장비 목록에서 해당 엔티티를 확인"
+          }
+        ],
+        "warning": "표제는1.0이나 본문에0.5 문구 잔존 · 최신 패치 적용 여부 재확인 필요"
+      }
+    ]
   }
 }
