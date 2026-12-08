@@ -16,6 +16,7 @@ if(u.patch_note_revision)require('./patch-note-revision.cjs').apply(d,u.patch_no
 upsert('ascendancies',u.ascendancy_updates);
 if(u.ascendancy_release)d.ascendancy_release=u.ascendancy_release;
 if(u.ascendancy_panels)d.ascendancy_panels=u.ascendancy_panels;
+if(u.ascendancy_diagrams)d.ascendancy_panels.public_diagrams=u.ascendancy_diagrams;
 for(const row of u.patch_topic_updates||[]){
  const i=d.patch_review.topics.findIndex(x=>x.id===row.id);
  if(i<0)d.patch_review.topics.push(row);else d.patch_review.topics[i]={...d.patch_review.topics[i],...row};
