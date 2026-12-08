@@ -1,6 +1,6 @@
 # 1.0 효과와 패치 이력
 
-2026-12-07 KST 사용자 정정: 기존 PoE2DB 문서의 **공식 기준 지정은 철회**했다. 현재 표기는 **1.0 잠정 자료 · 공식 패치노트 대기**다. 직접 확인한 공식 소개·한국어 명칭까지 취소하는 것은 아니다. 공식 링크 전달 후 전체 패치와 대조한다.
+2026-12-08 KST: 공식 영문 post/683 확보 후 항목별 대조. 이전 PoE2DB의 공식 기준 지정 철회는 유지하며 공식 미대응 항목은 번역·미확인으로 구분한다. 전문 기능과 다음 패치 절차는 [OFFICIAL_PATCH_NOTES.md](OFFICIAL_PATCH_NOTES.md).
 
 ## 현재 구성
 
@@ -12,10 +12,10 @@
 
 ## 필요한 파일과 재현
 
-1. 메타데이터 정정: `node research/poe2-1.0/apply-update.cjs updates/2026-12-07-effect-presentation.json`
+1. 메타데이터 정정: `node research/poe2-1.0/apply-update.cjs updates/2026-12-08-official-patch.json`
 2. 효과 구성: `node research/poe2-1.0/compile-current-effects.cjs`
 3. 검증·생성: `node scripts/run.cjs check` → 실제 UI → `node scripts/run.cjs stage-release`
 
 `fixtures/patch-history-2026-12-07.json`은 기존 캡처의 관련332개 조항과 원문 구값이다. `effect-rules.cjs`는 검수한 개별 효과, `compile-current-effects.cjs`는 등급·범위와 영수증에 따른 구성, `effect-view.cjs`는 원장을 변경하지 않는 표시 변환과 공통 HTML이다. 이력 영수증과 원시 HTML 전체를 다시 읽지 말고 필요한 ID/조항/규칙만 조회한다.
 
-미완료: 공식 패치 전문, 전체 젬 단계별·고유 전체 최신 효과표, 미기재 대체 패시브, 기존6개 원문 충돌, 게임/PoB 실측. 특히 잠정 효과의 버프/너프는 빌드의 보스·사냥 성능 인증이 아니다.
+미완료: 공식 대응 미확인17조항, 전체 젬 단계별·고유 전체 최신 효과표, 미기재 대체 패시브, 기존 충돌 중 개별 DB 차이·동명 효과 미확보, 게임/PoB 실측. 특히 표시한 속성의 버프/너프는 빌드의 보스·사냥 성능 인증이 아니다.

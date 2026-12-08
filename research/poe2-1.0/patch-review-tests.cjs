@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const d=require('./data.json'),p=d.patch_review;
-assert.equal(p.version,'1.0.0');assert(p.status.includes('번역'));assert(p.status.includes('부분 대조'));assert(p.official_review.limits.includes('미확보'));
+assert.equal(p.version,'1.0.0');assert(p.status.includes('공식 영문'));assert(p.sources.includes('S819'));assert(p.official_review.limits.includes('소개 확인만으로 전체 수치를 승격하지'));
 assert.equal(p.topics.length,40);assert.equal(new Set(p.topics.map(x=>x.id)).size,40);
 const entities=new Set([...d.catalog,...d.db_catalog,...d.gem_index,...d.uniques,...d.cultivated,...d.ascendancies].map(x=>x.id));
 for(const t of p.topics){assert(t.changes.length&&t.impact);assert(t.section===null?t.official_checks.length>0:/^s(?:[1-9]|1[0-8])$/.test(t.section));for(const id of t.related_ids)assert(entities.has(id),id);}

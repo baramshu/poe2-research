@@ -1,0 +1,8 @@
+const fs=require('node:fs'),path=require('node:path');
+function panel(d,{esc}){
+ const notes=d.patch_notes?.notes||[];if(!notes.length)return '';
+ const anchors=notes.flatMap(n=>n.blocks.map(b=>`<span hidden id="note-${esc(n.id)}-${b.id}"></span>`)).join('');
+ return `<section id="patch-fulltext"><div class="eyebrow">OFFICIAL PATCH NOTES / 한국어 전문</div><h2>패치노트 전문</h2><p>공식 영문 원문과 비공식 한국어 번역을 함께 읽습니다. 자동 번역은 오역이 있을 수 있으며 각 문단에 검수 상태를 표시합니다.</p><div class="controls patch-reader-controls"><label>패치 버전<select id="patch-note-version">${notes.map(n=>`<option value="${esc(n.id)}">${esc(n.version)} · ${esc(n.published_at.slice(0,10))}</option>`).join('')}</select></label><label>표시 언어<select id="patch-note-language"><option value="ko">한국어</option><option value="both">한국어 + English</option><option value="en">English 원문</option></select></label><label class="grow">전문 검색<input id="patch-note-q" type="search" placeholder="스킬·아이템·효과·영문 검색"></label><button id="patch-note-reset" type="button">초기화</button><button id="patch-note-expand" type="button">전체 펼치기</button><button id="patch-note-collapse" type="button">전체 접기</button></div><div id="patch-note-meta"></div><nav id="patch-note-toc" aria-label="패치노트 목차"></nav><output id="patch-note-count" aria-live="polite"></output><div id="patch-note-body">${anchors}</div><p id="patch-note-empty" hidden>일치하는 문단이 없습니다.</p></section>`;
+}
+function script(d){if(!d.patch_notes?.notes.length)return '';const config=JSON.stringify(d.patch_notes).replaceAll('<','\\u003c');return `<script type="application/json" id="patch-note-config">${config}</script><script>${fs.readFileSync(path.join(__dirname,'patch-notes.js'),'utf8')}</script>`;}
+module.exports={panel,script};

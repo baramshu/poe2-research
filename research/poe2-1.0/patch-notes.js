@@ -1,0 +1,21 @@
+(()=>{'use strict';
+const $=id=>document.getElementById(id);if(!$('patch-note-config')?.textContent)return;const cfg=JSON.parse($('patch-note-config').textContent),version=$('patch-note-version'),lang=$('patch-note-language'),q=$('patch-note-q');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const date=t=>new Date(t).toLocaleString('sv-SE',{timeZone:'Asia/Seoul'})+' KST';
+const selectedNote=cfg.notes.find(n=>location.hash.startsWith('#note-'+n.id+'-'));if(selectedNote)version.value=selectedNote.id;
+let active='',sections=[];
+function render(){const opened=new Set([...$('patch-note-body').querySelectorAll('details[open]')].map(el=>el.id));const note=cfg.notes.find(n=>n.id===version.value)||cfg.notes[0],changed=active!==note.id;active=note.id;const words=q.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);sections=[];let current={id:'intro',title:'안내',en:'Introduction',blocks:[]};sections.push(current);
+for(const b of note.blocks){if(b.level===2){current={id:b.id,title:b.ko||b.en,en:b.en,blocks:[]};sections.push(current);}else current.blocks.push(b);}
+const hit=b=>!words.length||words.every(w=>((b.ko||'')+' '+(b.en||'')).toLocaleLowerCase().includes(w));let count=0;
+$('patch-note-meta').innerHTML=`<h3>${esc(note.title)}</h3><p>공식 작성자 ${esc(note.author)} · 게시 ${esc(date(note.published_at))}<br>확인 ${esc(date(note.checked_at))} · 수정 시각 미제공</p><p><a href="${esc(note.url)}" target="_blank" rel="noopener noreferrer">GGG 공식 영문 원문 ↗</a></p><p class="notice">한국어: ${esc(note.translation.method)}. 공식 한국어 번역이 아닙니다. 영문은 원문 전체를 보존합니다.</p>`;
+const displayed=sections.filter(s=>!words.length||s.blocks.some(hit)||hit({en:s.en,ko:s.title}));
+$('patch-note-toc').innerHTML=displayed.map(s=>`<a href="#note-${esc(note.id)}-${s.id}">${esc(lang.value==='en'?s.en:s.title)}</a>`).join('');
+$('patch-note-body').innerHTML=displayed.map(s=>{const showAll=!words.length||hit({en:s.en,ko:s.title}),blocks=s.blocks.filter(b=>showAll||hit(b));count+=blocks.filter(b=>b.kind==='paragraph').length;const body=blocks.map(b=>{
+if(b.kind==='image')return /^https:\/\//.test(b.src)?`<p><a href="${esc(b.src)}" target="_blank" rel="noopener noreferrer">${esc(b.alt||'공식 원문 이미지')} ↗</a></p>`:'';
+const text=(lg)=>`<div lang="${lg}">${esc(lg==='ko'?b.ko:b.en)}</div>`;
+return `<div class="patch-note-paragraph ${b.kind==='heading'?'patch-note-heading':''}" id="note-${esc(note.id)}-${b.id}" style="--note-depth:${Math.min(b.depth||0,3)}">${lang.value!=='en'?text('ko'):''}${lang.value!=='ko'?text('en'):''}${b.kind==='paragraph'?`<small>${esc(b.translation_review||'자동 번역 · 미검수')} · ${esc(b.id)} <a href="#note-${esc(note.id)}-${b.id}" aria-label="${esc(b.id)} 문단 링크">#</a></small>`:''}</div>`;}).join('');return `<details class="patch-note-section" id="note-${esc(note.id)}-${s.id}" ${words.length||changed&&s.id==='intro'||!changed&&opened.has('note-'+note.id+'-'+s.id)?'open':''}><summary>${esc(lang.value==='en'?s.en:s.title)} <small>${blocks.filter(b=>b.kind==='paragraph').length}개 문단</small></summary>${body}</details>`;}).join('');
+$('patch-note-empty').hidden=displayed.length>0;$('patch-note-count').textContent=`${count} / ${note.blocks.filter(b=>b.kind==='paragraph').length}개 본문 문단 · ${displayed.length}개 구간`;
+}
+function anchor(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}if(!id.startsWith('note-'))return;const target=cfg.notes.find(n=>id.startsWith('note-'+n.id+'-'));if(target&&version.value!==target.id){version.value=target.id;q.value='';render();}if(!document.getElementById(id)&&q.value){q.value='';render();}const el=document.getElementById(id);if(!el)return;for(let p=el;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;el.scrollIntoView({block:'start'});}
+version.addEventListener('change',()=>{q.value='';render();});lang.addEventListener('change',render);q.addEventListener('input',render);$('patch-note-reset').addEventListener('click',()=>{q.value='';lang.value='ko';render();});for(const [id,open]of [['patch-note-expand',true],['patch-note-collapse',false]])$(id).addEventListener('click',()=>{for(const el of $('patch-note-body').querySelectorAll('details'))el.open=open;});window.addEventListener('hashchange',anchor);render();anchor();
+})();

@@ -18,5 +18,5 @@ a(index.find(x=>x.id===gem('Stormblast Bolts').id).currentEffect.effects.some(x=
 // Historic MCP asset is independently preserved; patch-only rows have their own provenance.
 const old=d.mod_search.datasets.find(x=>x.version==='0.5');a.equal(crypto.createHash('sha256').update(JSON.stringify(old)).digest('hex'),'60852a03e93bb3b72d961c40997f7a4a8cbcf28abfd5de0542a3b3fc8ddd2e37');
 a(d.mod_search.datasets.find(x=>x.version==='1.0').mods.every(x=>x.level===null&&x.kind==='PATCH'));
-const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');a(!html.includes('1.0 공식 기준'));a(html.includes('공식 패치노트 대기'));a(html.includes('기존 594개 항목'));
+const html=fs.readFileSync(path.join(__dirname,'report.html'),'utf8');a(!html.includes('1.0 공식 기준'));a(html.includes('공식 영문 패치'));a(html.includes('기존 594개 항목'));
 console.log('Entity migration: 594 before/after receipts, tier/rename/value checks, quality/base separation, preserved topology and MCP history OK');
