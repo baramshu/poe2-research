@@ -105,8 +105,10 @@
       },
       "updatedAt": "2026-12-08T03:29:52.129Z",
       "implementation": {
-        "status": "implemented_pending_release",
-        "note": "User explicitly specified Korean with original underneath and removal of repeated review labels. Imported focused renderer sample without generation credits; full production source is authoritative."
+        "status": "deployed_and_publicly_verified",
+        "note": "User explicitly specified Korean with original underneath and removal of repeated review labels. Imported focused renderer sample without generation credits; full production source is authoritative.",
+        "commit": "90d7d57",
+        "merge": "06696d0"
       }
     }
   }
