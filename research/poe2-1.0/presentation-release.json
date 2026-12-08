@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:14:15.381Z",
-  "scope": "Removed external site search controls from related resources",
+  "updated_at": "2026-12-08T03:29:52.125Z",
+  "scope": "Bilingual patch reader: Korean above source English, semantic groups, no repeated review badges or block numbers",
   "superdesign_draft": "bc3245fa-18e6-4e0d-b457-6b0efc8b4c67",
-  "version": 8
+  "version": 9
 }

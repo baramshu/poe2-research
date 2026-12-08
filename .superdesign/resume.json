@@ -76,6 +76,38 @@
         "merge": "d261a2b",
         "verification": "19 checks; PC/390px actual thumbnails, keyboard more, image failure, no overflow; Pages47976197163 success"
       }
+    },
+    "patch-fulltext": {
+      "targetKind": "existing-ui",
+      "projectId": "f644dc50-f097-4aae-be0e-6ed909716ca1",
+      "activeDraftId": "35ed1add-851a-4b32-940d-f1a9b7788ec9",
+      "designSystemPath": ".superdesign/design-system.md",
+      "contextFiles": [
+        ".superdesign/design-system.md",
+        "research/poe2-1.0/patch-notes.cjs",
+        "research/poe2-1.0/patch-notes.js",
+        "research/poe2-1.0/patch-note-layout.js",
+        "research/poe2-1.0/explorer-theme.css"
+      ],
+      "fingerprints": {
+        ".superdesign/design-system.md": "a0dc5209fe63045f031bcc6bbbc2342270e309cc59df6aa307ba7e45c8f13fde",
+        "research/poe2-1.0/patch-notes.cjs": "ed99539f30af7ffc5174f5214b8a894b65564dfa7d34972ee187f9ea018e072c",
+        "research/poe2-1.0/patch-notes.js": "85add6f9554f5e9602e015bd742c83687001a58bf83b6fc270898796e2998b9a",
+        "research/poe2-1.0/patch-note-layout.js": "e35ba3b9e091506d087deef4e4d120d9e8439f9d924db063096af6bf1df2d452",
+        "research/poe2-1.0/explorer-theme.css": "8acb93989d66b5edae73aac1acc38c8c0a2a6c8a315b1bc38b9fff0c520d40ca"
+      },
+      "drafts": {
+        "35ed1add-851a-4b32-940d-f1a9b7788ec9": {
+          "title": "패치노트 · 한글 아래 원문 · 읽기 개선",
+          "currentVersion": 1,
+          "visualDirection": "direct user-specified bilingual reading correction; representative content from actual renderer"
+        }
+      },
+      "updatedAt": "2026-12-08T03:29:52.129Z",
+      "implementation": {
+        "status": "implemented_pending_release",
+        "note": "User explicitly specified Korean with original underneath and removal of repeated review labels. Imported focused renderer sample without generation credits; full production source is authoritative."
+      }
     }
   }
 }
