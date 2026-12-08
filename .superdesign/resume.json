@@ -71,7 +71,7 @@
           "research/poe2-1.0/discovery-ui.js",
           "research/poe2-1.0/explorer-theme.css"
         ],
-        "note": "v7 is a component-layout reference. Preserve actual production shell, filters and data. Read implementation files for targeted context expansion before next design.",
+        "note": "v7 is a component-layout reference. Preserve actual production shell, filters and data. Read implementation files for targeted context expansion before next design. User requested removal of external site search controls; keep only curated resource links. The v7 canvas still contains the removed controls; current repository is authoritative.",
         "commit": "3731595",
         "merge": "d261a2b",
         "verification": "19 checks; PC/390px actual thumbnails, keyboard more, image failure, no overflow; Pages47976197163 success"
