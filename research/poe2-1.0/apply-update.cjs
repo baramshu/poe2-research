@@ -11,6 +11,7 @@ upsert('sources',u.sources);upsert('sources',u.source_updates);upsert('claims',u
 // Creators use their existing display name as the stable key, rather than an id.
 for(const row of u.creators||[]){const i=d.creators.findIndex(x=>x.name===row.name);if(i<0)d.creators.push(row);else d.creators[i]={...d.creators[i],...row};}
 if(u.patch_review_update)d.patch_review={...d.patch_review,...u.patch_review_update};
+if(u.related_resources)d.related_resources=u.related_resources;
 for(const row of u.patch_topic_updates||[]){
  const i=d.patch_review.topics.findIndex(x=>x.id===row.id);
  if(i<0)d.patch_review.topics.push(row);else d.patch_review.topics[i]={...d.patch_review.topics[i],...row};

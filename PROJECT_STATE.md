@@ -4,9 +4,11 @@
 
 국내 제작자: 기존13명+0.5 계열7명, 출처 S812–818. 재현·검수 범위는 [KOREAN_CREATORS.md](docs/KOREAN_CREATORS.md). 16종 검사.
 
+관련 빌드·공략: [RELATED_RESOURCES.md](docs/RELATED_RESOURCES.md). 자료13개·명시ID54개, 통합 탐색 카드의 전체 효과 아래에 썸네일·버전·연결 이유 표시.
+
 ## 구조와 실행
 
-현재 효과·패치 이력: [CURRENT_EFFECTS.md](docs/CURRENT_EFFECTS.md). 공식 post/683 항목별 대조 및 비공식 한국어 전문. 원장 effect_review와 표시 변환 분리. 검사18종. 전문 수집·번역·등록은 [OFFICIAL_PATCH_NOTES.md](docs/OFFICIAL_PATCH_NOTES.md).
+현재 효과·패치 이력: [CURRENT_EFFECTS.md](docs/CURRENT_EFFECTS.md). 공식 post/683 항목별 대조 및 비공식 한국어 전문. 원장 effect_review와 표시 변환 분리. 검사19종. 전문 수집·번역·등록은 [OFFICIAL_PATCH_NOTES.md](docs/OFFICIAL_PATCH_NOTES.md).
 
 Node.js 24 권장(22 이상), Git. 외부 패키지 의존성이나 설치 단계는 없다. 저장소 루트에서 `node scripts/run.cjs check` → `node scripts/run.cjs preview`로 재개한다. npm이 있으면 `npm run check`, `npm run preview`도 동일하다. Codex 내장 환경에는 Node만 있고 npm이 PATH에 없을 수 있다.
 
@@ -44,7 +46,7 @@ PR #1(`003f5f3`)은 전직 확인창의 이전 생성본으로 닫았다. PR #2�
 
 일회성 `import-*`, `update-*`, `finalize-*` 등은 과거 데이터 이관 도구이며 일부는 제외한 원시 captures·로컬 PoB에 의존한다. 일반 개발에서 재실행하지 않는다. 현재 원장으로 빌드·전체 테스트·패키징은 저장소만으로 가능하도록 구성했다.
 
-이미지 전수 대조 결과와 재조사 절차는 `docs/IMAGE_AUDIT.md`. 현재 전체 검사는 18종이며 네트워크 없이 저장된 이미지 검증 영수증도 검사한다.
+이미지 전수 대조 결과와 재조사 절차는 `docs/IMAGE_AUDIT.md`. 현재 전체 검사는 19종이며 네트워크 없이 저장된 이미지 검증 영수증도 검사한다.
 
 Superdesign 반응형 개선과 실제 화면 측정은 `docs/DESIGN_REVIEW.md`. 다음 디자인 작업은 `.superdesign/resume.json`의 저장 초안과 선택 문맥을 우선 재사용한다.
 
@@ -52,7 +54,7 @@ Superdesign 반응형 개선과 실제 화면 측정은 `docs/DESIGN_REVIEW.md`.
 
 수집·갱신 절차는 `docs/RESEARCH_METHOD.md`. 날짜별 부분 패치는 `updates/`, 공개 확인 범위는 원장 `collection_review`와 `collection-review.cjs`에서 생성한다. 인쇄 버튼은 제거했다. 기존 항목 날짜는 실제 재검수한 경우에만 갱신한다.
 
-버전별 아이템 속성 검색은 `docs/MOD_SEARCH.md`. 원장 `mod_search` → `mod-search.cjs` 파생 JSON → `mod-search-engine.js`/`mod-search-ui.js`로 제공한다. Node importer `scripts/import-mcp-mods.cjs`는 외부 체크아웃을 수집할 때만 사용하며 일반 빌드에 외부 MCP/Python은 필요 없다. 공개 자산에 `mod-search-v<version>.json`이 추가됐다. 전체 검사는18종이다.
+버전별 아이템 속성 검색은 `docs/MOD_SEARCH.md`. 원장 `mod_search` → `mod-search.cjs` 파생 JSON → `mod-search-engine.js`/`mod-search-ui.js`로 제공한다. Node importer `scripts/import-mcp-mods.cjs`는 외부 체크아웃을 수집할 때만 사용하며 일반 빌드에 외부 MCP/Python은 필요 없다. 공개 자산에 `mod-search-v<version>.json`이 추가됐다. 전체 검사는19종이다.
 
 액트 분석은 원장 `act_guides` → `act-analysis.cjs`/`act-analysis-engine.js`/`act-analysis-ui.js`로 제공한다. 직업·전직·공통 포함·액트·자료 종류·버전별 필터와 영상 시간/스킬 상세 링크. 추가 수집은 `docs/ACT_ANALYSIS.md`, 기제 검문점은 `research/mechanics-study/SHADOW_ACT.md`.
 
