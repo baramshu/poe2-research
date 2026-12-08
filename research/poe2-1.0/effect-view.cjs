@@ -3,6 +3,7 @@
 function provisional(text){return typeof text==='string'?text.replaceAll('1.0 공식 기준 · 사용자 지정','1.0 잠정 기준 · 공식 패치 대기').replaceAll('1.0 공식 기준','1.0 잠정 기준'):text;}
 function project(input){
  const d=structuredClone(input);
+ if(d.ascendancy_panels)Object.defineProperty(d,'_ascendancy_baseline',{value:require('./ascendancy-panels.cjs').baseline(input)});
  function walk(x){if(!x||typeof x!=='object')return;for(const k of Object.keys(x)){if(typeof x[k]==='string')x[k]=provisional(x[k]);else walk(x[k]);}}walk(d);
  const entries=d.effect_review?.entries||{};
  for(const collection of ['catalog','db_catalog','gem_index','uniques','glossary','ascendancies','tree_nodes'])for(const x of collection==='tree_nodes'?d.passive_tree.nodes:d[collection]){
@@ -21,6 +22,9 @@ function project(input){
   else {x.description=r.effects.join('\n');if(x.fields)x.fields=r.effects;}
  }
  if(d.ascendancy_release)for(const r of require('./ascendancy-release.cjs').build(d)){const a=d.ascendancies.find(a=>a.id===r.id);if(r.changes.length){a.status=`공식 1.0 변경 ${r.changes.length}항목 확인 · 전체 효과표 별도`;a.sources=[...new Set([...a.sources,d.ascendancy_release.source])];a.checked_at=d.ascendancy_release.checked_at;}}
+ if(d.ascendancy_panels){const panelNodes=new Map(require('./ascendancy-panels.cjs').build(d).flatMap(p=>[...p.nodes,...p.removed]).filter(n=>n.hash).map(n=>[n.id,n]));for(const x of d.passive_tree.nodes.filter(n=>n.ascendancy)){const n=panelNodes.get(x.id);if(!n)continue;x.stats=n.stats;x.stats_ko=n.stats_ko;x.en=n.en;x.ko=n.ko;x.ascendancy_current={basis:n.basis,removed:!!n.removed,sources:n.sources,checked_at:n.checked_at};
+  if(x.current_effect){const previous=x.current_effect;x.current_effect={...previous,effects:n.removed?['공식 1.0에서 삭제된 전직 노드']:[...n.stats_ko],coverage_label:n.removed?'1.0 삭제':n.basis==='carried'?'0.5 기본 효과 유지':'0.5 기본 + 공식1.0 변경 적용',note:'전직 기본 노드 효과를 유지하고 공식에 명시된 변경만 적용했습니다.',changes:n.blocks.map(b=>({kind:n.patch_kind||'rework',text:b.en,ko:b.ko,block_id:b.id,source:'S819'})),quality:previous.quality};const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));x.current_effect_html=effect(x.current_effect,{esc});x.patch_history_html=history(x.current_effect,{esc});}
+ }}
  Object.defineProperty(d,'_effect_projected',{value:true});return d;
 }
 function history(r,{esc}){
