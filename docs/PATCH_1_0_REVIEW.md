@@ -1,5 +1,7 @@
 # 1.0 패치 기준과 이관 · 2026-12-07 KST
 
+현재 기준(2026-12-08): 공식 영문 post/683 확보·항목별 대조 완료. 전문과 다음 패치 등록은 [OFFICIAL_PATCH_NOTES.md](OFFICIAL_PATCH_NOTES.md), 현재 효과는 [CURRENT_EFFECTS.md](CURRENT_EFFECTS.md). 아래12/7 기록은 당시 조사 범위와 한계다.
+
 ## 채택 기준
 
 **아래는 과거 이관 기록이다. 2026-12-07 사용자가 공식 기준 지정을 철회했다. 현재는 잠정 자료이며 최신 표시·효과 구성은 [CURRENT_EFFECTS.md](CURRENT_EFFECTS.md)를 따른다.**

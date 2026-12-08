@@ -1,0 +1,23 @@
+# 공식 패치 전문 수집·번역·등록
+
+2026-12-08: 공식 홈페이지의 새 커뮤니티 글 [post/683](https://pathofexile2.com/community/post/683) 확인. 기존 포럼만 조사했던 미발견 결론을 정정한다. 공식 홈페이지 앱이 호출하는 공개 GET `/internal-api/community/posts/683`에서 `type=patch_notes`, `locale=en_US`, `author.staff=true`를 검증했다. 게시 2026-12-08 10:14:23 KST, 수정 시각은 제공되지 않았다.
+
+## 화면과 저장 범위
+
+- `data.json.patch_notes.notes[]`: 버전별 공식 영문·비공식 한국어, 문단 ID·깊이·출처·게시/확인 시각·본문 해시. 현재 1.0.0, H2 21절/본문 1,732문단(빈 문단6개 포함). 원문 텍스트 전체 보존; 원본의 이미지·서식 재현은 보장하지 않는다.
+- `patch-notes.{cjs,js}`: 패치·공개 정보 탭 상단. 한국어/한영/영문, 본문 검색, 목차, 접기/펼치기, 버전 선택, `#note-patch-683-O0542` 문단 링크. 방문 시 외부 번역·LLM 호출 없음.
+- 한국어는 Google Translate 생성 후 PoE2DB 용어 치환. 전체 숫자 토큰 일치 검사와 핵심20문단 직접 교정. 나머지는 문단마다 자동 번역·미검수 표시. 공식 한국어 번역이나 전문 인력 전수 검수로 소개하지 않는다.
+- `fixtures/official-patch-2026-12-08.json`: 이전332조항 중315대응/17미확인. `official-effects.cjs`가 공식 근거를 적용하며 원시0.5/과거 이관 영수증을 수정하지 않는다. 권위553/부분5/번역36은 594개 항목의 **근거 범위**이며 완전한 최종 효과 개수가 아니다. 효과 완성 범위64/478/47/5는 별도다.
+
+## 다음 패치 추가
+
+사용자가 링크를 전달하거나 새 자료를 조사하는 작업에서 명시적으로 실행한다. 자동 주기나 배경 감시를 설정하지 않았다.
+
+1. `node scripts/import-patch-note.cjs https://pathofexile2.com/community/post/<id>` — 공식 직원·영문·패치 유형·버전과 텍스트 무손실 검증 후 무시된 `artifacts/official-patch/<id>.json` 저장. 공식의 API/문서 구조가 달라지면 실패 원인을 먼저 조사한다. 다른 게임/번역 글을 우회 등록하지 않는다.
+2. `node scripts/translate-patch-note.cjs artifacts/official-patch/<id>.json` — 공개 본문만 Google Translate로 전송, 인접 캐시에 진행 저장, `<id>.ko.json` 생성. 네트워크 실패 시 캐시를 보존한다. 일반 check와 방문자 페이지에서는 실행되지 않는다.
+3. 번역 초안의 숫자/부호/배율/조건·부정문·게임 용어를 원문과 대조한다. 틀린 번역을 교정하고 직접 확인한 문단만 `translation_review`를 `문장·수치 직접 대조`로 바꾼다. 원문 숫자 자체를 바꾸지 않는다. provider·checked_at과 자동 번역 고지를 보존한다.
+4. `updates/`의 날짜별 부분 패치로 공식 출처 메타데이터(게시일/수정일/확인일 구분)를 등록한다. `node scripts/register-patch-note.cjs artifacts/official-patch/<id>.ko.json Sxxx` — 번역 누락·숫자 차이·영문 해시·출처 URL을 검사하고 새 버전을 앞에 추가한다. 구 버전을 지우지 않는다. 기존 동일 글의 본문 해시가 바뀌면 자동 덮어쓰기를 막으므로 이전 본문과 대응표를 보존한 후 별도 수정 작업으로 검수한다.
+5. 전문 등록과 개별 효과 갱신은 별도다. 새 원문의 변경 대상만 대조해 효과 규칙/근거 대응표를 수정한다. 이전 버전값을 일괄 승격하지 않는다. 현재1.0.0 대응표는 post/683에 고정되어 있다.
+6. `node research/poe2-1.0/compile-current-effects.cjs` → `node scripts/run.cjs check` → PC/모바일 실제 언어·검색·빈 결과·초기화·절·문단 링크·버전 선택 확인 → `node scripts/run.cjs stage-release` → PR/CI/Pages 검증. `WORKSTATE.md` 덮어쓰기.
+
+현재 전문/숫자/수집기 거부 조건/기존 효과 보존 검사는 `official-patch-tests.cjs`. 전문 존재는 게임 판정·PoB·보스 성능 실측을 의미하지 않는다.

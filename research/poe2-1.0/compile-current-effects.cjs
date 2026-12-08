@@ -34,7 +34,8 @@ function compile(){
   // Synthetic tree edits also retain the actual general clause, with its source position.
   entries[e.id]={effects,coverage,coverage_label:coverage==='reconstructed'?'기존 효과 + 명시 변경 · 잠정':coverage==='removed'?'제거 상태 · 잠정':coverage==='base-unverified'?'기본 효과 미검증 · 퀄리티만 언급':'확인된 효과 범위 · 전체 표 미확인',note,changes:[...new Map(changes.map(c=>[c.text,c])).values()],quality:p.gemling_quality_changes,section:p.clauses[0].section,source:p.source};
  }
- return {date:'2026-12-07 KST',status:'1.0 잠정 자료 · 공식 패치노트 대기',basis:'PoE2DB 번역 자료를 사용한 잠정 효과 구성. 사용자가 이전의 공식 기준 지정을 철회함. 공식 링크 전달 시 별도 대조.',capture_sha256:m.capture_sha256,entries};
+ const result={date:'2026-12-07 KST',status:'1.0 잠정 자료 · 공식 패치노트 대기',basis:'PoE2DB 번역 자료를 사용한 잠정 효과 구성.',capture_sha256:m.capture_sha256,entries};
+ return require('./official-effects.cjs').apply(result,JSON.parse(fs.readFileSync(path.join(root,'data.json'),'utf8')),m,{clean,otherTier});
 }
 if(require.main===module){const file=path.join(root,'data.json'),d=JSON.parse(fs.readFileSync(file));d.effect_review=compile();fs.writeFileSync(file,JSON.stringify(d,null,2)+'\n');console.log({effects:Object.keys(d.effect_review.entries).length,coverage:Object.values(d.effect_review.entries).reduce((a,r)=>(a[r.coverage]=(a[r.coverage]||0)+1,a),{})});}
 module.exports={compile,clean,otherTier};

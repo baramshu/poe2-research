@@ -16,9 +16,9 @@ for(const row of u.patch_topic_updates||[]){
  if(i<0)d.patch_review.topics.push(row);else d.patch_review.topics[i]={...d.patch_review.topics[i],...row};
 }
 for(const audit of u.audits||[]){const i=d.audits.findIndex(a=>a.topic===audit.topic);if(i<0)d.audits.push(audit);else d.audits[i]=audit;}
-d.created_at??='2026-12-02 KST';d.checked_at=u.date;if(u.scope)d.scope=u.scope;if(u.combos)d.combos=u.combos;
+d.created_at??='2026-12-02 KST';d.checked_at=oldDate>u.date?oldDate:u.date;if(u.scope)d.scope=u.scope;if(u.combos)d.combos=u.combos;
 if(u.collection_review)d.collection_review=u.collection_review;
-d.limitations[0]='보고서 갱신일은 '+u.date+'이다. 기존 항목의 실제 확인일은 보존했으며 모든 과거 출처를 오늘 다시 검증한 것은 아니다. 자동 실시간 갱신본은 아니다.';
+d.limitations[0]='보고서 갱신일은 '+d.checked_at+'이다. 기존 항목의 실제 확인일은 보존했으며 모든 과거 출처를 오늘 다시 검증한 것은 아니다. 자동 실시간 갱신본은 아니다.';
 for(const text of u.limitations||[])if(!d.limitations.includes(text))d.limitations.push(text);
 const change={date:u.date,summary:u.summary};if(!d.changelog.some(c=>c.date===u.date&&c.summary===u.summary))d.changelog.push(change);
 for(const s of d.sources)s.title=s.title.replace('Lumd ouN','LumdouN');
