@@ -17,4 +17,4 @@
 
 수집 영수증 fixtures/ascendancy-panel-sources-2026-12-08.json:22페이지·190키워드·54부여 응답의 URL/SHA/확인시각. 원시HTML/사이트JS는 artifacts/ascendancy-panels/에만 보관하며 배포하지 않는다. S831은DB 대조 출처, S819는GGG post/683이다. PoE2DB의 일부 도움말은0.5, 일부는1.0이므로 게시시점만으로 일괄 승격하지 않는다.
 
-검증 명령:node scripts/run.cjs check(22검사). 미변경377개 전체 효과,465현재/431비교,공식변경 전체 대응,삭제/추가·키워드/스킬 수치·정보창 선택/빈검색/키보드/확대/드래그를 검사한다. 실제 PC/390px 검수와 CI·Pages 배포 확인은 WORKSTATE.md에서 확인한다. 게임/PoB 실측을 수행했다는 뜻은 아니다.
+검증 명령:node scripts/run.cjs check(23검사). 미변경377개 전체 효과,465현재/431비교,공식변경 전체 대응,삭제/추가·키워드/스킬 수치·정보창 선택/빈검색/키보드/확대/드래그를 검사한다. 실제 PC/390px 검수와 CI·Pages 배포 확인은 WORKSTATE.md에서 확인한다. 게임/PoB 실측을 수행했다는 뜻은 아니다.

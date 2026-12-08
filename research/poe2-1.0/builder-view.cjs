@@ -27,8 +27,9 @@ function enhance(html,d,{esc},mode){
  html=html.replace('<noscript>',require('./collection-review.cjs')(d,esc)+'<noscript>');
  html=html.replace('</head>',`<style>${fs.readFileSync(path.join(__dirname,'builder-theme.css'),'utf8')}</style><style>${fs.readFileSync(path.join(__dirname,'explorer-theme.css'),'utf8')}</style><style>${fs.readFileSync(path.join(__dirname,'ascendancy-release.css'),'utf8')}</style></head>`);
  if(mode==='report')html=html.replace('<section id="db-ledger">',require('./mod-search.cjs').panel(d,{esc})+'<section id="db-ledger">');
+ if(mode==='report')html=html.replace('</head>',`<style>${fs.readFileSync(path.join(__dirname,'patch-reading.css'),'utf8')}</style></head>`);
  const analysisScript=mode==='report'?`<script>${fs.readFileSync(path.join(__dirname,'builder-ui.js'),'utf8')}</script>`+require('./discovery.cjs').scripts(d)+require('./ascendancy-tree.cjs').script(d)+require('./mod-search.cjs').script(d)+require('./act-analysis.cjs').script(d)+require('./patch-review.cjs').script()+require('./patch-notes.cjs').script(d):'';
  const imageScript=`<script>(()=>{for(const img of document.querySelectorAll('.entry-visual img')){function failed(){const frame=img.parentElement;frame.className='entry-visual image-failed';frame.textContent='이미지 연결 오류';}img.addEventListener('error',failed);if(img.complete&&img.naturalWidth===0)failed();}})();</script>`;
- html=html.replace('</body>',analysisScript+imageScript+'</body>');
+ html=html.replace('</body>',()=>analysisScript+imageScript+'</body>');
  return html;
 }

@@ -27,3 +27,5 @@
 ## 같은 글의 당일 수정본
 
 12/8 재확인: 본문1797→1823블록, 추가26·수정6. `patch-note-revision.cjs`와 `updates/2026-12-08-ascendancies.json`은 기존1797개 ID를 유지한다. `fixtures/official-patch-revision-2026-12-08.json`에 이전 순서·수정 전6블록·추가ID·영문 SHA·공식 PNG6장 해시를 기록하여 초기 영문 스냅샷을 재구성한다. 기존332개 대응표는 유지하며 Arc/Snap 추가 퀄리티·Herald of the Dreamer를 반영한다. 수정 시각은 API가 제공하지 않아 확인 시각과 구분했다.
+
+2026-12-09 읽기 화면: 고정 목차·변경유형·전후수치·본문/공식이미지 클릭 설명창은 PATCH_READER.md 참고. 현재 검사23종. 참고 사이트의 요약이나 분류를 공식 원장으로 수입하지 않는다.
